@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-28",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "ActiveCloud (Belarus) cloud infrastructure encrypted", "tags": ["Critical", "Cloud", "Third-party"], "summary": "Cloud provider ActiveCloud disclosed a Nov 11 ransomware attack that encrypted parts of its infrastructure and disrupted hosted websites and corporate email; most services were restored by Nov 13 and it reports no evidence of customer data theft.", "source": {"name": "Cyble", "url": "https://cyble.com/?p=107497"}},
+        {"title": "Advantage Archives Inc. claimed by INC Ransom", "tags": ["Newly claimed", "Data exposure"], "summary": "INC Ransom listed US professional-services firm Advantage Archives on its leak site with a Nov 13 attack date; this is a threat-actor claim, not a company statement.", "source": {"name": "SOCRadar", "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/advantage-archives-inc-ransom-a749af0e"}},
+        {"title": "Leware Construction Company listed by Storm-1567", "tags": ["Newly claimed"], "summary": "Leware Construction appears on a Storm-1567 leak-site listing tracked by SOCRadar; no attack details have been published, so treat as unconfirmed.", "source": {"name": "SOCRadar", "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/leware-construction-company-storm-1567-803d2513"}},
+        {"title": "Ransomware attacks up 23 percent", "tags": ["Trend"], "summary": "New industry data shows ransomware attack volume rising 23 percent year over year heading into Q4 2026.", "source": {"name": "Redmond Magazine", "url": "https://redmondmag.com/articles/2026/10/21/ransomware-attacks-rise-23-percent.aspx"}},
+        {"title": "BlackFog State of Ransomware 2026 (updated Nov 5)", "tags": ["Reference", "Trend"], "summary": "BlackFog's running 2026 tracker of publicly disclosed and unreported ransomware attacks by month, sector and group.", "source": {"name": "BlackFog", "url": "https://blackfog.com/the-state-of-ransomware-2026"}}
+      ],
+      "note": "Named-victim reporting for late November is thin; leak-site claims often trail attacks by weeks."
+    },
+    "outage": {
+      "items": [
+        {"title": "Microsoft 365 outage of roughly 36 hours", "tags": ["Critical", "Cloud"], "summary": "A latent networking gateway defect caused an extended Microsoft 365 outage in mid-November; no matching Azure platform incident is listed.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}},
+        {"title": "Apple iCloud and App Store disrupted Nov 17", "tags": ["Cloud"], "summary": "Apple iCloud and App Store services were disrupted on Nov 17 following an internal update.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}},
+        {"title": "Nov 12–17 outage cluster: FAA, Workday, JPMorgan Chase, United", "tags": ["High-profile", "Third-party"], "summary": "The FAA air-traffic network, Workday, JPMorgan Chase and United Airlines each suffered major service outages in the same mid-November window.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}},
+        {"title": "Google Cloud europe-west2-b power failure (Oct 20)", "tags": ["Cloud", "Reference"], "summary": "A third-party London facility lost utility power and a controller fault blocked generator takeover, taking the zone down for about six hours.", "source": {"name": "Presenc Cloud Outage Tracker 2026", "url": "https://presenc.ai/research/cloud-outage-tracker-2026"}}
+      ],
+      "note": "No hyperscaler platform outage confirmed in the past 10 days; AWS has published no 2026 post-event summaries."
+    },
+    "cyber": {
+      "items": [
+        {"title": "CISA adds GPUStack, FreeSWITCH, OpenSSH, IBM Aspera Faspex to KEV", "tags": ["KEV add", "Critical"], "summary": "CISA added four actively exploited flaws on Nov 9 and gave federal agencies until Nov 12 to remediate and complete forensic triage.", "source": {"name": "eSecurity Planet", "url": "https://www.esecurityplanet.com/vulnerabilities/news-cisa-kev-gpustack-freeswitch-openssh-ibm-november-2026/"}},
+        {"title": "Six KEV adds incl. Chrome zero-day and Barracuda ESG RCE chain", "tags": ["KEV add", "Zero-day"], "summary": "CISA added exploited flaws in Microsoft Outlook, Google Chrome, Barracuda appliances, Cisco BroadWorks and Openwave Webtop, with an unusually short three-day deadline for the Barracuda bugs.", "source": {"name": "SecurityOnline", "url": "https://securityonline.info/cisa-kev-six-vulnerabilities-november-2026/"}},
+        {"title": "Critical Node2Shell flaw now exploited", "tags": ["KEV add", "Critical"], "summary": "CISA warned that attackers are actively exploiting the critical Node2Shell remote code execution flaw.", "source": {"name": "BleepingComputer", "url": "https://bleepingcomputer.com/news/security/cisa-warns-of-hackers-now-exploiting-critical-node2shell-flaw"}},
+        {"title": "Puppet Enterprise deserialization flaw added to KEV", "tags": ["KEV add"], "summary": "CISA added an exploited Perforce Puppet Enterprise untrusted-deserialization bug that can lead to remote code execution.", "source": {"name": "CISA", "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4332383"}},
+        {"title": "Ivanti Connect Secure flaws under KEV deadline", "tags": ["KEV add", "Critical"], "summary": "Exploited Ivanti Connect Secure vulnerabilities were added to KEV with a mid-November federal remediation deadline; verify CVE IDs against the CISA catalog.", "source": {"name": "Tech Insider", "url": "https://tech-insider.org/ivanti-connect-secure-cve-2026-111357-118527-kev-deadline-nov-13-2026/"}},
+        {"title": "N-able MailAssure exploited; MONAI Label zero-day", "tags": ["Zero-day", "Third-party"], "summary": "Attackers are exploiting an N-able MailAssure flaw, and a MONAI Label zero-day is being exploited by AI-agent tooling (reported Nov 24).", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/CISA?m=0"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "M 6.5 earthquake, Vanuatu region (Nov 23)", "tags": ["M 6.5"], "summary": "USGS green alert; tsunami flag raised for the Vanuatu-region event.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm"}},
+        {"title": "M 6.4 earthquake, Mauritius – Reunion region (Nov 24)", "tags": ["M 6.4"], "summary": "USGS green alert; no tsunami flag.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h"}},
+        {"title": "Cyclone Murasu landfall, Andhra Pradesh, India", "tags": ["Tropical"], "summary": "Cyclone Murasu made landfall on Nov 3, the second cyclone to hit the Andhra Pradesh coast in under a week.", "source": {"name": "Verisk", "url": "https://alert.risksolutions.verisk.com/"}},
+        {"title": "Ecuador flooding: 12 dead, ~56,000 affected", "tags": ["Flood"], "summary": "Heavy rain and flooding caused 12 deaths and affected about 56,000 people as of Nov 5.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-5-november-2026"}},
+        {"title": "Santa Catarina, Brazil storms across 76 municipalities", "tags": ["Flood"], "summary": "671 storm-related incidents were logged across 76 municipalities on Nov 4–5, with emergencies recognized in 44 municipalities.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-5-november-2026"}},
+        {"title": "Weekly disaster update, Nov 17", "tags": ["Reference"], "summary": "Center for Disaster Philanthropy's weekly roundup of active disasters and recovery efforts.", "source": {"name": "Center for Disaster Philanthropy", "url": "https://disasterphilanthropy.org/?p=30713"}}
+      ],
+      "note": "No late-November hurricane or wildfire activity found; most weather items are from early November."
+    }
+  }
+}
