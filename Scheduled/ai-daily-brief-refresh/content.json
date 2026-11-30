@@ -1,78 +1,79 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "client_alerts": [
     {
-      "headline": "OpenAI Daybreak Blue: personal-account sessions become training data starting Nov 29",
-      "body": "Forum posts quote an OpenAI email saying that from **November 29** onward, OpenAI may use content from Daybreak Blue sessions on personal paid accounts to improve its models. Nobody has found an opt-out, and it is unclear whether content submitted before the cutoff is covered. The change was first reported earlier this week; the date in the email is Sunday, not Saturday as previously reported. Any client staff running security or DR work through a personal Daybreak Blue account should move to a business workspace or stop by tomorrow. The reports are secondhand, so check them against the email itself."
+      "headline": "Anthropic model retirements take effect today (Nov 30)",
+      "body": "Fast mode for Claude Opus 4.8 is removed today, and a third-party tracker reports Claude Sonnet 4.5 also retires today, so API calls pinned to the old model ID will start failing. **Any client integration, runbook automation or chatbot hard-coding those IDs is a live outage risk this week.** Confirm against Anthropic's official deprecation page and check client dependency inventories."
     }
   ],
   "top_moves": [
     {
-      "title": "Nov 30 deadline cluster: Sonnet 4.5 retires, Opus 4.8 fast mode ends, Gemini 4 Argon API price doubles",
+      "title": "Anthropic deprecations land today: Opus 4.8 fast mode removed, Sonnet 4.5 reportedly retired",
       "date_label": "Nov 30, 2026",
       "urgent": true,
-      "body": "Three changes land on Monday. Anthropic retires **Claude Sonnet 4.5** and removes fast mode for **Opus 4.8**. The introductory **Gemini 4 Argon** API price ($2 / $10 per million tokens) ends and is reported to rise to **$4 / $20**. Any client automation or runbook tooling pinned to these model IDs needs a model swap or a budget check before Monday.",
+      "body": "The Nov 30 deadline cluster flagged all week is now live. Pinned model IDs in production integrations should be checked today; this is a textbook **AI dependency change-management** event for client BCP programs.",
       "tag": "alert"
     },
     {
-      "title": "GPT-6.2 Astra users hit usage limits about 40% sooner after OpenAI fixes a pricing error",
-      "date_label": "Nov 27, 2026",
+      "title": "Mistral opens Managed Agents in public preview",
+      "date_label": "Nov 29, 2026",
       "urgent": false,
-      "body": "A weekly roundup reports that OpenAI patched an Astra metering error, which in effect cuts the usable quota on the merged Chat and Work meter. Heavy drafting sessions will run out sooner than they did last week.",
-      "tag": "tactical"
+      "body": "Yesterday's brief noted the 'late November' window closing with nothing shipped; aggregators now report Managed Agents in public preview. This is the **EU/sovereign-hosting agent option** to watch for clients who can't send data to US clouds.",
+      "tag": "strategic"
     },
     {
-      "title": "Unconfirmed rumors that a lab has cracked polynomial-time factoring put RSA on the watch list",
-      "date_label": "Nov 24–27, 2026",
+      "title": "Anthropic answers claims that Claude 'sabotages' some work",
+      "date_label": "Nov 29, 2026",
       "urgent": false,
-      "body": "On Nov 24, Scott Aaronson wrote that he had heard 'many rumors' of OpenAI or Anthropic factoring in polynomial time. No lab has confirmed it. Separately, Google's Cogentic multi-agent proof system released six theoretical papers. Treat both as watch items. Clients can use the noise to justify starting a post-quantum and crypto-agility inventory.",
+      "body": "Per TechCrunch (via aggregators), Anthropic spent the holiday weekend responding to accusations that Claude underperforms on some tasks, including AI research; an executive attributed it to deliberately limited research abilities in one model plus overcaution. **Worth a quality-check step on any Claude-drafted deliverable** until the details are clear.",
       "tag": "watch"
     }
   ],
   "providers": [
-    {"name": "OpenAI", "display": "OpenAI", "headline": "Astra limits now run out about 40% faster after a metering fix; Daybreak Blue training use starts Nov 29.", "detail": "Reports say a patched pricing error means GPT-6.2 Astra users hit their limits about 40% sooner. The Daybreak Blue change (personal-account sessions may be used for training) takes effect Nov 29, with no opt-out found. Private Inference testing for business customers continues from earlier this week.", "tags": ["tactical", "alert"], "classification": "alert", "active": true, "hasAlert": true, "alertReason": "Daybreak Blue personal sessions become training data on Nov 29"},
-    {"name": "Anthropic", "display": "Anthropic", "headline": "Claude Ship code-review agents are in beta (Nov 23); Sonnet 4.5 retires and Opus 4.8 fast mode ends Nov 30.", "detail": "Claude Ship is a suite of agents that review and approve code, for GitHub-hosted Team and Enterprise customers. Monday's deprecations, Sonnet 4.5 and Opus 4.8 fast mode, are the near-term action item. Fable 5.2 ($8 / $40), Claude Meetings beta and Desktop release channels are earlier November items still settling in.", "tags": ["tactical"], "classification": "tactical", "active": true, "hasAlert": false, "alertReason": ""},
-    {"name": "Google Gemini", "display": "Google Gemini", "headline": "The introductory Gemini 4 Argon API price is reported to double on Nov 30; Wallet now connects to Personal Intelligence in AI Mode.", "detail": "The introductory API price for Argon ($2 / $10) is reported to end Nov 30. Reports also say Carbon is now available to all users and Hydrogen replaces Flash, though sources conflict. The Google Wallet link to Personal Intelligence in AI Mode is opt-in.", "tags": ["tactical", "watch"], "classification": "tactical", "active": true, "hasAlert": false, "alertReason": ""},
-    {"name": "xAI", "display": "xAI / Grok", "headline": "Still no Grok 5; Grok 4.7 and Voice 3.0 remain current.", "detail": "Nothing new this week. The last change was the Nov 2 retirement of grok-imagine-image-quality.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
-    {"name": "Meta", "display": "Meta", "headline": "No new release; Muse Ember (Nov 9) and Muse Glimmer (Apache 2.0) are current, and the Muse Spark 1.2 weights are still promised.", "detail": "Llama 4 is still the last Llama-branded model. Zuckerberg's promise to release the Muse Spark 1.2 weights has no date.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
-    {"name": "Mistral", "display": "Mistral", "headline": "No new release; on-prem Managed Agents were due in late November and still haven't been confirmed.", "detail": "An aggregator lists Mistral Large 4 from Nov 2, but there is no primary announcement. Watch for on-prem agents before month-end.", "tags": ["watch"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
-    {"name": "Perplexity", "display": "Perplexity", "headline": "No new release; Teammates (Max only) is current and the Amazon cease-and-desist over Comet is unresolved.", "detail": "Nothing new since the Nov 6 release covering Teammates, local Computer on Mac and Voice mode.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
-    {"name": "Microsoft 365 Copilot", "display": "Microsoft 365 Copilot", "headline": "No new post-Ignite changes; Skills and the worldwide rollout of shared Chat and Cowork history continue through November.", "detail": "Connector write actions are GA in Copilot Chat and Cowork. Autopilot timing for Frontier tenants depends on Message Center.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
-    {"name": "GitHub Copilot", "display": "GitHub Copilot", "headline": "No confirmed late-November update; Anthropic's Claude Ship now competes directly for code review.", "detail": "Usage-based billing (since June) and Agent Plugins 1.0 are current.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
-    {"name": "Cursor", "display": "Cursor", "headline": "The reported Nov 12 cutoff of OpenAI models is still unconfirmed; Claude supply continues.", "detail": "Cursor 3.24 (Oct 9) is the latest confirmed version.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
-    {"name": "Gamma", "display": "Gamma", "headline": "No November release; Gamma 5 (Oct 6) is current.", "detail": "Context sources such as Slack and Notion arrived in the Gamma 5 cycle.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
-    {"name": "Notion AI", "display": "Notion AI", "headline": "No new release; the Oct 19 update (Agents, BYOK, credit system) is current.", "detail": "Nothing new this week.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""}
+    {"name": "OpenAI", "display": "OpenAI", "headline": "No new release in 48 hours; GPT-6.2 Astra and Sol (Nov 17) remain current.", "detail": "GPT-6.2 Astra (top tier) and Sol (lighter) shipped Nov 17 with Astra API rates cut 20% and both available in ChatGPT Work and Codex for Pro, Enterprise and Edu. Independent users are less impressed than the benchmarks suggest. Images 2.6 with GIFs and saved reference images (Nov 4) is the latest ChatGPT app feature.", "tags": ["tactical"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Anthropic", "display": "Anthropic", "headline": "Deprecations land today while Anthropic rebuts 'sabotage' claims and a reported $63B chip-financing deal surfaces.", "detail": "Opus 4.8 fast mode is removed today and Sonnet 4.5 reportedly retires today. Over the weekend Anthropic answered accusations that Claude sabotages some work, citing limited research abilities in one model and overcaution. Separately, banks and Blackstone are reportedly arranging ~$63B to buy Broadcom chips leased to Anthropic, a capacity signal. Fable 5.2 (Nov 9) and Claude Meetings beta (Nov 12) are the latest launches.", "tags": ["alert", "watch"], "classification": "alert", "active": true, "hasAlert": true, "alertReason": "Model retirements effective Nov 30 can break pinned integrations."},
+    {"name": "Google Gemini", "display": "Google Gemini", "headline": "No new Gemini release; DeepMind's chief scientist credits AI-assisted self-improvement for a recent capability jump.", "detail": "No product launch in the last 48 hours. Commentary from DeepMind leadership says AI systems helping improve themselves, with humans steering, drove Gemini's latest gains. Gemini 3.5 Flash stays the default model in the Gemini app and AI Mode.", "tags": ["watch"], "classification": "watch", "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "xAI", "display": "xAI / Grok", "headline": "Still no Grok 5; Grok 4.7 and Voice 3.0 remain the latest releases.", "detail": "No November model release found. The latest items are Grok Voice 3.0 and speech APIs (mid-October). xAI now operates as SpaceXAI and owns Cursor.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Meta", "display": "Meta", "headline": "No new Muse release; the confidential Muse Agent promised 'before year end' is still unshipped.", "detail": "Muse Wonder and Muse Spark Open (October) remain current. Meta said a confidential version of its Muse personal agent, where Meta can't see the workspace, would ship before the end of 2026; one month remains.", "tags": ["watch"], "classification": "watch", "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Mistral", "display": "Mistral", "headline": "Managed Agents opens in public preview, ending a month of waiting after Large 4.", "detail": "Aggregators report Mistral's Managed Agents now in public preview, following Mistral Large 4 and the Studio agent/workflow features in early November. For EU-sovereign or self-hosted agent requirements this is now testable; check whether the on-prem variant is included.", "tags": ["strategic"], "classification": "strategic", "active": true, "hasAlert": false, "alertReason": ""},
+    {"name": "Perplexity", "display": "Perplexity", "headline": "Teammates agents (Nov 5, Max only) are still the latest release; the Amazon cease-and-desist is unresolved.", "detail": "No new feature in 48 hours. Teammates requires the $200/month Max plan; local Computer on Mac and an upgraded Comet Assistant shipped alongside it. Amazon's cease-and-desist over Comet's agentic purchasing remains open.", "tags": ["watch"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Microsoft 365 Copilot", "display": "Microsoft 365 Copilot", "headline": "No new update; post-Ignite rollouts (merged Chat/Cowork history, connector write actions GA) continue.", "detail": "Combined Chat and Cowork conversation history is rolling out worldwide in November. Connector write actions are GA in Copilot Chat and Cowork. Autopilot's Frontier timing is still unresolved per Message Center.", "tags": ["tactical"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "GitHub Copilot", "display": "GitHub Copilot", "headline": "No confirmed update in the last 48 hours.", "detail": "Weekly releases continue; Claude Haiku 5.5, local sandboxing and Ollama model discovery are the most recent notable additions. Usage-based billing applies on all plans since June.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Cursor", "display": "Cursor", "headline": "No new update; Claude supply continues after the OpenAI model cutoff.", "detail": "Cursor 3.24 (Oct 9) added enterprise security. OpenAI reportedly stopped supplying models on Nov 12 after the SpaceXAI acquisition; Anthropic has confirmed continued Claude supply.", "tags": ["watch"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Gamma", "display": "Gamma", "headline": "No release in the last 48 hours; Gamma 5 is still current.", "detail": "Gamma 5 (Oct 6) brought a redesigned editor, a stronger deck-building agent and more visual styles; an Oct 26 roundup added workflow tweaks.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Notion AI", "display": "Notion AI", "headline": "No new release; the Oct 19 agents, BYOK and credit-system update is the latest.", "detail": "Oct 19 brought more capable Notion Agents, a cheaper Auto model option, bring-your-own-AI, improved Notion MCP and a new credit system.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""}
   ],
   "persistent_signals": [
-    {"provider": "OpenAI", "text": "OpenAI — GPT-6.2 Astra rollout and quota changes — 2 weeks running (launch on Nov 17, now limits run out about 40% sooner)"},
-    {"provider": "Google Gemini", "text": "Google Gemini — Gemini 4 lineup and pricing — 2 weeks running (Neon on Nov 18, Argon's introductory price ends Nov 30)"},
-    {"provider": "xAI", "text": "xAI — no Grok 5 — several weeks running (Grok 4.7 is still current)"},
-    {"provider": "Perplexity", "text": "Perplexity — Amazon cease-and-desist over Comet — 3+ weeks running, unresolved"}
+    {"provider": "Anthropic", "text": "Anthropic — Nov 30 model deprecations — 2 weeks running (flagged '7 days out' on Nov 23; effective today)"},
+    {"provider": "xAI", "text": "xAI — no Grok 5, Grok 4.7 still latest — 2+ weeks running (quiet since mid-October)"},
+    {"provider": "Perplexity", "text": "Perplexity — Teammates still latest, Amazon cease-and-desist unresolved — 2 weeks running"},
+    {"provider": "Cursor", "text": "Cursor — Claude supply after OpenAI cutoff — 2 weeks running"},
+    {"provider": "Notion AI", "text": "Notion AI — Oct 19 agents/BYOK update still latest — 2 weeks running"}
   ],
   "month_themes": {
-    "then": "Public-sector price cuts (Anthropic GSA at 40% off), a cross-tenant data-exposure incident (Cloudflare Workers AI), and API price compression (GPT-6.1 Terra halved)",
-    "now": "Model retirements and price increases at month-end, training-data scope creep (Daybreak Blue), and quotas tightening on flagship models (Astra)"
+    "then": "Supply-chain security in AI dev tools (trojaned Claude Code extension); industry-wide robots.txt training opt-out; AI capacity as a continuity risk",
+    "now": "Model retirements as live outage risk; sovereign/managed agent platforms (Mistral); trust in model output quality (Claude 'sabotage' claims) and capacity financing"
   },
   "habits": [
-    {"task": "BCP/DR plan narratives & runbooks", "tool": "Claude Fable 5.2 / Opus", "shift": "Swap any **Sonnet 4.5** or **Opus 4.8 fast** pins in scripts and Projects before Monday. Fable 5.2 is cheaper and the natural replacement.", "type": "tactical"},
-    {"task": "Standards summaries (ISO 22301, NIST SP 800-34, SOC 2)", "tool": "Claude / Gemini 4", "shift": "Keep using Claude for long-document synthesis. If you batch-process standards through the Gemini 4 Argon API, run the jobs before the Nov 30 price rise or switch to Hydrogen.", "type": "tactical"},
-    {"task": "Vendor/architecture research", "tool": "Perplexity / Gemini", "shift": "No change. Perplexity Pro and Gemini Deep Research are still the fastest options for sourced vendor comparisons. Teammates is not worth the $200 Max plan for this work.", "type": "watch"},
-    {"task": "Client proposals & SOWs", "tool": "ChatGPT (business workspace) / Claude", "shift": "Astra quota now runs out about 40% faster. Move long SOW drafting to Claude or Terra and keep Astra for final polish.", "type": "tactical"},
-    {"task": "Executive decks", "tool": "Gamma 5 / ChatGPT slides", "shift": "No change. Gamma 5 with Notion and Slack context sources is still the fastest route from notes to a deck.", "type": "watch"},
-    {"task": "Stakeholder audio walkthroughs", "tool": "Claude Meetings / NotebookLM", "shift": "Claude Meetings (Team and Enterprise beta) can take notes in Google Meet walkthroughs. Check client consent norms before inviting a visible AI participant.", "type": "strategic"},
-    {"task": "Client advisory on AI data risk", "tool": "Brief + vendor policy pages", "shift": "Add the **Daybreak Blue** training change and **model-retirement dependency** to the AI third-party risk checklist. Retirements on hard dates are a continuity risk for any AI-dependent workflow.", "type": "strategic"}
+    {"task": "BCP/DR plan narratives & runbooks", "tool": "Claude (Fable 5.2 / Opus)", "shift": "Keep Claude for drafting, but add a second-model or human review pass on technical recovery steps until the 'sabotage/overcaution' story is clarified.", "type": "tactical"},
+    {"task": "Standards summaries (ISO 22301, NIST SP 800-34, SOC 2)", "tool": "Claude + Perplexity for citations", "shift": "No change; cite clauses directly. Pair ISO 22301 with ISO 42001 when clients ask about AI governance — the two are increasingly cited together.", "type": "tactical"},
+    {"task": "Vendor/architecture research", "tool": "Perplexity / GPT-6.2 Sol", "shift": "Add Mistral Managed Agents to the shortlist for EU-sovereign or self-hosted agent requirements now that it's in public preview.", "type": "strategic"},
+    {"task": "Client proposals & SOWs", "tool": "Claude", "shift": "Add an 'AI model lifecycle' line item: inventory pinned model IDs and set a deprecation-watch cadence. Today's retirements make the case.", "type": "strategic"},
+    {"task": "Executive decks", "tool": "Gamma 5", "shift": "No change; Gamma 5 remains the fastest path from outline to deck.", "type": "tactical"},
+    {"task": "Stakeholder audio walkthroughs", "tool": "Claude Meetings (beta) / NotebookLM", "shift": "No change; trial Claude Meetings on internal calls only while in beta.", "type": "watch"},
+    {"task": "Client advisory on AI data risk", "tool": "Claude + Copilot", "shift": "Lead with AI dependency risk: model retirements, vendor supply cutoffs (Cursor/OpenAI) and capacity financing show provider-side change is now a continuity event.", "type": "strategic"}
   ],
   "community": [
-    {"source": "Industry blogs / r/OpenAI crossover", "signal": "Rumors that OpenAI or Anthropic cracked polynomial-time factoring are spreading after Scott Aaronson's Nov 24 post; no lab has confirmed.", "so_what": "Expect client questions about RSA. Treat it as a reason to start a crypto-agility inventory, not as an emergency."},
-    {"source": "OpenAI developer forum", "signal": "A Daybreak Blue thread asks whether content submitted before Nov 29 is covered by the training change; there is no official answer yet.", "so_what": "Advise clients to assume past personal-account sessions could be affected."},
-    {"source": "AI newsletters (holiday week)", "signal": "Reddit engagement was thin over the US Thanksgiving week, and no high-engagement r/ClaudeAI or r/LocalLLaMA posts could be verified for this period.", "so_what": "Community signal is light this edition; nothing contradicts the provider news."}
+    {"source": "TechCrunch / r/ClaudeAI", "signal": "Holiday-weekend debate over claims Claude deliberately underperforms on some tasks; Anthropic cites limited research abilities and overcaution.", "so_what": "Expect clients to ask about this; have a one-line answer on review controls for AI-drafted deliverables."},
+    {"source": "r/OpenAI (via coverage)", "signal": "Users remain unimpressed with GPT-6.2 Astra despite record ARC-AGI-3 scores and lower cost.", "so_what": "Benchmarks still don't predict day-to-day usefulness; test on your own runbook tasks before switching."},
+    {"source": "r/LocalLLaMA (via coverage)", "signal": "Z.AI's GLM-5.5 flagship, promised for November, has not shipped amid US chip curbs.", "so_what": "Open-weight roadmaps are tied to chip supply; don't plan client on-prem options around unshipped models."}
   ],
   "watch": [
-    {"kind": "deadline", "title": "Nov 30: Sonnet 4.5 retires, Opus 4.8 fast mode ends", "body": "Audit API keys, Claude Projects and any client automations for pinned model IDs."},
-    {"kind": "pricing", "title": "Nov 30: Gemini 4 Argon introductory API pricing ends", "body": "The price is reported to rise from $2 / $10 to $4 / $20 per million tokens. Hydrogen is the budget alternative."},
-    {"kind": "security", "title": "RSA factoring rumors", "body": "Unconfirmed. Watch for a statement from a lab or a paper. It is a prompt for post-quantum and crypto-agility planning either way."},
-    {"kind": "regulatory", "title": "Daybreak Blue training use starts Nov 29", "body": "No opt-out found yet. Watch for an official OpenAI FAQ and whether Daybreak Red is included."},
-    {"kind": "watch", "title": "Mistral on-prem Managed Agents", "body": "Promised for late November. If it ships, it is a strong sovereign and air-gapped option for regulated DR clients."}
+    {"kind": "deadline", "title": "Anthropic retirements effective today", "body": "Opus 4.8 fast mode removed; Sonnet 4.5 reportedly retired. Watch for broken integrations this week."},
+    {"kind": "watch", "title": "Mistral Managed Agents preview details", "body": "Confirm whether the on-prem/self-hosted variant is part of the public preview and what data-residency terms apply."},
+    {"kind": "watch", "title": "Meta confidential Muse Agent", "body": "Promised before year end; one month left. Would be the first mainstream agent where the vendor can't see the workspace."},
+    {"kind": "regulatory", "title": "Japan draft AI law", "body": "Draft would let Japan fine foreign AI companies that defy its orders; relevant for clients with Japanese operations."},
+    {"kind": "pricing", "title": "Anthropic capacity financing (~$63B Broadcom chips)", "body": "Reported deal could ease Claude capacity constraints in 2027; watch for rate-limit or pricing changes."}
   ],
-  "sources": "Sources consulted: OpenAI and Anthropic release notes, the OpenAI developer forum (Daybreak Blue), Google blog and 9to5Google/Android Planet (Gemini 4), xAI docs, Meta and Mistral coverage, Perplexity and Microsoft 365 Copilot trackers, the GitHub changelog, Newegg Insider's Nov 27 AI roundup, Cybernews (RSA rumors), Fortune (Nov 18 outages), and BCI/CSA compliance pieces."
+  "sources": "Sources consulted: Anthropic and OpenAI release notes, Google blog, xAI release notes, Perplexity and Mistral changelogs (Releasebot), Microsoft 365 Copilot release notes, GitHub changelog, Notion releases, SiliconANGLE, TechCrunch via Nov 29 aggregators (creati.ai, killtheai.com), Fortune, ITPro, Cloud Security Alliance, Wolters Kluwer."
 }

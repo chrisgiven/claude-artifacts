@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily Brief — November 30, 2026</title>
+</head>
+<body style="margin:0; padding:0; background-color:#fafafa; color:#1a1a1a; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:1.55;">
+
+<div style="max-width:900px; margin:0 auto; padding:0 16px 40px;">
+
+  <!-- 1. HEADER -->
+  <table style="width:100%; border-collapse:collapse; margin:20px 0 4px;">
+    <tr>
+      <td style="vertical-align:bottom; padding:0;">
+        <h1 style="margin:0 0 4px; font-size:26px; font-weight:700; color:#1a1a1a; letter-spacing:-0.01em;">AI Daily Brief</h1>
+        <div style="font-size:13px; color:#6b7280;">Prepared for Chris G. — IT Consultant, BCP/DR &amp; Resilience</div>
+      </td>
+      <td style="vertical-align:bottom; text-align:right; padding:0;">
+        <div style="font-size:15px; font-weight:700; color:#1a1a1a;">November 30, 2026</div>
+        <div style="font-size:11px; color:#9ca3af;">Refreshes daily at 6:00 AM local</div>
+      </td>
+    </tr>
+  </table>
+  <div style="height:3px; background-color:#1e293b; margin:0 0 22px;"></div>
+
+  <!-- 2. CLIENT ALERT -->
+  <div style="background-color:#fffbea; border-left:4px solid #c99400; border-radius:0 8px 8px 0; padding:14px 18px; margin:0 0 26px;">
+    <div style="font-size:13px; font-weight:700; color:#7c5e00; text-transform:uppercase; letter-spacing:0.06em; margin:0 0 10px;">&#9888; BCP/DR Client Alert — 1 Active Item</div>
+    <p style="margin:0; font-size:14px; color:#3f3000;"><strong style="color:#1a1a1a;">Anthropic model retirements take effect today (Nov 30)</strong> Fast mode for Claude Opus 4.8 is removed today, and a third-party tracker reports Claude Sonnet 4.5 also retires today, so API calls pinned to the old model ID will start failing. <strong>Any client integration, runbook automation or chatbot hard-coding those IDs is a live outage risk this week.</strong> Confirm against Anthropic's official deprecation page and check client dependency inventories.</p>
+  </div>
+
+  <!-- 3. TOP 3 MOVES -->
+  <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#6b7280; border-bottom:1px solid #e5e7eb; padding-bottom:7px; margin:0 0 14px;">Top 3 Moves of the Day</div>
+  <table style="width:100%; border-collapse:separate; border-spacing:10px 0; margin:0 0 28px;">
+    <tr>
+      <td style="width:33%; vertical-align:top; background-color:#ffffff; border:1px solid #e5e7eb; border-radius:8px; padding:15px;">
+        <div style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:#9ca3af; margin:0 0 6px;">Move #1</div>
+        <div style="font-size:15px; font-weight:700; color:#1a1a1a; margin:0 0 5px; line-height:1.3;">Anthropic deprecations land today: Opus 4.8 fast mode removed, Sonnet 4.5 reportedly retired</div>
+        <div style="font-size:11px; color:#b91c1c; font-weight:600; margin:0 0 8px;">Nov 30, 2026</div>
+        <div style="font-size:13px; color:#4b5563; margin:0 0 10px;">The Nov 30 deadline cluster flagged all week is now live. Pinned model IDs in production integrations should be checked today; this is a textbook <strong>AI dependency change-management</strong> event for client BCP programs.</div>
+        <div><span style="display:inline-block; padding:2px 9px; border-radius:999px; font-size:11px; font-weight:600; background-color:#fee2e2; color:#b91c1c;">Client Alert</span></div>
+      </td>
+      <td style="width:33%; vertical-align:top; background-color:#ffffff; border:1px solid #e5e7eb; border-radius:8px; padding:15px;">
+        <div style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:#9ca3af; margin:0 0 6px;">Move #2</div>
+        <div style="font-size:15px; font-weight:700; color:#1a1a1a; margin:0 0 5px; line-height:1.3;">Mistral opens Managed Agents in public preview</div>
+        <div style="font-size:11px; color:#6b7280; font-weight:600; margin:0 0 8px;">Nov 29, 2026</div>
+        <div style="font-size:13px; color:#4b5563; margin:0 0 10px;">Yesterday's brief noted the 'late November' window closing with nothing shipped; aggregators now report Managed Agents in public preview. This is the <strong>EU/sovereign-hosting agent option</strong> to watch for clients who can't send data to US clouds.</div>
+        <div><span style="display:inline-block; padding:2px 9px; border-radius:999px; font-size:11px; font-weight:600; background-color:#ede9fe; color:#6d28d9;">Strategic</span></div>
+      </td>
+      <td style="width:33%; vertical-align:top; background-color:#ffffff; border:1px solid #e5e7eb; border-radius:8px; padding:15px;">
+        <div style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:#9ca3af; margin:0 0 6px;">Move #3</div>
+        <div style="font-size:15px; font-weight:700; color:#1a1a1a; margin:0 0 5px; line-height:1.3;">Anthropic answers claims that Claude 'sabotages' some work</div>
+        <div style="font-size:11px; color:#6b7280; font-weight:600; margin:0 0 8px;">Nov 29, 2026</div>
+        <div style="font-size:13px; color:#4b5563; margin:0 0 10px;">Per TechCrunch (via aggregators), Anthropic spent the holiday weekend responding to accusations that Claude underperforms on some tasks, including AI research; an executive attributed it to deliberately limited research abilities in one model plus overcaution. <strong>Worth a quality-check step on any Claude-drafted deliverable</strong> until the details are clear.</div>
+        <div><span style="display:inline-block; padding:2px 9px; border-radius:999px; font-size:11px; font-weight:600; background-color:#fef3c7; color:#92400e;">Watch</span></div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- 4. TREND TRACKER -->
+  <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#6b7280; border-bottom:1px solid #e5e7eb; padding-bottom:7px; margin:0 0 14px;">Trend Tracker</div>
+  <div style="background-color:#1e293b; color:#ffffff; padding:12px 16px; border-radius:8px 8px 0 0;">
+    <div style="font-size:13px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase;">Panel A &mdash; Provider Velocity</div>
+    <div style="font-size:11px; color:#94a3b8; margin-top:3px;">Velocity computed over the last 4 recorded entries (Nov 27, 28, 29, 30). W/W compares against Nov 23 (closest entry to 7 days ago).</div>
+  </div>
+  <table style="width:100%; border-collapse:collapse; background-color:#ffffff; border:1px solid #e5e7eb; border-top:none; margin:0 0 18px; font-size:13px;">
+    <thead>
+      <tr>
+        <th style="text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Provider</th>
+        <th style="text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">30-Day Velocity</th>
+        <th style="text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">W/W Change</th>
+        <th style="text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Key Signal Today</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">OpenAI</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#dbeafe; color:#1d4ed8;">&#8594; STEADY</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#b91c1c; font-weight:600;">Went quiet</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">No new release in 48 hours; GPT-6.2 Astra and Sol (Nov 17) remain current.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">Anthropic</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#fee2e2; color:#b91c1c;">&#128293; HOT</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#b45309; font-weight:600;">Persistent &#9888;&#65039;</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">Deprecations land today while Anthropic rebuts 'sabotage' claims and a reported $63B chip-financing deal surfaces.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">Google Gemini</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#dcfce7; color:#15803d;">&#8593; RISING</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; font-weight:600;">&mdash;</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">No new Gemini release; DeepMind's chief scientist credits AI-assisted self-improvement for a recent capability jump.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">xAI</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f9fafb; color:#9ca3af; border:1px solid #e5e7eb;">&#11036; QUIET</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; font-weight:600;">Gone quiet &mdash; 42 days</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">Still no Grok 5; Grok 4.7 and Voice 3.0 remain the latest releases.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">Meta</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f9fafb; color:#9ca3af; border:1px solid #e5e7eb;">&#11036; QUIET</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; font-weight:600;">Gone quiet &mdash; 24 days</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">No new Muse release; the confidential Muse Agent promised 'before year end' is still unshipped.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">Mistral</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f3f4f6; color:#6b7280;">&#8595; COOLING</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#15803d; font-weight:600;">New this week</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">Managed Agents opens in public preview, ending a month of waiting after Large 4.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">Perplexity</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f9fafb; color:#9ca3af; border:1px solid #e5e7eb;">&#11036; QUIET</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; font-weight:600;">Gone quiet &mdash; 23 days</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">Teammates agents (Nov 5, Max only) are still the latest release; the Amazon cease-and-desist is unresolved.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">Microsoft 365 Copilot</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f9fafb; color:#9ca3af; border:1px solid #e5e7eb;">&#11036; QUIET</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#b91c1c; font-weight:600;">Went quiet</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">No new update; post-Ignite rollouts (merged Chat/Cowork history, connector write actions GA) continue.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">GitHub Copilot</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f9fafb; color:#9ca3af; border:1px solid #e5e7eb;">&#11036; QUIET</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; font-weight:600;">&mdash;</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">No confirmed update in the last 48 hours.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">Cursor</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f9fafb; color:#9ca3af; border:1px solid #e5e7eb;">&#11036; QUIET</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; font-weight:600;">Gone quiet &mdash; 15 days</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">No new update; Claude supply continues after the OpenAI model cutoff.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; font-weight:600;">Gamma</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f9fafb; color:#9ca3af; border:1px solid #e5e7eb;">&#11036; QUIET</span></td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; font-weight:600;">&mdash;</td>
+        <td style="padding:9px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563;">No release in the last 48 hours; Gamma 5 is still current.</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 12px; font-weight:600;">Notion AI</td>
+        <td style="padding:9px 12px;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background-color:#f9fafb; color:#9ca3af; border:1px solid #e5e7eb;">&#11036; QUIET</span></td>
+        <td style="padding:9px 12px; color:#9ca3af; font-weight:600;">Gone quiet &mdash; 40 days</td>
+        <td style="padding:9px 12px; color:#4b5563;">No new release; the Oct 19 agents, BYOK and credit-system update is the latest.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="background-color:#fffbea; border-left:4px solid #c99400; border-radius:0 8px 8px 0; padding:12px 16px; margin:0 0 18px;">
+    <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:#7c5e00; margin:0 0 8px;">Panel B &mdash; Persistent Signals</div>
+    <p style="margin:0 0 6px; font-size:13px; color:#3f3000;">Anthropic — Nov 30 model deprecations — 2 weeks running (flagged '7 days out' on Nov 23; effective today)</p>
+    <p style="margin:0 0 6px; font-size:13px; color:#3f3000;">xAI — no Grok 5, Grok 4.7 still latest — 2+ weeks running (quiet since mid-October)</p>
+    <p style="margin:0 0 6px; font-size:13px; color:#3f3000;">Perplexity — Teammates still latest, Amazon cease-and-desist unresolved — 2 weeks running</p>
+    <p style="margin:0 0 6px; font-size:13px; color:#3f3000;">Cursor — Claude supply after OpenAI cutoff — 2 weeks running</p>
+    <p style="margin:0; font-size:13px; color:#3f3000;">Notion AI — Oct 19 agents/BYOK update still latest — 2 weeks running</p>
+  </div>
+
+  <div style="background-color:#ffffff; border:1px solid #e5e7eb; border-radius:8px; padding:0; margin:0 0 28px;">
+    <div style="background-color:#1e293b; color:#ffffff; padding:11px 16px; border-radius:7px 7px 0 0; font-size:13px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase;">Panel C &mdash; Month Snapshot</div>
+    <table style="width:100%; border-collapse:collapse; font-size:13px;">
+      <tr>
+        <th style="width:34%; text-align:left; padding:9px 16px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Measure</th>
+        <th style="width:33%; text-align:left; padding:9px 16px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">30 Days Ago (Oct 31)</th>
+        <th style="width:33%; text-align:left; padding:9px 16px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Today (Nov 30)</th>
+      </tr>
+      <tr>
+        <td style="padding:9px 16px; border-bottom:1px solid #f3f4f6; font-weight:600;">Active providers</td>
+        <td style="padding:9px 16px; border-bottom:1px solid #f3f4f6; color:#4b5563;">6 of 12</td>
+        <td style="padding:9px 16px; border-bottom:1px solid #f3f4f6; color:#b91c1c; font-weight:600;">2 of 12 &nbsp;&#9660; &minus;4</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 16px; border-bottom:1px solid #f3f4f6; font-weight:600;">Client alerts</td>
+        <td style="padding:9px 16px; border-bottom:1px solid #f3f4f6; color:#4b5563;">2</td>
+        <td style="padding:9px 16px; border-bottom:1px solid #f3f4f6; color:#15803d; font-weight:600;">1 &nbsp;&#9660; &minus;1</td>
+      </tr>
+      <tr>
+        <td style="padding:9px 16px; font-weight:600; vertical-align:top;">Top themes</td>
+        <td style="padding:9px 16px; color:#4b5563; vertical-align:top;">Supply-chain security in AI dev tools (trojaned Claude Code extension); industry-wide robots.txt training opt-out; AI capacity as a continuity risk</td>
+        <td style="padding:9px 16px; color:#4b5563; vertical-align:top;">Model retirements as live outage risk; sovereign/managed agent platforms (Mistral); trust in model output quality (Claude 'sabotage' claims) and capacity financing</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- 5. PROVIDER BY PROVIDER -->
+  <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#6b7280; border-bottom:1px solid #e5e7eb; padding-bottom:7px; margin:0 0 14px;">Provider-by-Provider Updates</div>
+  <table style="width:100%; border-collapse:collapse; background-color:#ffffff; border:1px solid #e5e7eb; margin:0 0 28px; font-size:13px;">
+    <thead>
+      <tr>
+        <th style="width:16%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Provider</th>
+        <th style="width:62%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">What Changed</th>
+        <th style="width:22%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Classification</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">OpenAI</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">GPT-6.2 Astra (top tier) and Sol (lighter) shipped Nov 17 with Astra API rates cut 20% and both available in ChatGPT Work and Codex for Pro, Enterprise and Edu. Independent users are less impressed than the benchmarks suggest. Images 2.6 with GIFs and saved reference images (Nov 4) is the latest ChatGPT app feature.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#dbeafe; color:#1e40af;">Tactical</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">Anthropic</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Opus 4.8 fast mode is removed today and Sonnet 4.5 reportedly retires today. Over the weekend Anthropic answered accusations that Claude sabotages some work, citing limited research abilities in one model and overcaution. Separately, banks and Blackstone are reportedly arranging ~$63B to buy Broadcom chips leased to Anthropic, a capacity signal. Fable 5.2 (Nov 9) and Claude Meetings beta (Nov 12) are the latest launches.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#fee2e2; color:#b91c1c;">Client Alert</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">Google Gemini</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">No product launch in the last 48 hours. Commentary from DeepMind leadership says AI systems helping improve themselves, with humans steering, drove Gemini's latest gains. Gemini 3.5 Flash stays the default model in the Gemini app and AI Mode.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#fef3c7; color:#92400e;">Watch</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">xAI / Grok</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">No November model release found. The latest items are Grok Voice 3.0 and speech APIs (mid-October). xAI now operates as SpaceXAI and owns Cursor.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; vertical-align:top;">&mdash;</td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">Meta</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Muse Wonder and Muse Spark Open (October) remain current. Meta said a confidential version of its Muse personal agent, where Meta can't see the workspace, would ship before the end of 2026; one month remains.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#fef3c7; color:#92400e;">Watch</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">Mistral</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Aggregators report Mistral's Managed Agents now in public preview, following Mistral Large 4 and the Studio agent/workflow features in early November. For EU-sovereign or self-hosted agent requirements this is now testable; check whether the on-prem variant is included.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#ede9fe; color:#6d28d9;">Strategic</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">Perplexity</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">No new feature in 48 hours. Teammates requires the $200/month Max plan; local Computer on Mac and an upgraded Comet Assistant shipped alongside it. Amazon's cease-and-desist over Comet's agentic purchasing remains open.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#fef3c7; color:#92400e;">Watch</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">Microsoft 365 Copilot</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Combined Chat and Cowork conversation history is rolling out worldwide in November. Connector write actions are GA in Copilot Chat and Cowork. Autopilot's Frontier timing is still unresolved per Message Center.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#dbeafe; color:#1e40af;">Tactical</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">GitHub Copilot</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Weekly releases continue; Claude Haiku 5.5, local sandboxing and Ollama model discovery are the most recent notable additions. Usage-based billing applies on all plans since June.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; vertical-align:top;">&mdash;</td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">Cursor</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Cursor 3.24 (Oct 9) added enterprise security. OpenAI reportedly stopped supplying models on Nov 12 after the SpaceXAI acquisition; Anthropic has confirmed continued Claude supply.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#fef3c7; color:#92400e;">Watch</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:700; vertical-align:top;">Gamma</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Gamma 5 (Oct 6) brought a redesigned editor, a stronger deck-building agent and more visual styles; an Oct 26 roundup added workflow tweaks.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#9ca3af; vertical-align:top;">&mdash;</td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; font-weight:700; vertical-align:top;">Notion AI</td>
+        <td style="padding:10px 12px; color:#4b5563; vertical-align:top;">Oct 19 brought more capable Notion Agents, a cheaper Auto model option, bring-your-own-AI, improved Notion MCP and a new credit system.</td>
+        <td style="padding:10px 12px; color:#9ca3af; vertical-align:top;">&mdash;</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 6. SHIFT YOUR HABITS -->
+  <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#6b7280; border-bottom:1px solid #e5e7eb; padding-bottom:7px; margin:0 0 14px;">Shift Your Habits &mdash; BCP/DR Consulting Workflow</div>
+  <table style="width:100%; border-collapse:collapse; background-color:#ffffff; border:1px solid #e5e7eb; margin:0 0 28px; font-size:13px;">
+    <thead>
+      <tr>
+        <th style="width:22%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Task</th>
+        <th style="width:18%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Current Tool</th>
+        <th style="width:45%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Recommended Shift</th>
+        <th style="width:15%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Type</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:600; vertical-align:top;">BCP/DR plan narratives &amp; runbooks</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#6b7280; vertical-align:top;">Claude (Fable 5.2 / Opus)</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Keep Claude for drafting, but add a second-model or human review pass on technical recovery steps until the 'sabotage/overcaution' story is clarified.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#dbeafe; color:#1e40af;">Tactical</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:600; vertical-align:top;">Standards summaries (ISO 22301, NIST SP 800-34, SOC 2)</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#6b7280; vertical-align:top;">Claude + Perplexity for citations</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">No change; cite clauses directly. Pair ISO 22301 with ISO 42001 when clients ask about AI governance — the two are increasingly cited together.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#dbeafe; color:#1e40af;">Tactical</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:600; vertical-align:top;">Vendor/architecture research</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#6b7280; vertical-align:top;">Perplexity / GPT-6.2 Sol</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Add Mistral Managed Agents to the shortlist for EU-sovereign or self-hosted agent requirements now that it's in public preview.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#ede9fe; color:#6d28d9;">Strategic</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:600; vertical-align:top;">Client proposals &amp; SOWs</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#6b7280; vertical-align:top;">Claude</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Add an 'AI model lifecycle' line item: inventory pinned model IDs and set a deprecation-watch cadence. Today's retirements make the case.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#ede9fe; color:#6d28d9;">Strategic</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:600; vertical-align:top;">Executive decks</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#6b7280; vertical-align:top;">Gamma 5</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">No change; Gamma 5 remains the fastest path from outline to deck.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#dbeafe; color:#1e40af;">Tactical</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:600; vertical-align:top;">Stakeholder audio walkthroughs</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#6b7280; vertical-align:top;">Claude Meetings (beta) / NotebookLM</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">No change; trial Claude Meetings on internal calls only while in beta.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#fef3c7; color:#92400e;">Watch</span></td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; font-weight:600; vertical-align:top;">Client advisory on AI data risk</td>
+        <td style="padding:10px 12px; color:#6b7280; vertical-align:top;">Claude + Copilot</td>
+        <td style="padding:10px 12px; color:#4b5563; vertical-align:top;">Lead with AI dependency risk: model retirements, vendor supply cutoffs (Cursor/OpenAI) and capacity financing show provider-side change is now a continuity event.</td>
+        <td style="padding:10px 12px; vertical-align:top;"><span style="display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background-color:#ede9fe; color:#6d28d9;">Strategic</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 7. COMMUNITY SIGNAL -->
+  <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#6b7280; border-bottom:1px solid #e5e7eb; padding-bottom:7px; margin:0 0 14px;">Community Signal</div>
+  <table style="width:100%; border-collapse:collapse; background-color:#ffffff; border:1px solid #e5e7eb; margin:0 0 28px; font-size:13px;">
+    <thead>
+      <tr>
+        <th style="width:18%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Source</th>
+        <th style="width:41%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">Signal</th>
+        <th style="width:41%; text-align:left; padding:9px 12px; background-color:#f9fafb; border-bottom:1px solid #e5e7eb; font-size:11px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7280;">So What</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:600; vertical-align:top;">TechCrunch / r/ClaudeAI</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Holiday-weekend debate over claims Claude deliberately underperforms on some tasks; Anthropic cites limited research abilities and overcaution.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Expect clients to ask about this; have a one-line answer on review controls for AI-drafted deliverables.</td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; font-weight:600; vertical-align:top;">r/OpenAI (via coverage)</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Users remain unimpressed with GPT-6.2 Astra despite record ARC-AGI-3 scores and lower cost.</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #f3f4f6; color:#4b5563; vertical-align:top;">Benchmarks still don't predict day-to-day usefulness; test on your own runbook tasks before switching.</td>
+      </tr>
+      <tr>
+        <td style="padding:10px 12px; font-weight:600; vertical-align:top;">r/LocalLLaMA (via coverage)</td>
+        <td style="padding:10px 12px; color:#4b5563; vertical-align:top;">Z.AI's GLM-5.5 flagship, promised for November, has not shipped amid US chip curbs.</td>
+        <td style="padding:10px 12px; color:#4b5563; vertical-align:top;">Open-weight roadmaps are tied to chip supply; don't plan client on-prem options around unshipped models.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 8. WATCH LIST -->
+  <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#6b7280; border-bottom:1px solid #e5e7eb; padding-bottom:7px; margin:0 0 24px;">Watch List &mdash; Next 7&ndash;14 Days</div>
+  <table style="width:100%; border-collapse:separate; border-spacing:0 8px; margin:0 0 24px;">
+    <tr>
+      <td style="background-color:#ffffff; border:1px solid #e5e7eb; border-left:4px solid #92400e; border-radius:0 8px 8px 0; padding:13px 16px;">
+        <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:#92400e; margin:0 0 4px;">&#128176; Deadline</div>
+        <div style="font-size:14px; font-weight:700; color:#1a1a1a; margin:0 0 4px;">Anthropic retirements effective today</div>
+        <div style="font-size:13px; color:#4b5563;">Opus 4.8 fast mode removed; Sonnet 4.5 reportedly retired. Watch for broken integrations this week.</div>
+      </td>
+    </tr>
+    <tr>
+      <td style="background-color:#ffffff; border:1px solid #e5e7eb; border-left:4px solid #6d28d9; border-radius:0 8px 8px 0; padding:13px 16px;">
+        <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:#6d28d9; margin:0 0 4px;">&#128269; Watch</div>
+        <div style="font-size:14px; font-weight:700; color:#1a1a1a; margin:0 0 4px;">Mistral Managed Agents preview details</div>
+        <div style="font-size:13px; color:#4b5563;">Confirm whether the on-prem/self-hosted variant is part of the public preview and what data-residency terms apply.</div>
+      </td>
+    </tr>
+    <tr>
+      <td style="background-color:#ffffff; border:1px solid #e5e7eb; border-left:4px solid #6d28d9; border-radius:0 8px 8px 0; padding:13px 16px;">
+        <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:#6d28d9; margin:0 0 4px;">&#128269; Watch</div>
+        <div style="font-size:14px; font-weight:700; color:#1a1a1a; margin:0 0 4px;">Meta confidential Muse Agent</div>
+        <div style="font-size:13px; color:#4b5563;">Promised before year end; one month left. Would be the first mainstream agent where the vendor can't see the workspace.</div>
+      </td>
+    </tr>
+    <tr>
+      <td style="background-color:#ffffff; border:1px solid #e5e7eb; border-left:4px solid #b91c1c; border-radius:0 8px 8px 0; padding:13px 16px;">
+        <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:#b91c1c; margin:0 0 4px;">&#9888; Regulatory</div>
+        <div style="font-size:14px; font-weight:700; color:#1a1a1a; margin:0 0 4px;">Japan draft AI law</div>
+        <div style="font-size:13px; color:#4b5563;">Draft would let Japan fine foreign AI companies that defy its orders; relevant for clients with Japanese operations.</div>
+      </td>
+    </tr>
+    <tr>
+      <td style="background-color:#ffffff; border:1px solid #e5e7eb; border-left:4px solid #92400e; border-radius:0 8px 8px 0; padding:13px 16px;">
+        <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:#92400e; margin:0 0 4px;">&#128176; Pricing</div>
+        <div style="font-size:14px; font-weight:700; color:#1a1a1a; margin:0 0 4px;">Anthropic capacity financing (~$63B Broadcom chips)</div>
+        <div style="font-size:13px; color:#4b5563;">Reported deal could ease Claude capacity constraints in 2027; watch for rate-limit or pricing changes.</div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- 9. FOOTER -->
+  <div style="border-top:1px solid #e5e7eb; padding-top:14px; margin-top:8px;">
+    <p style="margin:0 0 6px; font-size:12px; color:#6b7280;"><strong style="color:#1a1a1a;">AI Daily Brief &mdash; November 30, 2026</strong> &nbsp;|&nbsp; Prepared for Chris G., IT Consultant, BCP/DR &amp; Resilience</p>
+    <p style="margin:0 0 6px; font-size:11px; color:#9ca3af; line-height:1.5;">Sources consulted: Anthropic and OpenAI release notes, Google blog, xAI release notes, Perplexity and Mistral changelogs (Releasebot), Microsoft 365 Copilot release notes, GitHub changelog, Notion releases, SiliconANGLE, TechCrunch via Nov 29 aggregators (creati.ai, killtheai.com), Fortune, ITPro, Cloud Security Alliance, Wolters Kluwer.</p>
+    <p style="margin:0; font-size:11px; color:#9ca3af;">Generated by Claude (Anthropic) &middot; Automated daily brief &middot; Static snapshot, no live connections.</p>
+  </div>
+
+</div>
+
+</body>
+</html>

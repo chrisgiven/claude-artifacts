@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-29",
+  "client_alerts": [
+    {
+      "headline": "Model retirements land tomorrow (Nov 30)",
+      "body": "Claude Sonnet 4.5 retires and Opus 4.8 fast mode is removed on **Nov 30**, and the Gemini 4 Argon API price doubles the same day. Any client automation or runbook tooling pinned to those model IDs will fail or cost more on Monday morning. Check pinned model strings before the start of business."
+    }
+  ],
+  "top_moves": [
+    {
+      "title": "Final call: the Nov 30 deadline cluster hits tomorrow",
+      "date_label": "Nov 30, 2026",
+      "urgent": true,
+      "body": "Sonnet 4.5 retires, Opus 4.8 fast mode ends and Gemini 4 Argon API pricing doubles in under 24 hours. Nothing has been postponed, so pinned integrations need to move to Sonnet 5.5 / Fable 5.2 or a newer Gemini 4 tier today.",
+      "tag": "alert"
+    },
+    {
+      "title": "Mistral's on-prem Managed Agents still haven't shipped, with the 'late November' window closing",
+      "date_label": "Nov 29, 2026",
+      "urgent": false,
+      "body": "Large 4 and Studio managed agents/workflows are out, but the self-hosted agent runtime promised for late November has not appeared. For data-sovereign DR clients, this is the gating item. Treat it as slipping into December until Mistral confirms.",
+      "tag": "watch"
+    },
+    {
+      "title": "Holiday lull: no frontier releases in the last 48 hours",
+      "date_label": "Nov 28–29, 2026",
+      "urgent": false,
+      "body": "Over Thanksgiving weekend, none of the 12 tracked providers shipped a new model or major feature. That makes this a good window to clean up model pins and re-baseline tool choices before the expected December release wave (Grok 5, Gemini 3.5/4 follow-ons, the Qwen 4 leak).",
+      "tag": "tactical"
+    }
+  ],
+  "providers": [
+    {"name": "OpenAI", "display": "OpenAI", "headline": "No new release; GPT-6.2 Astra/Sol and the usage-limit pricing fix are still the current state.", "detail": "November shipped ChatGPT Wallet (agent purchases, Nov 13), Images 2.6 (Nov 4) and GPT-6 Luna regional data residency for ZDR API customers in India, Japan and Australia (Nov 10). Nothing has been announced since the pricing-error fix that tightened Astra limits.", "tags": ["watch"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Anthropic", "display": "Anthropic", "headline": "Sonnet 4.5 retires and Opus 4.8 fast mode is removed tomorrow (Nov 30).", "detail": "No new launch this weekend. The deprecation deadline is the live item. November's earlier releases were Fable 5.2 (Nov 9, cheaper than 5.1), Claude Meetings beta (Nov 12), self-hosted Managed Agents private beta, and Desktop Stable/Latest channels (Nov 17).", "tags": ["alert", "tactical"], "classification": "alert", "active": true, "hasAlert": true, "alertReason": "Model retirement on Nov 30 breaks pinned integrations"},
+    {"name": "Google Gemini", "display": "Google Gemini", "headline": "Gemini 4 Argon API price doubles tomorrow; no new model since Neon (Nov 18).", "detail": "The Carbon / Neon / Hydrogen lineup is complete. The only change this weekend is the scheduled Argon repricing, so cost-sensitive batch jobs should move to a cheaper tier before Monday.", "tags": ["tactical"], "classification": "tactical", "active": true, "hasAlert": false, "alertReason": ""},
+    {"name": "xAI", "display": "xAI / Grok", "headline": "Still no Grok 5; Grok 4.7 and Voice 3.0 remain current.", "detail": "The last xAI news is Voice 3.0 and the speech APIs from mid-October. The run of quiet weeks continues, and the December rumor mill points to Grok 5.", "tags": ["watch"], "classification": "watch", "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Meta", "display": "Meta", "headline": "No new release; Muse Ember (Nov 9) is the latest, and Llama is effectively frozen at 4.", "detail": "Meta has moved its flagship models to closed weights. The promised Muse Spark 1.2 weights are still unreleased.", "tags": ["watch"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Mistral", "display": "Mistral", "headline": "On-prem Managed Agents, due 'late November', still haven't shipped.", "detail": "Large 4 and the Studio managed agents, workflows and event triggers are live. The self-hosted agent runtime, which matters for sovereign and air-gapped DR environments, has not been released, and the window ends tomorrow.", "tags": ["watch"], "classification": "watch", "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Perplexity", "display": "Perplexity", "headline": "No new release since Teammates (Nov 4); the Amazon Comet dispute is unresolved.", "detail": "Teammates is Max-only ($200/month). Fully local Computer on Mac and patent search shipped on Nov 6. Nothing new this week.", "tags": ["watch"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Microsoft 365 Copilot", "display": "Microsoft 365 Copilot", "headline": "Post-Ignite rollout continues; Autopilot timing for Frontier tenants is still 'to follow'.", "detail": "Connector write actions are GA in Copilot Chat and Cowork, letting Copilot create, update and delete data in connected apps. The merged Chat/Cowork history is rolling out worldwide. Check the tenant Message Center for Autopilot.", "tags": ["strategic"], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "GitHub Copilot", "display": "GitHub Copilot", "headline": "No confirmed November update found.", "detail": "The usage-based credit billing model (since June) and the Haiku 5.5 addition (Oct 5) are the most recent confirmed changes.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Cursor", "display": "Cursor", "headline": "The reported Nov 12 OpenAI model cutoff is still unconfirmed; Claude supply continues.", "detail": "Under SpaceXAI ownership, Cursor's model mix is the open question. No official changelog confirms whether the OpenAI models were removed.", "tags": ["watch"], "classification": "watch", "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Gamma", "display": "Gamma", "headline": "No November release; Gamma 5 (Oct 6) is current.", "detail": "Gamma 5's agent, editor and context sources (Slack, Notion, Granola) are unchanged.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""},
+    {"name": "Notion AI", "display": "Notion AI", "headline": "No new release; the Oct 19 Agents, BYOK and credit-system update is current.", "detail": "The new Notion AI credit system is the item to watch for client budgeting.", "tags": [], "classification": null, "active": false, "hasAlert": false, "alertReason": ""}
+  ],
+  "persistent_signals": [
+    {"provider": "xAI", "text": "xAI — no Grok 5 — 6+ weeks running (Grok 4.7 / Voice 3.0 still current)"},
+    {"provider": "Meta", "text": "Meta — no new open-weights release — 2+ weeks running (Muse Spark 1.2 weights still pending)"},
+    {"provider": "Mistral", "text": "Mistral — on-prem Managed Agents pending — 2+ weeks running (the 'late November' window closes tomorrow)"},
+    {"provider": "Perplexity", "text": "Perplexity — quiet since Teammates, Amazon Comet dispute open — 2+ weeks running"},
+    {"provider": "Cursor", "text": "Cursor — OpenAI model cutoff unconfirmed — 2+ weeks running"},
+    {"provider": "Gamma", "text": "Gamma — no November release — all month"},
+    {"provider": "Notion AI", "text": "Notion AI — no release since Oct 19 — 5+ weeks running"}
+  ],
+  "month_themes": {
+    "then": "AI agents used in state espionage (CrowdStrike); built-in browsers in AI coding tools broken (EMBRACE); open 1T-parameter weights (Mistral Large 4)",
+    "now": "Deprecation-deadline hygiene (Nov 30 cluster); usage-limit and pricing tightening; holiday-weekend release lull ahead of December"
+  },
+  "habits": [
+    {"task": "BCP/DR plan narratives & runbooks", "tool": "Claude Fable 5.2 / Sonnet 5.5", "shift": "Before Monday, move any saved project or API script still pinned to Sonnet 4.5 or Opus 4.8 fast mode.", "type": "tactical"},
+    {"task": "Standards summaries (ISO 22301, NIST SP 800-34, SOC 2)", "tool": "Claude Fable 5.2", "shift": "No change. Keep Fable for long-document synthesis and spot-check the clause citations.", "type": "tactical"},
+    {"task": "Vendor/architecture research", "tool": "Perplexity / Gemini 4 Neon", "shift": "Avoid Gemini 4 Argon API batch runs after Nov 30's price doubling; use Neon or Hydrogen.", "type": "tactical"},
+    {"task": "Client proposals & SOWs", "tool": "Claude / GPT-6.2 Sol", "shift": "With Astra limits about 40% tighter, keep long proposal drafting on Claude and use GPT for second-opinion passes.", "type": "tactical"},
+    {"task": "Executive decks", "tool": "Gamma 5", "shift": "No change. Gamma 5 is stable with no new release.", "type": "watch"},
+    {"task": "Stakeholder audio walkthroughs", "tool": "Grok Voice 3.0 / ChatGPT voice", "shift": "No change. Hold until Grok 5 or a new voice release lands.", "type": "watch"},
+    {"task": "Client advisory on AI data risk", "tool": "Brief + vendor terms", "shift": "Add 'model deprecation cadence' and 'connector write actions' (M365 Copilot can now modify data in connected apps) to client AI risk registers.", "type": "strategic"}
+  ],
+  "community": [
+    {"source": "r/LocalLLaMA", "signal": "Qwen's official pledge to stay open source (score ~4.5K) and a reported leak of qwen4-max / qwen4-coder-plus (score ~740).", "so_what": "Open-weights options for air-gapped DR tooling should keep improving even as Meta closes its weights."},
+    {"source": "r/LocalLLaMA", "signal": "A 2.8K-comment local-vs-cloud debate set off by Altman's criticism of local inference (score ~6.5K).", "so_what": "Useful framing for client conversations about the resilience trade-offs of self-hosted versus API models."},
+    {"source": "r/LocalLLaMA", "signal": "Local quantized models tested against Claude on 9 real bugs (score ~330).", "so_what": "Local models are viable for lower-stakes work, but the frontier gap still matters for critical runbook code."},
+    {"source": "r/ClaudeAI", "signal": "No dated top posts surfaced for this holiday week; recent digests center on prompt-only work fatigue and MCP server builds.", "so_what": "Low signal. Nothing actionable."}
+  ],
+  "watch": [
+    {"kind": "deadline", "title": "Nov 30: Sonnet 4.5 retires, Opus 4.8 fast mode ends, Gemini 4 Argon price doubles", "body": "Takes effect tomorrow. Verify model pins in every client-facing automation."},
+    {"kind": "watch", "title": "Mistral on-prem Managed Agents", "body": "Promised for late November and not shipped. Likely slipping into December, which matters for sovereign and air-gapped clients."},
+    {"kind": "watch", "title": "Grok 5 / Qwen 4 December wave", "body": "Grok 5 is overdue and Qwen 4 models have leaked. Expect a busy first half of December."},
+    {"kind": "security", "title": "M365 Copilot connector write actions (GA)", "body": "Copilot can now create, update and delete records in connected apps. Review least-privilege connector scopes and audit logging for clients."},
+    {"kind": "pricing", "title": "Notion AI credits and OpenAI Astra limits", "body": "Both moved to tighter consumption-based limits this autumn. Budget client seats accordingly."}
+  ],
+  "sources": "Sources consulted: OpenAI, Anthropic, xAI, Microsoft and Notion release notes; Releasebot; TechCrunch; SiliconANGLE; aguidetocloud; AI Signal and The Daily Claude digests; Fortune (Nov 18 outages); ITPro; and the Cloud Security Alliance."
+}
