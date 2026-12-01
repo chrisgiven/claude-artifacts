@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-30",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "ActiveCloud (Belarus) — cloud infrastructure encrypted", "tags": ["Critical", "Cloud", "Third-party"], "summary": "The Belarusian cloud provider disclosed on Nov 11 that attackers encrypted parts of its cloud infrastructure, disrupting hosted websites, corporate email and virtual servers; most services were restored by Nov 13 and it reports no evidence of customer data theft.", "source": {"name": "TechJack Solutions", "url": "https://techjacksolutions.com/?p=108481"}},
+        {"title": "Advantage Archives Inc. — claimed by INC Ransom", "tags": ["Newly claimed", "Data exposure"], "summary": "US professional-services records firm listed by INC Ransom with an attack date of Nov 13, 2026.", "source": {"name": "SOCRadar Ransomware Intelligence", "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/advantage-archives-inc-ransom-a749af0e"}},
+        {"title": "Unnamed US entity — claimed by n0n", "tags": ["Newly claimed"], "summary": "Tracker lists a US victim attacked Nov 9, 2026 and claimed by the n0n group; victim name withheld on the leak listing.", "source": {"name": "SOCRadar Ransomware Intelligence", "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/company-188-n0n-5ebf0c48"}},
+        {"title": "Everest posts 'final notice before publication'", "tags": ["Newly claimed", "Data exposure"], "summary": "Everest listed an unnamed victim (attack dated Nov 13, 2026) with a final warning before data publication.", "source": {"name": "SOCRadar Ransomware Intelligence", "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/final-notice-before-publication-everest-8cb7fb73"}},
+        {"title": "Ransomware attacks up 23% — trend reference", "tags": ["Trend", "Reference"], "summary": "Industry tracking reported a 23% rise in ransomware attacks year over year heading into Q4 2026.", "source": {"name": "Redmond Magazine", "url": "https://redmondmag.com/articles/2026/10/21/ransomware-attacks-rise-23-percent.aspx"}}
+      ],
+      "note": "Named-victim coverage for late November was thin in today's search; leak-site claims typically surface weeks after the attack."
+    },
+    "outage": {
+      "items": [
+        {"title": "Microsoft 365 outage (Nov 12–17 cluster)", "tags": ["Cloud", "High-profile"], "summary": "Microsoft 365 suffered a major service disruption during a Nov 12–17 run of large outages that also hit Workday, JPMorgan Chase and United Airlines.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}},
+        {"title": "Azure West US — ~5-hour outage after break-fix repair", "tags": ["Cloud"], "summary": "An Azure West US incident lasting 4h 57m was attributed to a break-fix repair; Microsoft has posted a final post-incident review.", "source": {"name": "Outage Atlas", "url": "https://guptadeepak.com/outage-atlas/"}},
+        {"title": "FAA air traffic network overload triggers ground stop", "tags": ["Critical", "High-profile"], "summary": "An overload of the FAA's air traffic control network forced a ground stop during the mid-November outage cluster.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}},
+        {"title": "Apple iCloud outage tied to internal update", "tags": ["Cloud"], "summary": "Apple attributed a mid-November iCloud disruption to an internal update.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}},
+        {"title": "Workday, JPMorgan Chase, United Airlines disruptions", "tags": ["Third-party", "High-profile"], "summary": "SaaS HR platform Workday, JPMorgan Chase and United Airlines each logged major outages between Nov 12 and Nov 17.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}}
+      ],
+      "note": "No confirmed November hyperscaler core-region outage at AWS or Google Cloud found; most November disruptions were SaaS and application-layer."
+    },
+    "cyber": {
+      "items": [
+        {"title": "CISA adds GPUStack, FreeSWITCH, OpenSSH, IBM Aspera Faspex to KEV", "tags": ["KEV add", "Critical"], "summary": "Four actively exploited flaws added Nov 9 with a Nov 12 federal remediation and forensic-triage deadline; GPUStack exploitation included creation of a malicious backend for persistence.", "source": {"name": "eSecurity Planet", "url": "https://www.esecurityplanet.com/vulnerabilities/news-cisa-kev-gpustack-freeswitch-openssh-ibm-november-2026/"}},
+        {"title": "Six more KEV adds: Outlook, Chrome, Barracuda, Cisco BroadWorks, Openwave", "tags": ["KEV add", "Zero-day"], "summary": "CISA added six exploited vulnerabilities spanning Microsoft Outlook, Google Chrome, Barracuda appliances, Cisco BroadWorks and Openwave Webtop; the Barracuda bugs carry an unusually short three-day deadline.", "source": {"name": "SecurityOnline", "url": "https://securityonline.info/cisa-kev-six-vulnerabilities-november-2026/"}},
+        {"title": "Ivanti Connect Secure flaws on KEV (deadline Nov 13)", "tags": ["KEV add", "Critical"], "summary": "Two Ivanti Connect Secure vulnerabilities (CVE-2026-111357, CVE-2026-118527) were added to KEV with a Nov 13 remediation deadline.", "source": {"name": "Tech Insider", "url": "https://tech-insider.org/ivanti-connect-secure-cve-2026-111357-118527-kev-deadline-nov-13-2026/"}},
+        {"title": "Adobe Commerce / Magento file-upload flaw exploited", "tags": ["KEV add", "Data exposure"], "summary": "CISA added CVE-2026-48356, an unrestricted dangerous-file upload in Adobe Commerce and Magento, to the KEV catalog.", "source": {"name": "CISA", "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4332383"}},
+        {"title": "Perforce Puppet Enterprise deserialization flaw exploited", "tags": ["KEV add", "Third-party"], "summary": "CISA added CVE-2026-115731, a deserialization of untrusted data flaw in Puppet Enterprise, a risk to configuration-management supply chains.", "source": {"name": "CISA", "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4325e4d"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "M 7.4 — 295 km ESE of Attu Station, Alaska (Nov 30)", "tags": ["M 7.4"], "summary": "Major Aleutian earthquake today with a USGS tsunami flag; PAGER alert green.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"}},
+        {"title": "M 6.7 — near Yelizovo, Kamchatka, Russia (Nov 28)", "tags": ["M 6.7"], "summary": "Strong quake 62 km NNW of Yelizovo with a tsunami flag; PAGER alert green.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"}},
+        {"title": "M 5.0 and M 4.5 — off Manhattan Beach, CA (Nov 28)", "tags": ["M 5.0"], "summary": "Two moderate quakes just offshore of the Los Angeles South Bay, a dense data-center and logistics region; PAGER alert green.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"}},
+        {"title": "M 6.4 — Mauritius–Réunion region (Nov 24)", "tags": ["M 6.4"], "summary": "Strong Indian Ocean quake, no tsunami flag; PAGER alert green.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h"}},
+        {"title": "Cyclone Murasu makes landfall in Andhra Pradesh, India", "tags": ["Tropical"], "summary": "Second cyclone to strike the Andhra Pradesh coast in under a week, landfall Nov 3.", "source": {"name": "Center for Disaster Philanthropy", "url": "https://disasterphilanthropy.org/?p=30539"}},
+        {"title": "Brazil storms: emergencies in 44 municipalities", "tags": ["Flood"], "summary": "Brazil's Civil Defense recognized emergencies in 44 municipalities across 13 states; Santa Catarina logged 671 storm incidents in 76 municipalities Nov 4–5.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-5-november-2026"}},
+        {"title": "Ecuador floods: 12 dead, 56,000+ affected", "tags": ["Flood"], "summary": "Heavy rain and flooding killed 12, affected 56,323 people and damaged 12,793 homes as of Nov 5.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-5-november-2026"}}
+      ],
+      "note": "Earthquakes from today's USGS significant-week feed; non-seismic events are early-November (no fresher items surfaced)."
+    }
+  }
+}

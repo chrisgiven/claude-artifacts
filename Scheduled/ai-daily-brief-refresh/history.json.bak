@@ -1,113 +1,5 @@
 [
   {
-    "date": "2026-09-16",
-    "providers": {
-      "OpenAI": {
-        "headline": "GPT-Live-1 launches a full-duplex voice API with 12 new voices as ChatGPT desktop adds Library sharing and an Images 2.5 refresh.",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Anthropic": {
-        "headline": "Inference hooks enter beta for Claude Enterprise, letting a security server inspect and block prompts/tool responses across the whole Claude surface.",
-        "tags": [
-          "strategic"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Google Gemini": {
-        "headline": "Gemini 3.7 Flash ships for coding and long-horizon agent work, alongside general availability of the Gemini Omni Flash video model.",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "xAI": {
-        "headline": "Grok 4.7 slips past its Sept 12 target ('needs a few more days to cook') while Grok Bot ships enterprise sales connectors.",
-        "tags": [
-          "watch"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Meta": {
-        "headline": "No new headline in 5 days; Muse Spark 1.3 and the Hatch agent's post-incident safeguards remain the latest state.",
-        "tags": [
-          "watch"
-        ],
-        "hasAlert": false,
-        "active": false
-      },
-      "Mistral": {
-        "headline": "Quiet for 14 days: OCR 4.1 GA and the Agentic Search retrieval layer stand as the latest ships; Leanstral 1.5 retires Sept 30.",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Perplexity": {
-        "headline": "No new headline in 5 days; Computer's Brain context graph, Teams app integration, and inline diff editing remain the latest state.",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Microsoft 365 Copilot": {
-        "headline": "GPT-6 Astra and a model picker split between GPT and Claude roll into Copilot Cowork, alongside a new reasoning-effort slider.",
-        "tags": [
-          "strategic"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "GitHub Copilot": {
-        "headline": "Auto model selection (efficiency/balance/intelligence tiers) rolls out across VS Code, Copilot CLI, and the GitHub Copilot app.",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Cursor": {
-        "headline": "Quiet for 11 days; Claude Fable 5.1's benchmark lead and self-hosted machines remain Cursor's latest ships.",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Gamma": {
-        "headline": "89 days quiet since the June 12 Gamma Agent/3.0 launch — no refresh in sight.",
-        "tags": [
-          "watch"
-        ],
-        "hasAlert": false,
-        "active": false
-      },
-      "Notion AI": {
-        "headline": "No new headline today; Sept 9's per-agent AI model controls and the Sept 22 Notion Mail wind-down remain the latest state.",
-        "tags": [
-          "watch"
-        ],
-        "hasAlert": false,
-        "active": false
-      }
-    },
-    "topMoves": [
-      "Anthropic inference hooks (beta) let a security server govern Claude prompts and tool output",
-      "Grok 4.7 misses its Sept 12 target, still no new ship date",
-      "OpenAI ships GPT-Live-1, a full-duplex voice API with native transcripts"
-    ],
-    "clientAlerts": [],
-    "watchItems": [
-      "NIST AI documentation draft comment window closes today",
-      "Grok 4.7 launch keeps slipping",
-      "Mistral Leanstral 1.5 retirement — Sept 30",
-      "Anthropic inference hooks beta — early governance lever",
-      "EU AI Act resilience requirements now fully applicable"
-    ]
-  },
-  {
     "date": "2026-09-17",
     "providers": {
       "OpenAI": {
@@ -6431,6 +6323,116 @@
       "Grok 5 / Qwen 4 December wave",
       "M365 Copilot connector write actions (GA)",
       "Notion AI credits and OpenAI Astra limits"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "OpenAI": {
+        "headline": "No new release in 48 hours; GPT-6.2 Astra and Sol (Nov 17) remain current.",
+        "tags": [
+          "tactical"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Anthropic": {
+        "headline": "Deprecations land today while Anthropic rebuts 'sabotage' claims and a reported $63B chip-financing deal surfaces.",
+        "tags": [
+          "alert",
+          "watch"
+        ],
+        "hasAlert": true,
+        "alertReason": "Model retirements effective Nov 30 can break pinned integrations.",
+        "active": true
+      },
+      "Google Gemini": {
+        "headline": "No new Gemini release; DeepMind's chief scientist credits AI-assisted self-improvement for a recent capability jump.",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "xAI": {
+        "headline": "Still no Grok 5; Grok 4.7 and Voice 3.0 remain the latest releases.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Meta": {
+        "headline": "No new Muse release; the confidential Muse Agent promised 'before year end' is still unshipped.",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Mistral": {
+        "headline": "Managed Agents opens in public preview, ending a month of waiting after Large 4.",
+        "tags": [
+          "strategic"
+        ],
+        "hasAlert": false,
+        "active": true
+      },
+      "Perplexity": {
+        "headline": "Teammates agents (Nov 5, Max only) are still the latest release; the Amazon cease-and-desist is unresolved.",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Microsoft 365 Copilot": {
+        "headline": "No new update; post-Ignite rollouts (merged Chat/Cowork history, connector write actions GA) continue.",
+        "tags": [
+          "tactical"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "GitHub Copilot": {
+        "headline": "No confirmed update in the last 48 hours.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Cursor": {
+        "headline": "No new update; Claude supply continues after the OpenAI model cutoff.",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Gamma": {
+        "headline": "No release in the last 48 hours; Gamma 5 is still current.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Notion AI": {
+        "headline": "No new release; the Oct 19 agents, BYOK and credit-system update is the latest.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      }
+    },
+    "topMoves": [
+      "Anthropic deprecations land today: Opus 4.8 fast mode removed, Sonnet 4.5 reportedly retired",
+      "Mistral opens Managed Agents in public preview",
+      "Anthropic answers claims that Claude 'sabotages' some work"
+    ],
+    "clientAlerts": [
+      "Anthropic model retirements take effect today (Nov 30)"
+    ],
+    "watchItems": [
+      "Anthropic retirements effective today",
+      "Mistral Managed Agents preview details",
+      "Meta confidential Muse Agent",
+      "Japan draft AI law",
+      "Anthropic capacity financing (~$63B Broadcom chips)"
     ]
   }
 ]
