@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-01",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {
+          "title": "Osaki Electric (Japan) confirms server encryption",
+          "tags": ["Critical", "High-profile"],
+          "summary": "Osaki Electric confirmed on Nov 17 that some virtual servers were encrypted after attackers entered through a VPN device; one tracker names Qilin.",
+          "source": {"name": "Eon Ransomware Incident Tracker", "url": "https://www.eon.io/ransomware-incident-tracker"}
+        },
+        {
+          "title": "Kreiskrankenhaus Greiz-Ronneburg hospital hit",
+          "tags": ["Healthcare", "Municipal"],
+          "summary": "A district-run German hospital is listed as a confirmed ransomware case (Nov 14), with extortion ongoing according to a district spokesperson.",
+          "source": {"name": "Eon Ransomware Incident Tracker", "url": "https://www.eon.io/ransomware-incident-tracker"}
+        },
+        {
+          "title": "Visa: incident at third-party provider, n0n claims theft",
+          "tags": ["Third-party", "Data exposure"],
+          "summary": "Visa acknowledged a security incident at an unnamed third-party provider and said its own systems and card data were unaffected; the n0n gang claimed the data theft.",
+          "source": {"name": "Brandefense Atlas: n0n", "url": "https://atlas.brandefense.io/ransomware-intelligence/groups/n0n"}
+        },
+        {
+          "title": "n0n leak site posts Mattel, hmv, Gannett",
+          "tags": ["Newly claimed", "Trend"],
+          "summary": "Late-November leak-site postings attributed to n0n include Mattel, hmv and Gannett; the group has listed about 284 victims since September (claims, not victim-confirmed).",
+          "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/summary/"}
+        },
+        {
+          "title": "November 2026 ransomware and breach roundup",
+          "tags": ["Reference"],
+          "summary": "Monthly roll-up of November attacks, breaches and ransomware disclosures, for victims not covered above.",
+          "source": {"name": "CM-Alliance", "url": "https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026"}
+        }
+      ],
+      "note": "No December 2026 victims are indexed yet (today is Dec 1); items are from the second half of November. Leak-site claims are unconfirmed."
+    },
+    "outage": {
+      "items": [
+        {
+          "title": "Microsoft 365 outage hits Outlook, Teams, Copilot, Exchange (Nov 12–13)",
+          "tags": ["Critical", "Cloud"],
+          "summary": "The month's largest incident lasted roughly 12 to 24 hours depending on the source; Microsoft's preliminary report blames a server change rolled out in July that failed under load.",
+          "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}
+        },
+        {
+          "title": "AWS US-EAST-1 sign-in and connectivity failures (Nov 15)",
+          "tags": ["Cloud", "High-profile"],
+          "summary": "About three hours of sign-in, sign-up and connectivity failures in US-EAST-1; AWS has not published a cause.",
+          "source": {"name": "DEV Community / Control Plane", "url": "https://dev.to/noahcontrolplane/the-november-2026-outage-wave-explained-what-broke-at-microsoft-365-the-faa-aws-chase-and-dop"}
+        },
+        {
+          "title": "November outage wave also hit FAA, Chase and United",
+          "tags": ["Trend"],
+          "summary": "Analyses tie the Microsoft 365 and AWS events to a broader November wave that affected FAA systems, Chase and United, and draw resilience lessons from it.",
+          "source": {"name": "WindowsForum", "url": "https://windowsforum.com/news/microsoft-365-faa-aws-and-apple-outages-resilience-lessons-from-november-2026.453519/"}
+        },
+        {
+          "title": "19 major hyperscaler outages in 2026 through Nov 16",
+          "tags": ["Trend", "Reference"],
+          "summary": "Control Plane's tracker (updated Nov 25) counts 19 major outages across AWS, Azure, Google Cloud and Cloudflare this year; Google Cloud's latest listed incident is from October.",
+          "source": {"name": "Control Plane", "url": "https://controlplane.com/blog/post/cloud-outage-tracker"}
+        }
+      ],
+      "note": "No hyperscaler outage reported in the past few days; items are from the past three weeks."
+    },
+    "cyber": {
+      "items": [
+        {
+          "title": "VMware vCenter auth bypass CVE-2026-123890 exploited by China-linked group",
+          "tags": ["Critical", "Zero-day", "KEV add"],
+          "summary": "Google and Mandiant tie this CVSS 9.8 bypass to ARMORY CASTLE, which exploited it from early September; CISA added it Nov 20 with a Nov 23 deadline.",
+          "source": {"name": "CISO Platform", "url": "https://www.cisoplatform.com/profiles/blogs/cve-2026-123890-vcenter-zero-day-cp"}
+        },
+        {
+          "title": "Mitel MiCollab zero-days used in data-theft campaign",
+          "tags": ["Zero-day", "KEV add", "Data exposure"],
+          "summary": "Accenture reports attackers chained several MiCollab flaws in suspected AI-assisted data theft; CISA added five to KEV, with deadlines of Nov 28 and Dec 9.",
+          "source": {"name": "SecurityWeek", "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"}
+        },
+        {
+          "title": "MONAI Label zero-day exploited by China-nexus AI agents",
+          "tags": ["Zero-day", "KEV add", "Healthcare"],
+          "summary": "Amazon says a China-nexus actor's AI agents found and exploited a path traversal in this open-source medical imaging server; CISA added it Nov 23.",
+          "source": {"name": "Security News Feed", "url": "https://securitynewsfeed.com/zero-days/"}
+        },
+        {
+          "title": "Outlook user-interaction zero-day CVE-2026-124194",
+          "tags": ["Zero-day", "KEV add"],
+          "summary": "CISA confirmed active exploitation and added the Outlook flaw to KEV on Nov 10 with a Nov 24 deadline.",
+          "source": {"name": "Cyber Security News", "url": "https://cybersecuritynews.com/active-exploitation-of-outlook-0-day-vulnerability/"}
+        },
+        {
+          "title": "CISA adds Chrome, Barracuda ESG, Cisco BroadWorks and Openwave flaws",
+          "tags": ["KEV add", "Zero-day"],
+          "summary": "Six exploited flaws were added Nov 10, including a Chrome zero-day and a Barracuda ESG root RCE chain; the Cisco BroadWorks/Openwave bug followed a Japanese exploitation alert.",
+          "source": {"name": "SecurityOnline", "url": "https://securityonline.info/cisa-kev-six-vulnerabilities-november-2026/"}
+        },
+        {
+          "title": "Perforce Puppet Enterprise deserialization RCE added to KEV",
+          "tags": ["KEV add", "Critical"],
+          "summary": "CVE-2026-115731 (CVSS 9.4) can lead to remote code execution; it was reported alongside N-able MailAssure and MONAI Label flaws on Nov 24.",
+          "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/CISA"}
+        }
+      ]
+    },
+    "physical": {
+      "items": [
+        {
+          "title": "Los Angeles emergency declared ahead of powerful storm",
+          "tags": ["Flood", "Wildfire", "Critical"],
+          "summary": "LA's mayor declared an emergency and evacuations were ordered in recent burn areas as up to 1.5 in/hr of rain raised debris-flow and mudslide risk (Nov 30).",
+          "source": {"name": "ABC News", "url": "https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639"}
+        },
+        {
+          "title": "Florida record rainfall flooding gets a major disaster declaration",
+          "tags": ["Flood", "FEMA MDD"],
+          "summary": "Record rainfall caused widespread flooding and record St. Johns River levels; FEMA lists a major disaster declaration dated Nov 26.",
+          "source": {"name": "FEMA Declarations", "url": "https://www.fema.gov/disaster/declarations"}
+        },
+        {
+          "title": "Southeast Asia: 30 disasters in one week",
+          "tags": ["Flood", "Trend"],
+          "summary": "The AHA Centre recorded 30 disasters across Southeast Asia from Nov 16 to 22, including floods, landslides and severe winds.",
+          "source": {"name": "Mesoscale News", "url": "https://www.mesoscalenews.com/p/disaster-briefs-nov-23-2026"}
+        },
+        {
+          "title": "M 7.4, 295 km ESE of Attu Station, Alaska (Nov 30)",
+          "tags": ["M 7.4"],
+          "summary": "Strong Aleutian earthquake; USGS tsunami flag set, PAGER alert green.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"}
+        },
+        {
+          "title": "M 6.8, near Nueva Palestina, Mexico (Nov 30)",
+          "tags": ["M 6.8"],
+          "summary": "Strong southern Mexico earthquake; USGS tsunami flag set, PAGER alert green.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"}
+        },
+        {
+          "title": "M 6.7, 62 km NNW of Yelizovo, Russia (Nov 28)",
+          "tags": ["M 6.7"],
+          "summary": "Kamchatka earthquake; USGS tsunami flag set, PAGER alert green.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"}
+        },
+        {
+          "title": "M 5.0 offshore Manhattan Beach, CA (Nov 28)",
+          "tags": ["M 5.0"],
+          "summary": "Moderate quake 5 km SW of Manhattan Beach, followed by an M 4.5; PAGER alert green. It hit LA-area sites days before the Nov 30 storm emergency.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"}
+        }
+      ],
+      "note": "Earthquakes come from the USGS significant-week feed. Typhoon Champi (Guam/CNMI, Oct 16 incident period) still has open FEMA declarations."
+    }
+  }
+}

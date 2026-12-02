@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "Jeld-Wen discloses data security incident after WhiteArmor leak-site claim", "tags": ["High-profile", "Newly claimed"], "summary": "Door and window maker Jeld-Wen told state regulators it detected a network disruption on Nov 17; WhiteArmor listed the company on Nov 18, though the filing does not name a ransomware group.", "source": {"name": "DWM Magazine", "url": "https://www.dwmmag.com/2026/12/01/jeld-wen-reports-data-security-incident-ransomware-claims-remain-unverified/"}},
+        {"title": "Rhysida claims Houston law firm Gibson Hill, P.C.", "tags": ["Newly claimed", "Data exposure"], "summary": "Rhysida added Gibson Hill to its leak site on Nov 28; the firm has not publicly confirmed the incident and data volumes are the attackers' own claims.", "source": {"name": "Morgan & Morgan", "url": "https://www.forthepeople.com/blog/gibson-hill-data-breach-what-information-was-exposed/"}},
+        {"title": "Inception group lists Verisk as victim (unconfirmed)", "tags": ["Newly claimed", "Third-party"], "summary": "Inception listed insurance-analytics firm Verisk on Nov 26; no company statement found, so treat as an unverified claim with potential downstream insurer exposure.", "source": {"name": "HookPhish", "url": "https://www.hookphish.com/blog/ransomware-group-inception-hits-verisk/"}},
+        {"title": "n0n gang claims data theft from Visa and JPMorgan", "tags": ["High-profile", "Third-party"], "summary": "Visa confirmed a security incident at an unnamed third-party provider but said its own systems and card data were not affected.", "source": {"name": "CM-Alliance November 2026 roundup", "url": "https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026"}}
+      ],
+      "note": "Early-month edition: no December 2026 victims indexed yet, so items are from the last two weeks of November."
+    },
+    "outage": {
+      "items": [
+        {"title": "Microsoft 365 multi-day outage (Nov 12-14)", "tags": ["Cloud", "High-profile"], "summary": "Exchange Online and Outlook were hit hardest, with Teams, Copilot and SharePoint also affected; Microsoft cited a gateway software defect and reduced capacity, not a cyberattack.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}},
+        {"title": "AWS US-EAST-1 disruption across 11 services (Nov 15)", "tags": ["Cloud"], "summary": "AWS confirmed authentication failures, sign-up errors and connectivity problems in US-EAST-1 lasting roughly three hours before full recovery.", "source": {"name": "GBHackers", "url": "https://gbhackers.com/aws-confirms-major-us-east-1-outage/"}},
+        {"title": "Apple iCloud, App Store, Music and Apple Pay disruption (Nov 17)", "tags": ["Cloud"], "summary": "Apple attributed the sign-in and service failures to an internal update; root cause has not been independently confirmed.", "source": {"name": "Windows Forum", "url": "https://windowsforum.com/news/microsoft-365-faa-aws-and-apple-outages-resilience-lessons-from-november-2026.453519/"}}
+      ],
+      "note": "No new major cloud outages reported for December 1-2; items are the November outage cluster."
+    },
+    "cyber": {
+      "items": [
+        {"title": "CISA adds Rejetto HFS and TYPO3 CMS flaws to KEV (Nov 30)", "tags": ["KEV add", "Critical"], "summary": "CVE-2026-61500 (Rejetto HTTP File Server) carries a federal remediation deadline of Dec 3; CVE-2026-125160 (TYPO3 information disclosure) is due Dec 14.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"}},
+        {"title": "CISA adds 10 KEV entries, mostly Mitel MiCollab (Nov 25)", "tags": ["KEV add"], "summary": "The batch covers multiple Mitel MiCollab flaws plus a Vates Xen Orchestra vulnerability; CISA urges all organizations, not only federal agencies, to prioritize them.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"}},
+        {"title": "Drupal Core RCE among three KEV additions (Nov 24)", "tags": ["KEV add", "Critical"], "summary": "CISA added actively exploited flaws in Drupal Core (remote code execution), Idunno AntiCsrf and Optimizely Web Experimentation.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"}},
+        {"title": "Perforce Puppet Enterprise deserialization flaw exploited (Nov 17)", "tags": ["KEV add"], "summary": "CVE-2026-115731 allows deserialization of untrusted data leading to remote code execution on configuration-management servers.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog"}},
+        {"title": "Cisco BroadWorks flaw added to KEV after JVN alert", "tags": ["KEV add", "Zero-day"], "summary": "CISA's addition follows a Japan Vulnerability Notes advisory reporting active attacks on the voice platform; the same Nov 10 batch included Barracuda and Chromium flaws.", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "Southern California: Level 4 flash-flood risk, LA evacuation orders", "tags": ["Flood", "Critical"], "summary": "A storm brought a rare 4-of-4 excessive-rainfall risk with flood watches covering 23M+ people; Los Angeles ordered evacuations of about 215 homes near wildfire burn scars.", "source": {"name": "ABC News", "url": "https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639"}},
+        {"title": "St. Johns River (Florida) hits record 18.68 ft", "tags": ["Flood"], "summary": "Record crest beat the 1953 mark, cutting road access and forcing water rescues and evacuations.", "source": {"name": "Center for Disaster Philanthropy", "url": "https://disasterphilanthropy.org/blog/what-were-watching-weekly-disaster-update-november-23-2026/"}},
+        {"title": "M 7.4 - 295 km ESE of Attu Station, Alaska (Nov 30)", "tags": ["M 7.4"], "summary": "Large Aleutian event; USGS PAGER alert level green.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"}},
+        {"title": "M 6.8 - near Nueva Palestina, Mexico (Nov 30)", "tags": ["M 6.8"], "summary": "Strong shallow-region quake in southern Mexico; USGS PAGER alert level green.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"}},
+        {"title": "M 6.7 - 62 km NNW of Yelizovo, Kamchatka (Nov 28)", "tags": ["M 6.7"], "summary": "Kamchatka event near Petropavlovsk; USGS PAGER alert level green.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"}},
+        {"title": "M 5.0 - Manhattan Beach, CA (Nov 28)", "tags": ["M 5.0"], "summary": "Moderate quake offshore of the LA metro; USGS PAGER alert level green.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"}}
+      ],
+      "note": "No December wildfire or tropical-cyclone items indexed yet; Bali floods (Nov 22, 2+ dead) omitted as minor for BC impact."
+    }
+  }
+}
