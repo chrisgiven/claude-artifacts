@@ -1,41 +1,120 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sections": {
     "ransomware": {
       "items": [
-        {"title": "Eversource listed by Whitearmor", "tags": ["Critical", "Newly claimed"], "summary": "Whitearmor posted the U.S. utility Eversource to its leak site on Nov 27 with a reported $10M bitcoin demand; the company has not confirmed the claim.", "source": {"name": "HookPhish", "url": "https://www.hookphish.com/blog/ransomware-group-whitearmor-hits-eversource/"}},
-        {"title": "Verisk claimed by Inception", "tags": ["High-profile", "Data exposure", "Newly claimed"], "summary": "Inception listed insurance-analytics firm Verisk on Nov 26 and set a Nov 27 deadline to publish allegedly stolen data; the claim is not yet verified.", "source": {"name": "HookPhish", "url": "https://www.hookphish.com/blog/ransomware-group-inception-hits-verisk/"}},
-        {"title": "n0n posts Mattel, Torrid, hmv batch", "tags": ["High-profile", "Newly claimed"], "summary": "n0n added a batch of retail and consumer brands, including Mattel, Torrid and hmv, to its leak site on Nov 25–26; the victims have not confirmed.", "source": {"name": "BreachSense", "url": "https://www.breachsense.com/ransomware-groups/n0n/"}},
-        {"title": "NVIDIA listed by The Gentlemen", "tags": ["High-profile", "Newly claimed"], "summary": "The Gentlemen claimed NVIDIA on Nov 18; the group led confirmed attacks for November, according to Comparitech's monthly roundup.", "source": {"name": "Comparitech", "url": "https://www.comparitech.com/news/ransomware-roundup-november-2026/"}},
-        {"title": "November leak-site volume hits 2026 high", "tags": ["Trend"], "summary": "Trackers counted 543 victims posted in two weeks, a 2026 record, with remote-support tools a recurring entry vector.", "source": {"name": "QUE.com", "url": "https://que.com/november-2026-ransomware-hit-a-2026-high-and-attackers-walked-in-through-remote-support-tools/"}}
+        {
+          "title": "Everest claims new victim (leak-site listing)",
+          "tags": ["Newly claimed"],
+          "summary": "SOCRadar's leak-site tracker lists a new Everest group victim discovered Nov 13, 2026; the listing carries few details and is unconfirmed by the victim.",
+          "source": {"name": "SOCRadar Ransomware Intelligence", "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/final-notice-before-publication-everest-8cb7fb73"}
+        },
+        {
+          "title": "City of McMinnville, Oregon hit by RansomHouse",
+          "tags": ["Municipal", "Reference"],
+          "summary": "BlackFog's latest monthly roundup reports a ransomware attack on the City of McMinnville, Oregon, claimed by the RansomHouse group.",
+          "source": {"name": "BlackFog", "url": "https://www.blackfog.com/the-state-of-ransomware-october-2026/"}
+        },
+        {
+          "title": "French healthcare org CNEH named by Kairos",
+          "tags": ["Healthcare", "Reference"],
+          "summary": "The Kairos ransomware group named French healthcare organization CNEH as a victim, per BlackFog's monthly tracker.",
+          "source": {"name": "BlackFog", "url": "https://www.blackfog.com/the-state-of-ransomware-october-2026/"}
+        }
       ],
-      "note": "December is 3 days old; these are the most recent named claims, from late November. All are leak-site claims, unverified by the victims."
+      "note": "Few named December 2026 victims have surfaced yet (4 days into the month); items above are the most recent verifiable claims from Oct–Nov trackers."
     },
     "outage": {
       "items": [
-        {"title": "Microsoft 365 multi-day outage (Nov 12–14)", "tags": ["Critical", "Cloud"], "summary": "Outlook, Teams, SharePoint and Copilot were disrupted for roughly 20–24 hours; Microsoft's preliminary report blames a server change that failed under load, not a cyberattack.", "source": {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/"}},
-        {"title": "AWS us-east-1 sign-in and connectivity errors (Nov 15)", "tags": ["Cloud"], "summary": "AWS us-east-1 had sign-in and connectivity errors for about 3 hours 16 minutes; AWS has not published a root cause.", "source": {"name": "DEV Community", "url": "https://dev.to/noahcontrolplane/the-november-2026-outage-wave-explained-what-broke-at-microsoft-365-the-faa-aws-chase-and-dop"}},
-        {"title": "November outage cluster: correlated fragility", "tags": ["Trend", "Reference"], "summary": "CSA analysed the November 9–17 cluster (Microsoft, AWS, FAA, Chase, United) as correlated fragility across shared dependencies.", "source": {"name": "Cloud Security Alliance", "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-november-outage-cluster-correlated-fragili/"}}
+        {
+          "title": "Astound Broadband connectivity problems across US",
+          "tags": ["Trend"],
+          "summary": "Customers in multiple US regions reported home internet and broadband outages on Dec 3, 2026; the provider had not confirmed the disruption.",
+          "source": {"name": "Sunday Guardian", "url": "https://sundayguardianlive.com/world/astound-broadband-outage-today-is-astound-down-in-the-us-users-report-home-internet-mobile-signal-broadband-problems-as-connectivity-issues-hit-customers-across-services-check-latest-status-331051"}
+        },
+        {
+          "title": "Microsoft Copilot access and login issues reported",
+          "tags": ["Cloud"],
+          "summary": "US users reported Copilot login and response-generation failures via Downdetector; based on user reports only, not a confirmed Microsoft incident.",
+          "source": {"name": "Sunday Guardian", "url": "https://sundayguardianlive.com/trending/microsoft-copilot-outage-today-is-microsoft-copilot-down-in-the-us-users-report-ai-chat-login-response-generation-access-and-service-issues-check-latest-downdetector-status-331301"}
+        },
+        {
+          "title": "Google Gemini service issues reported",
+          "tags": ["Cloud"],
+          "summary": "Users reported Gemini chatbot login, app access and response failures; status is based on crowd-sourced Downdetector reports.",
+          "source": {"name": "Sunday Guardian", "url": "https://sundayguardianlive.com/trending/google-gemini-outage-today-is-gemini-down-users-report-ai-chatbot-login-response-generation-app-access-and-google-ai-service-issues-check-latest-downdetector-status-331265/"}
+        }
       ],
-      "note": "No major cloud outage reported yet in December; items are from the November 9–17 cluster."
+      "note": "No confirmed AWS, Azure or Google Cloud hyperscaler outage found for December 2026 so far; items are user-reported disruptions."
     },
     "cyber": {
       "items": [
-        {"title": "Mitel MiCollab zero-days used in data-theft campaign", "tags": ["Zero-day", "KEV add", "Data exposure"], "summary": "Accenture says attackers chained MiCollab zero-days to reach identity infrastructure and steal business data; CISA added five MiCollab flaws to KEV, with the last one due Dec 9.", "source": {"name": "SecurityWeek", "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"}},
-        {"title": "GeoServer flaws added to KEV (Nov 27)", "tags": ["KEV add"], "summary": "CISA added CVE-2026-120705 (unauthenticated file read/SSRF) and CVE-2026-129243 (authorization bypass) in GeoServer to the KEV catalog.", "source": {"name": "CSA CISO Daily Briefing", "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261129/"}},
-        {"title": "VMware vCenter zero-day exploited by ARMORY CASTLE", "tags": ["Zero-day", "KEV add", "Critical"], "summary": "Google/Mandiant tie CVE-2026-123890 exploitation to an espionage group; CISA added it to KEV on Nov 20 with a Nov 23 federal due date.", "source": {"name": "CySecurity News", "url": "https://www.cysecurity.news/2026/11/cisa-adds-10-exploited-flaws-to-its-kev.html"}},
-        {"title": "N-able MailAssure exploited; MONAI Label zero-day", "tags": ["Zero-day", "Third-party"], "summary": "Attackers exploited an N-able MailAssure flaw, while AI agents were seen exploiting a MONAI Label zero-day (reported Nov 24).", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/zero-day"}}
+        {
+          "title": "Acronis Backup plugin for cPanel/WHM actively exploited",
+          "tags": ["KEV add", "Critical", "Data exposure"],
+          "summary": "Acronis confirmed targeted attacks on its Backup plugin for cPanel/WHM and Plesk (CVE-2026-87887, incorrect authorization leading to information disclosure); CISA added it to KEV.",
+          "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"}
+        },
+        {
+          "title": "CISA adds 10 known exploited vulnerabilities",
+          "tags": ["KEV add"],
+          "summary": "CISA added ten actively exploited flaws to the KEV catalog on Nov 25, 2026, with binding remediation deadlines for federal agencies.",
+          "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"}
+        },
+        {
+          "title": "CISA adds three KEVs including Drupal core RCE",
+          "tags": ["KEV add", "Critical"],
+          "summary": "CISA's Nov 24, 2026 alert added three exploited vulnerabilities to KEV; reporting links one to a critical Drupal core remote code execution flaw.",
+          "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"}
+        },
+        {
+          "title": "N-able MailAssure flaw under active exploitation",
+          "tags": ["Third-party", "Critical"],
+          "summary": "Attackers are exploiting a deserialization-of-untrusted-data flaw in N-able MailAssure that can lead to remote code execution, reported Nov 24, 2026.",
+          "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/zero-day?hl=en"}
+        }
       ]
     },
     "physical": {
       "items": [
-        {"title": "Southern California storm: flash floods and debris flows", "tags": ["Flood", "Critical"], "summary": "A Pacific storm dropped over 10 inches at Thousand Oaks on Dec 1, forcing rescues and burn-scar evacuations; a state of emergency was declared for LA and Ventura counties.", "source": {"name": "Weather.com", "url": "https://weather.com/2026/12/01/news/weather/liveblogs/live-updates-southern-california-catastrophic-flooding"}},
-        {"title": "M 7.4 — 295 km ESE of Attu Station, Alaska (Nov 30)", "tags": ["M 7.4"], "summary": "A large Aleutian earthquake was flagged for tsunami potential, with a green PAGER alert.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"}},
-        {"title": "M 6.8 — Nueva Palestina, Mexico (Nov 30)", "tags": ["M 6.8"], "summary": "A strong quake in Chiapas carried a green PAGER alert.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"}},
-        {"title": "M 6.7 — near Yelizovo, Kamchatka (Nov 28)", "tags": ["M 6.7"], "summary": "A strong quake struck near Petropavlovsk-Kamchatsky, with a green PAGER alert.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"}},
-        {"title": "M 5.0 — Manhattan Beach, CA (Nov 28)", "tags": ["M 5.0"], "summary": "A moderate quake was felt across the Los Angeles basin, with a green PAGER alert.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"}}
+        {
+          "title": "Historic Southern California storm: flash floods, evacuations",
+          "tags": ["Flood", "Critical"],
+          "summary": "A powerful storm Dec 1-2 dropped up to 10 inches of rain in 24 hours, triggering a rare Level 4 flood threat, burn-scar evacuations, freeway closures and at least three deaths.",
+          "source": {"name": "FOX Weather", "url": "https://www.foxweather.com/weather-news/catastrophic-flooding-swamps-southern-california-dangerous-conditions-force-evacuations-water-rescues"}
+        },
+        {
+          "title": "M 7.4 earthquake — 295 km ESE of Attu Station, Alaska",
+          "tags": ["M 7.4"],
+          "summary": "USGS recorded a M 7.4 quake in the Aleutians on Nov 30 (green PAGER alert, tsunami flag set).",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"}
+        },
+        {
+          "title": "M 6.8 earthquake — Nueva Palestina, Mexico",
+          "tags": ["M 6.8"],
+          "summary": "USGS recorded a M 6.8 quake 4 km ESE of Nueva Palestina, Mexico on Nov 30 (green PAGER alert).",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"}
+        },
+        {
+          "title": "M 6.7 earthquake — near Yelizovo, Kamchatka, Russia",
+          "tags": ["M 6.7"],
+          "summary": "USGS recorded a M 6.7 quake 62 km NNW of Yelizovo, Russia on Nov 28 (green PAGER alert).",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"}
+        },
+        {
+          "title": "M 5.0 earthquake — off Manhattan Beach, CA",
+          "tags": ["M 5.0"],
+          "summary": "USGS recorded a M 5.0 quake 5 km SW of Manhattan Beach, California on Nov 28 (green PAGER alert).",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"}
+        },
+        {
+          "title": "NOAA: very strong El Niño likely through winter 2026-27",
+          "tags": ["Trend", "Reference"],
+          "summary": "NOAA gives a >90% chance of a very strong El Niño this Northern Hemisphere winter, raising flood and storm risk for the US West Coast and Pacific.",
+          "source": {"name": "Natural Hazard News", "url": "https://zeno.fm/podcast/natural-hazard-news-and-info-tracker/episodes/extreme-weather-disasters-surge-globally-amid-warming-climate"}
+        }
       ],
-      "note": "No hurricane, typhoon or wildfire events reported for December yet; NOAA expects a very strong El Niño through Oct–Dec."
+      "note": "No active tropical cyclones or major wildfires found in early-December reporting."
     }
   }
 }
