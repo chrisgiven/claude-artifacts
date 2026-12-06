@@ -1,120 +1,46 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sections": {
     "ransomware": {
       "items": [
-        {
-          "title": "Everest claims new victim (leak-site listing)",
-          "tags": ["Newly claimed"],
-          "summary": "SOCRadar's leak-site tracker lists a new Everest group victim discovered Nov 13, 2026; the listing carries few details and is unconfirmed by the victim.",
-          "source": {"name": "SOCRadar Ransomware Intelligence", "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/final-notice-before-publication-everest-8cb7fb73"}
-        },
-        {
-          "title": "City of McMinnville, Oregon hit by RansomHouse",
-          "tags": ["Municipal", "Reference"],
-          "summary": "BlackFog's latest monthly roundup reports a ransomware attack on the City of McMinnville, Oregon, claimed by the RansomHouse group.",
-          "source": {"name": "BlackFog", "url": "https://www.blackfog.com/the-state-of-ransomware-october-2026/"}
-        },
-        {
-          "title": "French healthcare org CNEH named by Kairos",
-          "tags": ["Healthcare", "Reference"],
-          "summary": "The Kairos ransomware group named French healthcare organization CNEH as a victim, per BlackFog's monthly tracker.",
-          "source": {"name": "BlackFog", "url": "https://www.blackfog.com/the-state-of-ransomware-october-2026/"}
-        }
+        {"title": "The Gentlemen claim Queensway Carleton Hospital (Canada)", "tags": ["Healthcare", "Newly claimed"], "summary": "The Gentlemen group listed the Ottawa hospital on its leak site alongside Acutran Transformers (US) and a redacted victim claimed Dec 4; the claims are unverified.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/Si4gVioqKioqKipAdGhlZ2VudGxlbWVu"}},
+        {"title": "N0n lists US fintech/neobank (\"Company #294\")", "tags": ["Newly claimed", "Data exposure"], "summary": "A US fintech/neobank appeared on the N0n leak site on Dec 2, 2026; the victim name is pseudonymized.", "source": {"name": "HookPhish", "url": "https://www.hookphish.com/blog/ransomware-group-n0n-hits-company-294/"}},
+        {"title": "N0n claims UK luxury jewelry retailer (\"Company #329\")", "tags": ["Newly claimed"], "summary": "N0n added a UK luxury jewelry retailer to its leak site on Dec 4; the name is withheld.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI5QE4wbg"}},
+        {"title": "Payoutsking claims two US victims, 220 GB and 375 GB", "tags": ["Newly claimed", "Data exposure"], "summary": "Payoutsking posted two redacted US victims on Dec 4 and says it took 220 GB and 375 GB of data.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/TioqKipwQHBheW91dHNraW5n"}},
+        {"title": "Silent Ransom Group posts two US entries with data timers", "tags": ["Newly claimed"], "summary": "Silent Ransom Group listed two redacted US organizations on Dec 4, with \"full data timer\" countdowns running before it publishes names.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/Ui4uLiBFLi4uQFNpbGVudFJhbnNvbUdyb3Vw"}},
+        {"title": "UK ransomware payment ban in the news", "tags": ["Trend"], "summary": "This week's security roundups cover the UK's ban on ransomware payments, which affects how in-scope organizations plan recovery.", "source": {"name": "Rod Trent (Substack)", "url": "https://rodtrent.substack.com/p/security-check-in-quick-hits-woolworths"}}
       ],
-      "note": "Few named December 2026 victims have surfaced yet (4 days into the month); items above are the most recent verifiable claims from Oct–Nov trackers."
+      "note": "Most December leak-site claims are redacted or pseudonymized and unverified. No victim has publicly confirmed an attack yet this month."
     },
     "outage": {
       "items": [
-        {
-          "title": "Astound Broadband connectivity problems across US",
-          "tags": ["Trend"],
-          "summary": "Customers in multiple US regions reported home internet and broadband outages on Dec 3, 2026; the provider had not confirmed the disruption.",
-          "source": {"name": "Sunday Guardian", "url": "https://sundayguardianlive.com/world/astound-broadband-outage-today-is-astound-down-in-the-us-users-report-home-internet-mobile-signal-broadband-problems-as-connectivity-issues-hit-customers-across-services-check-latest-status-331051"}
-        },
-        {
-          "title": "Microsoft Copilot access and login issues reported",
-          "tags": ["Cloud"],
-          "summary": "US users reported Copilot login and response-generation failures via Downdetector; based on user reports only, not a confirmed Microsoft incident.",
-          "source": {"name": "Sunday Guardian", "url": "https://sundayguardianlive.com/trending/microsoft-copilot-outage-today-is-microsoft-copilot-down-in-the-us-users-report-ai-chat-login-response-generation-access-and-service-issues-check-latest-downdetector-status-331301"}
-        },
-        {
-          "title": "Google Gemini service issues reported",
-          "tags": ["Cloud"],
-          "summary": "Users reported Gemini chatbot login, app access and response failures; status is based on crowd-sourced Downdetector reports.",
-          "source": {"name": "Sunday Guardian", "url": "https://sundayguardianlive.com/trending/google-gemini-outage-today-is-gemini-down-users-report-ai-chatbot-login-response-generation-app-access-and-google-ai-service-issues-check-latest-downdetector-status-331265/"}
-        }
+        {"title": "Cloudflare Workers API / dashboard outage (Dec 1)", "tags": ["Cloud", "Third-party"], "summary": "An outage of about 3 hours hit Cloudflare's Workers API and dashboard configuration on Dec 1, 2026.", "source": {"name": "Instatus", "url": "https://instatus.com/now/cloudflare.com/outages/2026-12-01-23"}},
+        {"title": "Cloudflare R2 elevated latency in North America (Dec 4)", "tags": ["Cloud"], "summary": "Cloudflare's status history shows several Dec 4 incidents, including elevated R2 object-storage latency in North America.", "source": {"name": "Cloudflare Status", "url": "https://www.cloudflarestatus.com/history"}},
+        {"title": "AWS Middle East regions degraded (me-south-1, me-central-1)", "tags": ["Cloud"], "summary": "A third-party tracker showed AWS Bahrain and UAE regions with outages on Dec 3 while the other 30 regions were operational; check the AWS Health Dashboard to confirm.", "source": {"name": "Global Cloud Status", "url": "https://globalcloudstatus.com/"}},
+        {"title": "CRN roundup: ten major 2026 cloud outages", "tags": ["Reference", "Trend"], "summary": "A year-end roundup lists ten significant 2026 outages across AWS, Microsoft, Google Cloud and Cloudflare that cost millions.", "source": {"name": "World Today News (CRN)", "url": "https://www.world-today-news.com/crn-details-10-major-2026-cloud-outages-costing-millions-across-aws-microsoft-google-cloud-and-cloudflare/"}}
       ],
-      "note": "No confirmed AWS, Azure or Google Cloud hyperscaler outage found for December 2026 so far; items are user-reported disruptions."
+      "note": "Azure, Google Cloud and Microsoft 365 had no confirmed December incidents at search time. The AWS item comes from a third-party aggregator."
     },
     "cyber": {
       "items": [
-        {
-          "title": "Acronis Backup plugin for cPanel/WHM actively exploited",
-          "tags": ["KEV add", "Critical", "Data exposure"],
-          "summary": "Acronis confirmed targeted attacks on its Backup plugin for cPanel/WHM and Plesk (CVE-2026-87887, incorrect authorization leading to information disclosure); CISA added it to KEV.",
-          "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"}
-        },
-        {
-          "title": "CISA adds 10 known exploited vulnerabilities",
-          "tags": ["KEV add"],
-          "summary": "CISA added ten actively exploited flaws to the KEV catalog on Nov 25, 2026, with binding remediation deadlines for federal agencies.",
-          "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"}
-        },
-        {
-          "title": "CISA adds three KEVs including Drupal core RCE",
-          "tags": ["KEV add", "Critical"],
-          "summary": "CISA's Nov 24, 2026 alert added three exploited vulnerabilities to KEV; reporting links one to a critical Drupal core remote code execution flaw.",
-          "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"}
-        },
-        {
-          "title": "N-able MailAssure flaw under active exploitation",
-          "tags": ["Third-party", "Critical"],
-          "summary": "Attackers are exploiting a deserialization-of-untrusted-data flaw in N-able MailAssure that can lead to remote code execution, reported Nov 24, 2026.",
-          "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/zero-day?hl=en"}
-        }
+        {"title": "Woolworths: ~14M Australian customer records accessed", "tags": ["Critical", "High-profile", "Data exposure"], "summary": "Woolworths Group disclosed on Dec 4 that attackers got into a customer database holding about 14 million member and customer records.", "source": {"name": "Rod Trent (Substack)", "url": "https://rodtrent.substack.com/p/security-check-in-quick-hits-woolworths"}},
+        {"title": "CISA KEV: Azure API Management + two PingIDM flaws", "tags": ["KEV add", "Critical", "Cloud"], "summary": "CISA added CVE-2026-139934 (Azure APIM, CVSS 9.8) and PingIDM CVE-2026-80325/80326 on Dec 4 with a Dec 7 deadline; Norway's NSM reported the Azure flaw being used against energy companies.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"}},
+        {"title": "CISA KEV: Acronis Backup plugin authorization flaw", "tags": ["KEV add", "Third-party"], "summary": "CISA added CVE-2026-87887, an incorrect-authorization flaw in the Acronis Backup plugin, on Dec 3; federal agencies must fix it by Dec 17. Backup tooling is a direct BCDR exposure.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"}},
+        {"title": "1Password security incident under investigation", "tags": ["Credential exposure", "Third-party"], "summary": "1Password is handling a November 2026 security incident; it has not disclosed the attack vector or the impact.", "source": {"name": "CIAOPS Brief", "url": "https://blog.ciaops.com/2026/12/05/cia-brief-20261205/"}},
+        {"title": "N-able MailAssure exploited; MONAI Label zero-day", "tags": ["Zero-day", "Third-party"], "summary": "Attackers are exploiting an N-able MailAssure flaw, and AI agents were reported exploiting a MONAI Label zero-day (reported Nov 24).", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/zero-day?m=1"}},
+        {"title": "Azure secrets and Copilot data-leak exposure", "tags": ["Cloud", "Data exposure"], "summary": "A Dec 4 update covers exposed Azure secrets and Microsoft Copilot data-leakage risks for enterprise tenants.", "source": {"name": "BTI Group", "url": "https://www.btigroup.com/post/ai-cybersecurity-update-december-4-2026/"}}
       ]
     },
     "physical": {
       "items": [
-        {
-          "title": "Historic Southern California storm: flash floods, evacuations",
-          "tags": ["Flood", "Critical"],
-          "summary": "A powerful storm Dec 1-2 dropped up to 10 inches of rain in 24 hours, triggering a rare Level 4 flood threat, burn-scar evacuations, freeway closures and at least three deaths.",
-          "source": {"name": "FOX Weather", "url": "https://www.foxweather.com/weather-news/catastrophic-flooding-swamps-southern-california-dangerous-conditions-force-evacuations-water-rescues"}
-        },
-        {
-          "title": "M 7.4 earthquake — 295 km ESE of Attu Station, Alaska",
-          "tags": ["M 7.4"],
-          "summary": "USGS recorded a M 7.4 quake in the Aleutians on Nov 30 (green PAGER alert, tsunami flag set).",
-          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"}
-        },
-        {
-          "title": "M 6.8 earthquake — Nueva Palestina, Mexico",
-          "tags": ["M 6.8"],
-          "summary": "USGS recorded a M 6.8 quake 4 km ESE of Nueva Palestina, Mexico on Nov 30 (green PAGER alert).",
-          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"}
-        },
-        {
-          "title": "M 6.7 earthquake — near Yelizovo, Kamchatka, Russia",
-          "tags": ["M 6.7"],
-          "summary": "USGS recorded a M 6.7 quake 62 km NNW of Yelizovo, Russia on Nov 28 (green PAGER alert).",
-          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"}
-        },
-        {
-          "title": "M 5.0 earthquake — off Manhattan Beach, CA",
-          "tags": ["M 5.0"],
-          "summary": "USGS recorded a M 5.0 quake 5 km SW of Manhattan Beach, California on Nov 28 (green PAGER alert).",
-          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"}
-        },
-        {
-          "title": "NOAA: very strong El Niño likely through winter 2026-27",
-          "tags": ["Trend", "Reference"],
-          "summary": "NOAA gives a >90% chance of a very strong El Niño this Northern Hemisphere winter, raising flood and storm risk for the US West Coast and Pacific.",
-          "source": {"name": "Natural Hazard News", "url": "https://zeno.fm/podcast/natural-hazard-news-and-info-tracker/episodes/extreme-weather-disasters-surge-globally-amid-warming-climate"}
-        }
+        {"title": "Historic Southern California flooding; burn-scar evacuations", "tags": ["Flood", "Critical"], "summary": "Under a rare NWS Level 4 flash-flood risk, nearly 10 in. of rain fell in parts of Ventura County. Mandatory evacuations covered ~215 homes near the Palisades/Malibu burn scars, and one person is presumed dead.", "source": {"name": "NBC News", "url": "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109"}},
+        {"title": "Storm moves inland: flash-flood threat for Phoenix, Arizona and New Mexico", "tags": ["Flood"], "summary": "Forecasters expect the same system to bring flash-flood risk to the Phoenix metro and parts of New Mexico.", "source": {"name": "FOX Weather", "url": "https://www.foxweather.com/weather-news/catastrophic-flooding-swamps-southern-california-dangerous-conditions-force-evacuations-water-rescues"}},
+        {"title": "M 7.4 Aleutians: 295 km ESE of Attu Station, Alaska (Nov 30)", "tags": ["M 7.4"], "summary": "Tsunami-flagged event with a green PAGER alert, near Pacific subsea cable routes.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"}},
+        {"title": "M 6.8 Chiapas, Mexico: near Nueva Palestina (Nov 30)", "tags": ["M 6.8"], "summary": "Tsunami-flagged event with a green PAGER alert in southern Mexico.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"}},
+        {"title": "M 6.7 Kamchatka: 62 km NNW of Yelizovo, Russia (Nov 28)", "tags": ["M 6.7"], "summary": "Tsunami-flagged event with a green PAGER alert.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"}},
+        {"title": "M 6.4 Fiji region (Dec 4)", "tags": ["M 6.4"], "summary": "Deep event, no tsunami flag, green PAGER alert.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"}}
       ],
-      "note": "No active tropical cyclones or major wildfires found in early-December reporting."
+      "note": "No active tropical cyclones reported this week. The M 5.2 near Nanwalek, Alaska (Dec 2) was left out because of its small size."
     }
   }
 }
