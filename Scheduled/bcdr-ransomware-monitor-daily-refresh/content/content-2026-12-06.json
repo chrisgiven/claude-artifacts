@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-06",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {
+          "title": "Zillow Group listed on N0n ransomware leak site",
+          "tags": ["Newly claimed", "High-profile"],
+          "summary": "The N0n group added Zillow Group to its leak site on December 1, 2026; this is the group's claim and Zillow has not confirmed an incident.",
+          "source": {"name": "SharkStriker – December 2026 data breaches", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/"}
+        },
+        {
+          "title": "Costco and Autodesk appear on ransomware leak-site listings",
+          "tags": ["Newly claimed", "High-profile"],
+          "summary": "Early-December leak-site trackers list Costco and Autodesk as claimed victims; both are unverified group claims with no company confirmation so far.",
+          "source": {"name": "SharkStriker – December 2026 data breaches", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/"}
+        },
+        {
+          "title": "UK bans ransom payments by public sector and CNI operators",
+          "tags": ["Trend", "Reference"],
+          "summary": "The UK announced that public sector bodies and critical national infrastructure providers will be prohibited from paying ransoms after ransomware attacks.",
+          "source": {"name": "BleepingComputer (via SecOpsNews mirror)", "url": "https://github.com/SecOpsNews/news/issues/77918"}
+        }
+      ],
+      "note": "Few named December victims publicly confirmed yet; leak-site claims are unverified. Late-November cases (Vanderbilt/BYOD, Maersk/WhiteArmor) omitted as prior-month."
+    },
+    "outage": {
+      "items": [
+        {
+          "title": "Conga document platform outage passes nine days",
+          "tags": ["Cloud", "Critical"],
+          "summary": "Conga's core document tools have been offline since November 25, with a December 4 tracker putting the outage at roughly 223 hours and counting.",
+          "source": {"name": "OpusDocs", "url": "https://www.opusdocs.com/blog/conga-outage-security-and-stability"}
+        },
+        {
+          "title": "Intersolve gift-card platform taken offline as a precaution",
+          "tags": ["Third-party", "Cloud"],
+          "summary": "Payment provider Intersolve pulled its platform on December 2, leaving merchant gift cards such as Efteling's unusable as of December 5 with no restoration date.",
+          "source": {"name": "Deep Arrival", "url": "https://deeparrival.com/news/efteling-gift-cards-intersolve-disruption-december-2026/"}
+        },
+        {
+          "title": "OpenAI ChatGPT and Codex disrupted on consecutive days",
+          "tags": ["Cloud", "High-profile"],
+          "summary": "ChatGPT conversations and Codex services were disrupted on December 1 and again the following day, with elevated error rates also reported on the Agents API.",
+          "source": {"name": "Suara Garut", "url": "https://suaragarut.id/en/openai-chatgpt-outages-december-2026"}
+        },
+        {
+          "title": "Kagi search outage on December 2",
+          "tags": ["Cloud"],
+          "summary": "Kagi reported an approximately two-hour search disruption affecting some regions intermittently before it was resolved.",
+          "source": {"name": "Kagi Status", "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95"}
+        },
+        {
+          "title": "Fortnite login and matchmaking outage",
+          "tags": ["Cloud"],
+          "summary": "Epic Games restored Fortnite login and matchmaking within about 11 minutes on December 5; no cause has been given.",
+          "source": {"name": "Beinsure", "url": "https://beinsure.com/news/fortnite-server-outage-raises-concerns-over-gaming-infrastructure-capacity/"}
+        }
+      ],
+      "note": "No major hyperscaler (AWS/Azure/GCP) outage confirmed this month so far; items come from aggregators — verify against provider status pages."
+    },
+    "cyber": {
+      "items": [
+        {
+          "title": "DoorDash discloses breach by attackers using AI tooling",
+          "tags": ["Data exposure", "High-profile"],
+          "summary": "DoorDash is notifying users after attackers used automated AI tools to probe and breach its systems between October 22 and November 25; it says passwords and full payment data were not exposed.",
+          "source": {"name": "BleepingComputer", "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"}
+        },
+        {
+          "title": "Canadian government detects AI-enabled intrusion activity",
+          "tags": ["Trend"],
+          "summary": "Canada's government said it detected unauthorized activity on its networks that it believes involved AI-enabled tools.",
+          "source": {"name": "Help Net Security", "url": "https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools"}
+        },
+        {
+          "title": "HKICPA member data taken and offered for sale",
+          "tags": ["Data exposure"],
+          "summary": "Names, identity numbers and contact details of about 110,000 people were taken from the Hong Kong Institute of CPAs on December 4 and reportedly offered online for $300.",
+          "source": {"name": "ZeroHour daily brief", "url": "https://zerohour.day/brief/2026-12-06"}
+        },
+        {
+          "title": "Mixpanel breach via exploited third-party software flaw",
+          "tags": ["Third-party", "Data exposure"],
+          "summary": "Analytics vendor Mixpanel disclosed a breach after a flaw in third-party software was exploited; downstream customer impact is still being assessed.",
+          "source": {"name": "ZeroHour daily brief", "url": "https://zerohour.day/brief/2026-12-06"}
+        },
+        {
+          "title": "Monash IVF breach exposes fertility patient data",
+          "tags": ["Healthcare", "Data exposure"],
+          "summary": "Australian fertility provider Monash IVF disclosed a breach exposing patient data; no ransomware group has claimed it.",
+          "source": {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"}
+        }
+      ]
+    },
+    "physical": {
+      "items": [
+        {
+          "title": "California emergency for LA and Ventura counties after atmospheric river",
+          "tags": ["Flood"],
+          "summary": "California's governor declared a state of emergency for Los Angeles and Ventura counties after an atmospheric river brought heavy rain from December 1.",
+          "source": {"name": "PAHO Natural Hazards Monitoring", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}
+        },
+        {
+          "title": "Floods and landslides in São Paulo and Minas Gerais, Brazil",
+          "tags": ["Flood"],
+          "summary": "Heavy rain on November 30 – December 1 caused floods, flash floods and landslides across São Paulo and Minas Gerais states.",
+          "source": {"name": "PAHO Natural Hazards Monitoring", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}
+        },
+        {
+          "title": "M 7.4 earthquake south of the Aleutians, Alaska",
+          "tags": ["M 7.4"],
+          "summary": "A magnitude 7.4 quake struck 295 km ESE of Attu Station, Alaska on November 30 with a tsunami flag; USGS PAGER alert green.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"}
+        },
+        {
+          "title": "M 6.8 earthquake in southern Mexico",
+          "tags": ["M 6.8"],
+          "summary": "A magnitude 6.8 quake struck 4 km ESE of Nueva Palestina, Mexico on November 30 with a tsunami flag; USGS PAGER alert green.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"}
+        },
+        {
+          "title": "M 6.4 earthquake in the Fiji region",
+          "tags": ["M 6.4"],
+          "summary": "A magnitude 6.4 quake struck the Fiji region on December 4 with no tsunami flag; USGS PAGER alert green.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"}
+        }
+      ],
+      "note": "Quakes from USGS significant-week feed; no December hurricanes, typhoons or major wildfires found."
+    }
+  }
+}

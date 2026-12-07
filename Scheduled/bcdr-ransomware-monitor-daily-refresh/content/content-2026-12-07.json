@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "N0n claims Thomas Technology Partners (Canada)", "tags": ["Newly claimed", "Third-party"], "summary": "The N0n group posted Canadian technology firm Thomas Technology Partners to its leak site on Dec 7; an IT provider compromise carries downstream risk for its clients. The victim has not confirmed it.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/VGhvbWFzIFRlY2hub2xvZ3kgUGFydG5lcnNATjBu"}},
+        {"title": "N0n claims Repco (Australia)", "tags": ["Newly claimed", "High-profile"], "summary": "Australian auto-parts retailer Repco was listed by N0n on Dec 7. This is an unverified leak-site claim.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/UmVwY29ATjBu"}},
+        {"title": "N0n claims PTSolutions (US)", "tags": ["Newly claimed"], "summary": "US professional-services firm PTSolutions was posted by N0n on Dec 7. This is an unverified leak-site claim.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/UFRTb2x1dGlvbnNATjBu"}},
+        {"title": "N0n claims Udo Renner & Associates (Canada)", "tags": ["Newly claimed"], "summary": "Canadian professional-services firm Udo Renner & Associates was posted by N0n on Dec 7. This is an unverified leak-site claim.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/VWRvIFJlbm5lciAmIEFzc29jaWF0ZXNATjBu"}}
+      ],
+      "note": "Today's named victims all come from one burst of N0n leak-site posts on Dec 7. None has press coverage or confirmation from the victim yet. Other big names on tracker sidebars (Oracle, Neiman Marcus, Tractor Supply) could not be tied to a group, so they are left out."
+    },
+    "outage": {
+      "items": [
+        {"title": "Microsoft Outlook mail-flow delay (US)", "tags": ["Cloud"], "summary": "On Dec 1 a status aggregator logged delayed mail flow in Microsoft Outlook for some US users.", "source": {"name": "LiveOrDown", "url": "https://liveordown.com/outages"}},
+        {"title": "Claude AI user-reported errors", "tags": ["Cloud"], "summary": "Some US users reported 'Claude is busy right now' errors in chat and Claude Code. Anthropic's status page showed all services operational and no widespread outage was confirmed.", "source": {"name": "Sunday Guardian", "url": "https://sundayguardianlive.com/world/claude-ai-outage-today-is-claude-down-in-the-us-users-report-chat-and-claude-code-problems-as-error-message-says-claude-is-busy-right-now-check-latest-status-332560"}},
+        {"title": "Astound broadband outages in CA and IL", "tags": ["Reference"], "summary": "Outage trackers logged Astound internet outages in California and Illinois, the latest on Dec 2.", "source": {"name": "LiveOrDown", "url": "https://liveordown.com/outages"}}
+      ],
+      "note": "Searches found no major AWS, Azure or Google Cloud incident in the past two weeks. The last big hyperscaler event was the Google Cloud europe-west2-b power loss in London on Oct 20."
+    },
+    "cyber": {
+      "items": [
+        {"title": "CISA KEV: PingIDM and Azure API Management flaws", "tags": ["KEV add", "Critical", "Credential exposure"], "summary": "On Dec 4 CISA added two PingIDM flaws (CVE-2026-80325, CVE-2026-80326) and one Azure API Management flaw (CVE-2026-139934) to the KEV catalog. Federal agencies must remediate them by Dec 7.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"}},
+        {"title": "Azure APIM flaw exploited against Norwegian energy firms", "tags": ["Zero-day", "Cloud", "Critical"], "summary": "The Azure API Management flaw was reportedly exploited against Norwegian energy companies. Microsoft deployed service-side mitigations on Nov 19 and says there is no downloadable update.", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"}},
+        {"title": "CISA KEV: Acronis Backup authorization flaw", "tags": ["KEV add", "Critical"], "summary": "On Dec 3 CISA added Acronis Backup flaw CVE-2026-87887 to the KEV catalog, with a Dec 17 deadline. Exploited backup software directly threatens recovery capability.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"}},
+        {"title": "Veeam Service Provider Console flaws under exploitation", "tags": ["Third-party", "Critical"], "summary": "A CSA daily briefing cites the Canadian Centre for Cyber Security reporting active exploitation of Veeam Service Provider Console flaws. No matching CISA KEV entry was seen yet.", "source": {"name": "Cloud Security Alliance", "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261206"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "M 6.8 earthquake near Nueva Palestina, Mexico", "tags": ["M 6.8"], "summary": "Nov 30, 4 km ESE of Nueva Palestina. USGS issued a green PAGER alert and flagged the event for tsunami.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"}},
+        {"title": "California emergency over atmospheric-river flooding", "tags": ["Flood"], "summary": "On Dec 2 California's governor declared a state of emergency in Los Angeles and Ventura counties after heavy rainfall from an atmospheric river.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "Deadly flooding in Ecuador", "tags": ["Flood"], "summary": "PAHO's Dec 3 update reports 36 deaths and more than 83,000 people directly affected, citing Ecuador's risk-management secretariat.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "Floods and landslides in São Paulo and Minas Gerais, Brazil", "tags": ["Flood"], "summary": "Heavy rain on Nov 30 and Dec 1 caused floods, flash floods and landslides across both states.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "M 6.4 earthquake in the Fiji region", "tags": ["M 6.4"], "summary": "Dec 4. USGS issued a green PAGER alert and no tsunami flag.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"}},
+        {"title": "M 5.2 earthquake near Nanwalek, Alaska", "tags": ["M 5.2"], "summary": "Dec 2, 33 km WSW of Nanwalek. Followed the same day by an M 4.8 near Point MacKenzie, close to Anchorage.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"}}
+      ],
+      "note": "Searches found no December hurricane, typhoon or wildfire events. The Atlantic season has ended."
+    }
+  }
+}
