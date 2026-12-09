@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-08",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "N0n names Oracle as leak-site victim", "tags": ["High-profile", "Newly claimed"], "summary": "N0n first listed an anonymous \"Company #298\" on Dec 1 and named Oracle on Dec 7. The claim is unconfirmed by Oracle; N0n led November with 124 claims.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/T3JhY2xlQE4wbg"}},
+        {"title": "Everest claims attack on Infor (US)", "tags": ["High-profile", "Third-party", "Newly claimed"], "summary": "Everest claimed a Dec 4 breach of ERP software vendor Infor and threatened to leak data unless Infor negotiates. The claim is unverified; it carries supply-chain exposure for Infor customers.", "source": {"name": "DeXpose", "url": "https://www.dexpose.io/everest-ransomware-strikes-infor/"}},
+        {"title": "Qilin claims Di Gennaro (Germany)", "tags": ["Newly claimed"], "summary": "Qilin posted German business-services firm Di Gennaro on Dec 3, threatening full publication unless the company makes contact.", "source": {"name": "Malware News", "url": "https://malware.news/t/qilin-ransomware-attack-on-di-gennaro/127921"}},
+        {"title": "Lamashtu claims Collischan GmbH & Co. KG", "tags": ["Newly claimed"], "summary": "Lamashtu listed German manufacturer Collischan on its leak site on Dec 7, detected the same day as the attack.", "source": {"name": "Ransomware.live", "url": "https://ransomware.live/id/Q29sbGlzY2hhbiBHbWJIICYgQ28uIEtHQGxhbWFzaHR1"}},
+        {"title": "November 2026 sets new monthly record", "tags": ["Trend", "Reference"], "summary": "Comparitech reports that ransomware attacks reached an all-time monthly high in November. N0n, which emerged in September, overtook Qilin and The Gentlemen.", "source": {"name": "Comparitech", "url": "https://comparitech.com/news/ransomware-roundup-november-2026"}}
+      ],
+      "note": "Early-month victims come from leak-site aggregators and are unverified claims. No victim has confirmed an attack yet."
+    },
+    "outage": {
+      "items": [
+        {"title": "Microsoft 365 outage across 74 countries (unverified)", "tags": ["Cloud", "High-profile"], "summary": "A tracker reported a Microsoft outage that spread to 74 countries within about an hour, with a think-tank loss estimate of $7B. No source confirms that Google was down at the same time.", "source": {"name": "shattered.io", "url": "https://shattered.io/microsoft-74-country-outage-google-microsoft-down-together-dec-6/"}},
+        {"title": "AWS Middle East regions shown down", "tags": ["Cloud"], "summary": "A third-party status map on Dec 3 showed me-south-1 (Bahrain) and me-central-1 (UAE) in outage while the other 30 AWS regions were operational.", "source": {"name": "Global Cloud Status", "url": "https://globalcloudstatus.com/"}},
+        {"title": "Cloudflare DFW network performance issue", "tags": ["Cloud"], "summary": "Cloudflare had a network performance problem in Dallas–Fort Worth starting Dec 2 at 18:57 UTC; a fix was implemented and monitored.", "source": {"name": "IsInternetUp", "url": "https://www.isinternetup.com/updates/2026-12-03"}},
+        {"title": "GitHub recovers from Dec 3 disruption", "tags": ["Cloud"], "summary": "GitHub recovered from a service disruption on Dec 3; other providers reported only minor issues that day.", "source": {"name": "IsInternetUp", "url": "https://www.isinternetup.com/updates/2026-12-03"}},
+        {"title": "Conga SaaS outage", "tags": ["Cloud", "Third-party"], "summary": "Document-generation and CLM SaaS vendor Conga had a December outage; a status and timeline write-up is available.", "source": {"name": "OpusDocs", "url": "https://www.opusdocs.com/blog/conga-outage-security-and-stability"}}
+      ],
+      "note": "Coverage is thin, with mostly aggregator sources. Confirm against provider status pages before citing."
+    },
+    "cyber": {
+      "items": [
+        {"title": "DoorDash breach exposes 273M+ users", "tags": ["Critical", "High-profile", "Data exposure"], "summary": "Have I Been Pwned lists more than 273M affected customers, with names, emails, phones and delivery addresses exposed. DoorDash says the attackers used AI tools to gain access.", "source": {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"}},
+        {"title": "NRG Energy discloses customer data theft (8-K)", "tags": ["Data exposure"], "summary": "An SEC 8-K filed Dec 4 says an unauthorized third party obtained company data, including customer names and birth dates; the earliest event was Dec 3.", "source": {"name": "OpenClassActions", "url": "https://openclassactions.com/news/data-breaches/nrg-energy-data-breach-2026.php"}},
+        {"title": "N-able MailAssure flaw exploited (CVE-2026-115731)", "tags": ["Critical", "Zero-day", "Third-party"], "summary": "A CVSS 9.4 deserialization bug in N-able MailAssure is being exploited for remote code execution, which matters for MSPs running the email-security service.", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/zero-day?hl=en"}},
+        {"title": "MONAI Label zero-day exploited", "tags": ["Zero-day", "Healthcare"], "summary": "A zero-day in the MONAI Label medical-imaging AI annotation tool is under active exploitation; reported alongside the MailAssure flaw on Nov 24.", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/zero-day?hl=en"}},
+        {"title": "CISA KEV deadlines fall due Dec 9; BOD 26-04 in force", "tags": ["KEV add", "Reference"], "summary": "Two recent KEV entries carry Dec 9 federal remediation deadlines. BOD 26-04 requires federal agencies to prioritise rapid remediation of KEV vulnerabilities.", "source": {"name": "CISA via GovDelivery", "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434222d"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "California emergency: LA & Ventura flooding", "tags": ["Flood"], "summary": "The governor declared a state of emergency on Dec 2 after an atmospheric river brought heavy rain and flooding to Los Angeles and Ventura counties.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "Brazil floods and landslides in SP and MG", "tags": ["Flood"], "summary": "Rain from Nov 30 to Dec 1 caused floods, flash floods and landslides in São Paulo and Minas Gerais states.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "M 6.4 earthquake, Fiji region", "tags": ["M 6.4"], "summary": "Dec 04: an M 6.4 earthquake struck the Fiji region with a USGS green alert and no tsunami.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"}},
+        {"title": "M 5.2 earthquake near Nanwalek, Alaska", "tags": ["M 5.2"], "summary": "Dec 02: an M 5.2 earthquake struck 33 km WSW of Nanwalek, AK. USGS set the tsunami flag; no damage has been reported.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"}},
+        {"title": "M 4.0 earthquake off Manhattan Beach, CA", "tags": ["M 4.0"], "summary": "Dec 03: an M 4.0 earthquake struck 7 km WSW of Manhattan Beach in the LA metro area. No damage has been reported.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"}}
+      ],
+      "note": "NOAA reports a strengthening El Niño (81% chance of very strong Oct–Dec conditions). No December hurricane or typhoon reports have been found."
+    }
+  }
+}
