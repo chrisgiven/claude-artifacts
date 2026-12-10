@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "NYCERS vendor ransomware incident (INC claim)", "tags": ["High-profile", "Municipal", "Third-party", "Data exposure"], "summary": "The New York City Employees' Retirement System says a vendor was hit by ransomware; the INC group claims it stole member data, which NYCERS has not yet confirmed.", "source": {"name": "Open Class Actions", "url": "https://openclassactions.com/news/data-breaches/nycers-vendor-ransomware-cyber-incident-2026.php"}},
+        {"title": "Btech C (Spain) claimed by Aoqin", "tags": ["Newly claimed"], "summary": "The Aoqin group claimed a December 2 attack on Spanish industrial engineering firm Btech C and threatens to leak data; claim comes from a community post and is unverified.", "source": {"name": "Malware News", "url": "https://malware.news/t/aoqin-ransomware-attack-on-btech-c-in-spain/128076"}},
+        {"title": "Silentransomgroup posts burst of redacted victims (Dec 4-8)", "tags": ["Newly claimed", "Data exposure"], "summary": "Ransomware.live logged several new Silentransomgroup leak-site victims between Dec 4 and Dec 8, with names redacted and sectors unknown.", "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/UC4uLiBCLi4uQFNpbGVudFJhbnNvbUdyb3Vw"}},
+        {"title": "November 2026 set a new ransomware record", "tags": ["Trend", "Reference"], "summary": "Comparitech reports November 2026 was an all-time high for ransomware attacks, with a new group overtaking The Gentlemen and Qilin at the top with 124 claims.", "source": {"name": "Comparitech", "url": "https://comparitech.com/news/ransomware-roundup-november-2026"}}
+      ],
+      "note": "Few confirmed named-victim reports indexed for December yet; leak-site claims above are unverified by the victims."
+    },
+    "outage": {
+      "items": [
+        {"title": "Apple services outage: App Store, Music, TV, Podcasts", "tags": ["Cloud", "High-profile"], "summary": "Apple confirmed intermittent failures across the App Store, Apple Music, Apple TV, iTunes Store and Podcasts from about 7:37 p.m. ET Dec 8; all but the App Store were later restored.", "source": {"name": "9to5Mac", "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/"}},
+        {"title": "Cloudflare user-reported disruption coincides with Apple outage", "tags": ["Cloud", "Third-party"], "summary": "Downdetector reports for Cloudflare spiked around 7 p.m. ET Dec 8; Cloudflare's network is reported operating normally and no network-wide outage or link to Apple was established.", "source": {"name": "Beinsure", "url": "https://beinsure.com/news/cloudflare-outage-reports-surge-as-apple-services-fail-and-net-stock-drops/"}}
+      ],
+      "note": "No AWS, Azure or Google Cloud incident found for December so far; Apple's outage follows a ~6-hour internal-update outage about three weeks ago."
+    },
+    "cyber": {
+      "items": [
+        {"title": "DoorDash breach: AI-driven access to user data", "tags": ["High-profile", "Data exposure"], "summary": "DoorDash began notifying users Dec 3 that attackers using automated AI tools reached names, emails, phones and delivery addresses; HIBP puts it at 273M+ accounts, a figure DoorDash has not confirmed.", "source": {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"}},
+        {"title": "PAL CLOSET (3COINS) breach exposes 9.6M accounts", "tags": ["Data exposure", "Credential exposure"], "summary": "The Japanese retailer disclosed Dec 8 an online-store intrusion found Dec 1 that exposed names, addresses, phones, birth dates and hashed passwords for about 9.6 million members.", "source": {"name": "Open Class Actions", "url": "https://openclassactions.com/news/data-breaches/pal-closet-data-breach.php"}},
+        {"title": "CISA KEV: PingIDM and Azure API Management flaws", "tags": ["KEV add", "Critical", "Cloud"], "summary": "CISA added two Ping Identity PingIDM flaws and an Azure API Management incorrect-authorization flaw to the KEV catalog on Dec 4 under BOD 26-04.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"}},
+        {"title": "CISA KEV: Microsoft Exchange Server XSS", "tags": ["KEV add", "Zero-day"], "summary": "CISA added an actively exploited Exchange Server cross-site scripting flaw on Dec 7, with a federal remediation due date of Dec 10.", "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"}},
+        {"title": "Microsoft patches two actively exploited flaws in record release", "tags": ["Zero-day", "Critical"], "summary": "The Hacker News reports a record Microsoft security release with two flaws exploited in the wild, both now in the KEV catalog.", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"}},
+        {"title": "BreachForums hacked by rival forum", "tags": ["Credential exposure"], "summary": "A rival forum breached BreachForums and leaked about 711,500 email addresses, password hashes and private messages; HIBP added the set Dec 2.", "source": {"name": "GBHackers", "url": "https://gbhackers.com/breachforums-hacked-by-rival-forum/"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "Southern California atmospheric river flooding", "tags": ["Flood", "Critical"], "summary": "California declared a state of emergency for Los Angeles and Ventura counties on Dec 2 after an atmospheric river brought heavy rain and flooding from Dec 1.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "Brazil floods and landslides in Sao Paulo and Minas Gerais", "tags": ["Flood"], "summary": "Heavy rain Nov 30-Dec 1 caused floods, flash floods and landslides across Sao Paulo and Minas Gerais states.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "M 6.4 earthquake, Fiji region", "tags": ["M 6.4"], "summary": "USGS recorded an M 6.4 quake in the Fiji region on Dec 4; green PAGER alert, no tsunami.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"}},
+        {"title": "M 4.0 earthquake off Manhattan Beach, CA", "tags": ["M 4.0"], "summary": "An M 4.0 quake struck 7 km WSW of Manhattan Beach on Dec 3, followed by an M 3.6 off Hermosa Beach on Dec 7; no damage reported.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"}}
+      ],
+      "note": "No active hurricane, typhoon or major wildfire found for December; NOAA expects a very strong El Nino through winter 2026-27."
+    }
+  }
+}
