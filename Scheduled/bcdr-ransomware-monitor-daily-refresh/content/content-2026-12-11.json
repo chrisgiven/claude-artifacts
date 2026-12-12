@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-11",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {
+          "title": "Accenture listed by INC Ransom (claimed 35 GB theft)",
+          "tags": ["High-profile", "Newly claimed", "Data exposure", "Third-party"],
+          "summary": "INC Ransom posted Accenture to its leak site on Dec 2 claiming ~35 GB including client files; reports say Accenture is investigating an intrusion into a single environment.",
+          "source": {"name": "RansomNews", "url": "https://ransomnews.com/accenture-inc-ransom-35gb-claim-2026/"}
+        },
+        {
+          "title": "Emterra Group (Canada) claimed by The Gentlemen",
+          "tags": ["Newly claimed"],
+          "summary": "The waste-management firm was posted on Dec 10 with an estimated attack date of Dec 9; unconfirmed by the company.",
+          "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/RW10ZXJyYSBHcm91cEB0aGVnZW50bGVtZW4"}
+        },
+        {
+          "title": "Business Engineering Corporation (Japan) claimed by The Gentlemen",
+          "tags": ["Newly claimed"],
+          "summary": "Leak-site claim posted Dec 10 with an estimated attack date of Dec 7; no company confirmation found.",
+          "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/QnVzaW5lc3MgRW5naW5lZXJpbmcgQ29ycG9yYXRpb25AdGhlZ2VudGxlbWVu"}
+        },
+        {
+          "title": "SilentRansomGroup posts redacted victims pending disclosure",
+          "tags": ["Trend"],
+          "summary": "The group listed several partially redacted victims between Dec 2 and Dec 8, a pressure tactic ahead of full name publication.",
+          "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/Ui4uLiBFLi4uQFNpbGVudFJhbnNvbUdyb3Vw"}
+        },
+        {
+          "title": "November 2026 set a new record for ransomware claims",
+          "tags": ["Trend", "Reference"],
+          "summary": "Comparitech's roundup puts November at an all-time high, led by newcomer group N0n (124 claims), ahead of The Gentlemen and Qilin.",
+          "source": {"name": "Comparitech", "url": "https://comparitech.com/news/ransomware-roundup-november-2026"}
+        }
+      ],
+      "note": "Leak-site entries are attacker claims and are unverified unless the victim has confirmed them."
+    },
+    "outage": {
+      "items": [
+        {
+          "title": "Cloudflare: localized product incidents Dec 1-9",
+          "tags": ["Cloud"],
+          "summary": "Cloudflare logged several product-specific incidents in early December after a larger Dashboard failure in late November; viral claims of an internet-wide outage were overstated.",
+          "source": {"name": "Journal Arta", "url": "https://journalarta.com/en/2026/12/09/cloudflare-outage-december-2026/"}
+        },
+        {
+          "title": "Microsoft Teams meeting-join issue (Dec 3)",
+          "tags": ["Cloud"],
+          "summary": "Microsoft 365's most recent logged incident was a Dec 3 Teams problem that stopped some users joining meetings; status trackers showed the service operational by Dec 9.",
+          "source": {"name": "StatusGator", "url": "https://statusgator.com/services/microsoft-365-suite"}
+        },
+        {
+          "title": "UK survey prices the November Microsoft 365 outage",
+          "tags": ["Cloud", "Reference"],
+          "summary": "A survey published Dec 10 found affected UK staff completed only about 45% of their work during the roughly 22-hour mid-November Outlook/Teams/SharePoint outage, with firms reporting lost revenue.",
+          "source": {"name": "ITPro", "url": "https://www.itpro.com/workplace-technology/microsoft/this-sort-of-event-is-an-eye-opener-cost-of-microsoft-365-outage-laid-bare-as-uk-firms-report-lost-revenue-productivity-dips-and-reputational-damage"}
+        }
+      ],
+      "note": "No major AWS, Azure or Google Cloud incident found for December so far."
+    },
+    "cyber": {
+      "items": [
+        {
+          "title": "ASP.NET on IIS RCE (\"NemesIIS\", CVE-2026-142748) under mass exploitation",
+          "tags": ["Critical", "Zero-day", "KEV add"],
+          "summary": "An unauthenticated remote-code-execution flaw in classic ASP.NET on IIS is being exploited at scale; CISA added it to KEV on Dec 9 with a Dec 12 federal patch deadline.",
+          "source": {"name": "CEO Economy", "url": "https://ceoeconomy.com/article/critical-microsoft-iis-asp-net-flaw-under-mass-attack-cisa-orders-emer"}
+        },
+        {
+          "title": "Microsoft IIS zero-day CVE-2026-105519 patched out of band",
+          "tags": ["Critical", "Zero-day", "KEV add"],
+          "summary": "Microsoft shipped an emergency fix Dec 10 for an exploited IIS access-restriction bypass; CISA added it the same day with a Dec 13 deadline.",
+          "source": {"name": "Tenable", "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"}
+        },
+        {
+          "title": "Exchange Server zero-day (CVE-2026-145693) fixed in December Patch Tuesday",
+          "tags": ["Zero-day", "KEV add"],
+          "summary": "CISA added the exploited Exchange flaw on Dec 9; federal civilian agencies must remediate by Dec 30.",
+          "source": {"name": "Security Affairs", "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html"}
+        },
+        {
+          "title": "CISA adds six KEVs incl. Cisco Secure Email Gateway, F5, WhatsApp, Linux kernel",
+          "tags": ["KEV add"],
+          "summary": "The Dec 9 batch includes Cisco SEG (CVE-2026-131530), F5 (CVE-2026-144435, -145717), WhatsApp (CVE-2026-23871) and a Linux kernel BPF race; four entries carry a Dec 12 deadline with forensic triage.",
+          "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"}
+        },
+        {
+          "title": "CISA adds four KEVs: Palo Alto PAN-OS, JetBrains TeamCity, Fortinet, IIS",
+          "tags": ["KEV add"],
+          "summary": "The Dec 10 batch adds PAN-OS (CVE-2026-0342), TeamCity (CVE-2026-136858) and FortiAnalyzer/FortiManager (CVE-2026-147577) alongside the IIS flaw; none is yet attributed to a named actor.",
+          "source": {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"}
+        }
+      ]
+    },
+    "physical": {
+      "items": [
+        {
+          "title": "California state of emergency after atmospheric river",
+          "tags": ["Flood"],
+          "summary": "The Governor declared an emergency in Los Angeles and Ventura counties on Dec 2 after an atmospheric river caused flooding and mudslides.",
+          "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}
+        },
+        {
+          "title": "Floods and landslides in São Paulo and Minas Gerais, Brazil",
+          "tags": ["Flood"],
+          "summary": "Heavy rain in southeastern Brazil caused flooding and landslides in early December.",
+          "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}
+        },
+        {
+          "title": "M 6.4 earthquake, Fiji region (Dec 4)",
+          "tags": ["M 6.4"],
+          "summary": "USGS green alert, no tsunami.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"}
+        },
+        {
+          "title": "M 5.2 earthquake near Minto, Alaska (Dec 11)",
+          "tags": ["M 5.2"],
+          "summary": "USGS green alert, no tsunami.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"}
+        }
+      ],
+      "note": "Off-season for Atlantic and Pacific tropical cyclones; no December hurricane, typhoon or wildfire reports found."
+    }
+  }
+}
