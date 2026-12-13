@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-12",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {
+          "title": "Labcorp Holdings claimed by Inception",
+          "tags": ["High-profile", "Healthcare", "Newly claimed"],
+          "summary": "The Inception group posted Labcorp on Dec 10 and claims 52 GB of data; the claim is unverified.",
+          "source": {"name": "Ransomware.live", "url": "https://ransomware.live/id/TGFiY29ycCBIb2xkaW5ncyBJbmMuQEluY2VwdGlvbg=="}
+        },
+        {
+          "title": "AbbVie claimed by Inception",
+          "tags": ["High-profile", "Healthcare", "Newly claimed"],
+          "summary": "The same group listed the drugmaker AbbVie on its leak site on Dec 4; the claim is unverified.",
+          "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/QWJiVmllIEluYy5ASW5jZXB0aW9u"}
+        },
+        {
+          "title": "\"Hamilton\" claimed by Dark Project",
+          "tags": ["Newly claimed", "Data exposure"],
+          "summary": "Posted Dec 11 with an estimated attack date of Dec 9; the group claims over 900 GB and sets a Dec 21 publication deadline. We could not confirm which Hamilton organization is meant.",
+          "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/SGFtaWx0b25ARGFyayBQcm9qZWN0"}
+        },
+        {
+          "title": "Trident Wines claimed by Dark Project",
+          "tags": ["Newly claimed", "Data exposure"],
+          "summary": "Also posted Dec 11, with the group alleging more than 297 GB of confidential data was stolen; the claim is unverified.",
+          "source": {"name": "Ransomware.live", "url": "https://www.ransomware.live/id/VHJpZGVudCBXaW5lc0BEYXJrIFByb2plY3Q"}
+        },
+        {
+          "title": "Zillow Group claimed by N0n",
+          "tags": ["High-profile", "Newly claimed"],
+          "summary": "A December breach roundup reports that N0n listed Zillow on Dec 1; the claim is unverified.",
+          "source": {"name": "SharkStriker", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/"}
+        },
+        {
+          "title": "Autodesk claimed by N0n",
+          "tags": ["High-profile", "Newly claimed"],
+          "summary": "The same roundup reports an N0n claim against Autodesk dated Dec 1; the claim is unverified.",
+          "source": {"name": "SharkStriker", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/"}
+        },
+        {
+          "title": "Costco claimed by N0n",
+          "tags": ["High-profile", "Newly claimed"],
+          "summary": "The same roundup reports an N0n claim against Costco dated Dec 1; the claim is unverified.",
+          "source": {"name": "SharkStriker", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/"}
+        },
+        {
+          "title": "Whiting-Turner claimed by Takashi",
+          "tags": ["Newly claimed"],
+          "summary": "The same roundup lists Whiting-Turner as a December claim by the Takashi group; the claim is unverified.",
+          "source": {"name": "SharkStriker", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/"}
+        }
+      ],
+      "note": "All entries are attacker leak-site claims, not confirmed incidents. Details come from search summaries of the linked pages."
+    },
+    "outage": {
+      "items": [
+        {
+          "title": "AWS Bahrain and UAE regions still listed as down",
+          "tags": ["Cloud"],
+          "summary": "A status aggregator showed 30 of 32 AWS regions operational on Dec 12, with me-south-1 and me-central-1 still out after physical damage that began Mar 1-2. Another tracker shows AWS as operational overall, so check the AWS Health Dashboard.",
+          "source": {"name": "Global Cloud Status", "url": "https://globalcloudstatus.com/"}
+        },
+        {
+          "title": "Localized incidents at Twilio, Cloudflare, Akamai and Slack",
+          "tags": ["Cloud", "Third-party"],
+          "summary": "Daily reports for Dec 5-12 show provider-specific incidents; the Dec 12 report found no internet-wide outage.",
+          "source": {"name": "IsInternetUp", "url": "https://www.isinternetup.com/outages"}
+        },
+        {
+          "title": "Reference: half of major cloud outages crossed regions",
+          "tags": ["Cloud", "Reference"],
+          "summary": "An Oct 26 review of 62 major outages from 2020 to October 2026 found 31 hit more than one region or a global service, with a median duration of 6 hours 8 minutes.",
+          "source": {"name": "Control Plane", "url": "https://controlplane.com/blog/post/cloud-outage-report-2026"}
+        }
+      ],
+      "note": "No new widespread AWS, Azure or Google Cloud outage found for December so far."
+    },
+    "cyber": {
+      "items": [
+        {
+          "title": "Microsoft IIS zero-day CVE-2026-105519: federal deadline is Dec 13",
+          "tags": ["Critical", "Zero-day", "KEV add"],
+          "summary": "Microsoft shipped out-of-band Windows updates on Dec 10 for this exploited flaw (CVSS 8.1), and most packages need a restart. CISA added it to KEV the same day.",
+          "source": {"name": "Tenable", "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"}
+        },
+        {
+          "title": "Exchange Server zero-day: federal mitigation deadline passed Dec 10",
+          "tags": ["Zero-day", "KEV add"],
+          "summary": "CISA tagged an Exchange cross-site scripting flaw as actively exploited and ordered federal agencies to secure servers by Thursday, Dec 10. Check Microsoft's advisory for current patch status.",
+          "source": {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"}
+        },
+        {
+          "title": "Mitel confirms MiCollab zero-days were exploited",
+          "tags": ["Zero-day", "KEV add", "Data exposure"],
+          "summary": "Mitel confirmed exploitation in a Dec 4 update, after Accenture researchers tied several MiCollab flaws to a data theft campaign. CISA added five of them to KEV on Nov 25.",
+          "source": {"name": "SecurityWeek", "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"}
+        }
+      ]
+    },
+    "physical": {
+      "items": [
+        {
+          "title": "Southern California storm: flooding and mudslides",
+          "tags": ["Flood"],
+          "summary": "Nearly 10 inches of rain fell in 24 hours in early December, causing at least one death and cutting power to more than 29,000 customers.",
+          "source": {"name": "Center for Disaster Philanthropy", "url": "https://disasterphilanthropy.org/blog/what-were-watching-weekly-disaster-update-november-30-2026/"}
+        },
+        {
+          "title": "Death Valley flood closes California 190",
+          "tags": ["Flood"],
+          "summary": "Furnace Creek received 1.73 inches of rain on Dec 1-2, a December record, and the highway was shut for about 24 hours.",
+          "source": {"name": "Earth.com", "url": "https://earth.com/earth-science/death-valley-flood-december-2026-record-rain"}
+        },
+        {
+          "title": "Landslide in Viga, Catanduanes, Philippines",
+          "tags": [],
+          "summary": "A Dec 1 landslide killed at least four people.",
+          "source": {"name": "Center for Disaster Philanthropy", "url": "https://disasterphilanthropy.org/blog/what-were-watching-weekly-disaster-update-november-30-2026/"}
+        },
+        {
+          "title": "Storm damages displacement camps in Gaza",
+          "tags": ["Flood"],
+          "summary": "Heavy rain and wind on Dec 2 flooded or damaged more than 20,000 tents.",
+          "source": {"name": "Center for Disaster Philanthropy", "url": "https://disasterphilanthropy.org/blog/what-were-watching-weekly-disaster-update-november-30-2026/"}
+        },
+        {
+          "title": "M 5.2 earthquake near Minto, Alaska (Dec 11)",
+          "tags": ["M 5.2"],
+          "summary": "Centered 8 km NNW of Minto; USGS green alert, no tsunami flag.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"}
+        },
+        {
+          "title": "M 3.6 earthquake off Hermosa Beach, California (Dec 7)",
+          "tags": ["M 3.6"],
+          "summary": "Centered 9 km WSW of Hermosa Beach; no tsunami flag.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"}
+        }
+      ],
+      "note": "No active hurricanes or typhoons found in today's search."
+    }
+  }
+}
