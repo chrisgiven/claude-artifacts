@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.5.0] - 2026-12-14
+
+### Added
+- **Private Lab cards**: a `labCards` list in the NAS-only `services.json` builds whole cards at runtime, so a project can appear on the hub without its name or text entering this public repo. Entries are escaped text; they count in the KPIs, filters, search and jump palette
+
 ## [1.4.1] - 2026-10-29
 
 ### Changed

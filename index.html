@@ -960,7 +960,7 @@ function countTo(el,n){
 }
 
 // ---------- card index (used by KPIs, filters and the palette) ----------
-const cards=$$('.card').map((el,i)=>{
+const readCard=(el,i)=>{
   const section=el.closest('section').id;
   const hot=$('.tag.hot',el);
   el.style.viewTransitionName='card-'+i;
@@ -972,10 +972,11 @@ const cards=$$('.card').map((el,i)=>{
     cat:hot?hot.textContent.trim().toLowerCase():'',
     text:el.textContent.toLowerCase().replace(/\s+/g,' ')
   };
-});
+};
+const cards=$$('.card').map(readCard);
 
 // hero pulse + SYS / LAB row, computed from the cards so they never go stale
-(()=>{
+const paintPulse=()=>{
   const lab=cards.filter(c=>c.section==='lab');
   const live=lab.filter(c=>c.status==='live').length,wip=lab.length-live;
   countTo($('#k-lab'),lab.length);
@@ -985,7 +986,8 @@ const cards=$$('.card').map((el,i)=>{
   countTo($('#k-intel'),cards.filter(c=>c.section==='intel').length);
   const building=lab.filter(c=>c.status==='wip').map(c=>c.title.split(' — ')[0]);
   if(building.length)$('#lab-det').textContent=building.join(' · ');
-})();
+};
+paintPulse();
 
 // pointer spotlight on cards
 if(matchMedia('(hover:hover)').matches){
@@ -1042,6 +1044,12 @@ if(matchMedia('(hover:hover)').matches){
     const b=e.target.closest('.chip');if(!b)return;
     $$('.chip',bar).forEach(x=>x.setAttribute('aria-pressed',x===b));
     filter=b.dataset.f;run();
+  });
+  // Private cards arrive after load; count and filter them like the rest.
+  document.addEventListener('hub:card',e=>{
+    const c=e.detail;lab.push(c);
+    ['all',c.status,'cat:'+c.cat].forEach(f=>{const n=$('.chip[data-f="'+CSS.escape(f)+'"] .n',bar);if(n)n.textContent=+n.textContent+1});
+    apply();
   });
   let t;
   $('#lab-q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{q=e.target.value.trim().toLowerCase();run()},120)});
@@ -1222,6 +1230,19 @@ if(matchMedia('(hover:hover)').matches){
     .then(cfg=>{
       // Private URLs for Lab cards live here too, so the public HTML never carries them.
       // Off-network this fetch fails and those cards simply stay unclickable.
+      // Whole cards can be private too: `labCards` entries are escaped text, never HTML.
+      ((cfg&&cfg.labCards)||[]).forEach(d=>{
+        const el=document.createElement('a'),wip=d.status==='wip';
+        el.className='card reveal '+(wip?'s-wip':'s-live');
+        if(/^(\/(?!\/)|https?:)/.test(d.url||''))el.setAttribute('href',d.url);
+        const tags=(d.tags||[]).map((t,i)=>'<span class="tag'+(i?'':' hot')+'">'+esc(t)+'</span>').join('');
+        el.innerHTML='<div class="card-meta"><span class="code">'+esc(d.code||'LAB')+'</span><span class="stat">'+(wip?'In progress':'Live')+'</span></div>'
+          +'<h3>'+esc(d.title||'')+'</h3><p>'+esc(d.text||'')+'</p><div class="card-foot">'+tags+'<span class="go">Open →</span></div>';
+        $('#lab .grid').appendChild(el);
+        const c=readCard(el,cards.length);cards.push(c);
+        document.dispatchEvent(new CustomEvent('hub:card',{detail:c}));
+        paintPulse();
+      });
       const links=(cfg&&cfg.links)||{};
       $$('[data-svc-link]').forEach(el=>{const u=links[el.getAttribute('data-svc-link')];if(u)el.setAttribute('href',u)});
 

@@ -34,3 +34,7 @@ scp -i ~/.ssh/id_nas "$(cat ~/.config/claude-artifacts/nas-host)":/volume1/Web/p
 Adding a Lab card whose URL is private: give the `<a class="card">` no `href`, add
 `data-svc-link="<key>"`, and put the real URL under `links` in `services.json` on the
 NAS. Never commit that file.
+
+If the card's name or text is private too, add no HTML. Put an entry in `labCards` in
+`services.json`: `code`, `title`, `text`, `status` (`live` or `wip`), `url`, `tags` (use an
+existing category as the first tag, so its filter chip counts the card).
