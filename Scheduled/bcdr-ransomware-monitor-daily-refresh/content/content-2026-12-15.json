@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-15",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "Clinique Bizet (Paris) — ~150 operations cancelled", "tags": ["Healthcare", "Critical"], "summary": "A ransomware attack on the Paris clinic forced cancellation of nearly 150 operations; the Paris prosecutor's cybercrime unit has opened an investigation and a ransom demand was reported.", "source": {"name": "CyberBreaches.org", "url": "https://www.cyberbreaches.org/en/incidents/clinique-bizet-2026-12-07"}},
+        {"title": "South Korea medical IT provider — 5 hospitals encrypted", "tags": ["Healthcare", "Third-party"], "summary": "Attackers breached a medical IT supplier and pivoted to its clients; police restored 6.27M encrypted files at five facilities and took preventive steps at 136 hospitals and clinics.", "source": {"name": "UPI", "url": "https://www.upi.com/Top_News/World-News/2026/12/08/ransomeware-hospitals/2361796771236"}},
+        {"title": "Hagen hospital (Germany) — operations disrupted", "tags": ["Healthcare"], "summary": "A reported cyberattack disrupted hospital operations in Hagen; full scope still under investigation.", "source": {"name": "KonBriefing", "url": "https://konbriefing.com/en-topics/cyber-attacks.html"}},
+        {"title": "N0n drives record ransomware volume", "tags": ["Trend"], "summary": "Comparitech reports November 2026 set an all-time high for ransomware attacks, with the N0n group (emerged Sep 2026) claiming 124 attacks.", "source": {"name": "Comparitech", "url": "https://comparitech.com/news/ransomware-roundup-november-2026"}}
+      ],
+      "note": "Thin named-victim coverage for December in search indexes; leak-site trackers (ransomware.live, SOCRadar) recommended for full claim lists."
+    },
+    "outage": {
+      "items": [
+        {"title": "Azure Storage multi-region disruption (Dec 13)", "tags": ["Cloud", "Critical"], "summary": "Azure Storage degraded across several regions from ~17:30 UTC Dec 13, with roughly 10.5 hours of disruption reported and uneven recovery by service.", "source": {"name": "Sportskeeda Tech", "url": "https://tech.sportskeeda.com/laptops/how-long-microsoft-azure-down-for"}},
+        {"title": "Microsoft 365 image-generation outage (Dec 12)", "tags": ["Cloud"], "summary": "StatusGator logged an M365 apps disruption from 12:09 to 17:45 UTC on Dec 12.", "source": {"name": "StatusGator", "url": "https://statusgator.com/services/microsoft-365-apps/outage-history"}},
+        {"title": "Cloudflare R2 latency and incident cluster (Dec 1–9)", "tags": ["Cloud", "Third-party"], "summary": "Several Cloudflare incidents early in the month, including a North America R2 upstream latency event lasting 4h18m.", "source": {"name": "Journal Arta", "url": "https://journalarta.com/en/2026/12/09/cloudflare-outage-december-2026/"}},
+        {"title": "GitHub Actions delays (Dec 2)", "tags": ["Cloud"], "summary": "Actions runs, webhooks, notifications and PRs lagged for about 4.5 hours while GitHub added capacity.", "source": {"name": "AppleScoop timeline", "url": "https://applescoop.org/story/every-major-outage-december-2026-timeline-so-far"}},
+        {"title": "Verizon wireless outage (Dec 7)", "tags": ["Third-party"], "summary": "Roughly one-hour outage with user reports peaking at 1,750 per hour.", "source": {"name": "Instatus", "url": "https://instatus.com/now/verizon.com/outages/2026-12-07-04"}},
+        {"title": "Cuba nationwide blackout (from Dec 4)", "tags": ["Critical"], "summary": "Grid collapse left the country dark with restoration expected to take at least 72 hours.", "source": {"name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/2024%E2%80%932026_Cuba_blackouts"}}
+      ],
+      "note": "Durations come from aggregators and news timelines, not verified against official provider status pages."
+    },
+    "cyber": {
+      "items": [
+        {"title": "CISA adds six KEVs (Dec 9) — Microsoft, F5, Cisco, Linux, Meta", "tags": ["KEV add", "Critical"], "summary": "Six actively exploited flaws added with a Dec 12 federal deadline; guidance also calls for forensic triage for prior compromise.", "source": {"name": "SecurityOnline", "url": "https://securityonline.info/cisa-kev-catalog-additions-net-f5-bigip-cisco/"}},
+        {"title": "Cisco Secure Email Gateway CVE-2026-131530 exploited", "tags": ["Zero-day", "KEV add"], "summary": "Cisco confirmed active exploitation in December yielding root access; update the anti-spam engine now.", "source": {"name": "Rescana", "url": "https://rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now"}},
+        {"title": "Vite CVE-2026-140097 (CVSS 9.1) used to drop Havoc C2", "tags": ["KEV add"], "summary": "Internet-facing Vite dev servers exploited to install Havoc; added to KEV Dec 11 with a Dec 14 deadline.", "source": {"name": "Carthage Electronics CVE brief", "url": "https://carthageelectronics.com/december-11-2026-cve-threat-brief/"}},
+        {"title": "Rhode Island health system breach via legal services vendor", "tags": ["Data exposure", "Healthcare", "Third-party"], "summary": "Patient information exposed through an external legal services provider.", "source": {"name": "KonBriefing", "url": "https://konbriefing.com/en-topics/cyber-attacks-usa.html"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "M 5.4 — 73 km ENE of Dingxi, China (Dec 13)", "tags": ["M 5.4"], "summary": "USGS yellow alert; no tsunami.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"}},
+        {"title": "M 5.2 — near Minto, Alaska (Dec 11)", "tags": ["M 5.2"], "summary": "USGS green alert; no tsunami.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"}},
+        {"title": "Ontario–Northeast windstorm: 948K without power", "tags": ["High-profile"], "summary": "A December windstorm peaked at ~948,000 customers out across Ontario and the US Northeast.", "source": {"name": "Steagall storm tracker", "url": "https://steagall.net/storms/ontario-windstorm-december-2026"}},
+        {"title": "Southern California atmospheric river — state emergency", "tags": ["Flood"], "summary": "Governor declared an emergency in Los Angeles and Ventura counties after heavy rain and flooding from Dec 1.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "EF3 tornado — Oklahoma/Arkansas (Dec 6)", "tags": ["High-profile"], "summary": "36 injured in Siloam Springs, Arkansas; no fatalities reported.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026"}},
+        {"title": "Ecuador El Niño flooding — 46 deaths", "tags": ["Flood"], "summary": "Since late August, flooding has killed 46 and affected ~179,000 people as of Dec 6.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026"}}
+      ],
+      "note": "Atlantic tropical activity quiet; El Niño shifting storm risk to the Pacific."
+    }
+  }
+}
