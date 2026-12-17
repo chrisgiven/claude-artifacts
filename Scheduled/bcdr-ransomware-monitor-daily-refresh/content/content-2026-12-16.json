@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-16",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "Prada Group claimed by Emperador", "tags": ["Newly claimed", "High-profile"], "summary": "Emperador listed Italian luxury house Prada Group on its leak site on Dec 15; the claim is unconfirmed by the company.", "source": {"name": "DeXpose", "url": "https://www.dexpose.io/emperador-ransomware-hits-prada-group/"}},
+        {"title": "Gucci claimed by Emperador", "tags": ["Newly claimed", "High-profile"], "summary": "Same-day Emperador claim against Gucci, with a reported $600K ransom demand in BTC or XMR; unverified.", "source": {"name": "DeXpose", "url": "https://www.dexpose.io/emperador-ransomware-targets-italian-fashion-icon-gucci/"}},
+        {"title": "GreatGray (US financial services) claimed by 2027 DataLeaks", "tags": ["Newly claimed"], "summary": "The 2027 DataLeaks group claimed an attack on US retirement/financial services firm GreatGray on Dec 14.", "source": {"name": "DeXpose", "url": "https://www.dexpose.io/2027-dataleaks-targets-greatgray-in-ransomware-attack/"}},
+        {"title": "NYCERS pension data theft claimed by INC Ransom", "tags": ["Municipal", "Third-party", "Data exposure"], "summary": "INC Ransom claimed 40+ GB including SSNs on Dec 6; the NYC Comptroller confirmed a third-party vendor breach on Dec 7.", "source": {"name": "Local 3652", "url": "https://local-3652.com/blog-posts/december-2026-nycers-cyberattack"}},
+        {"title": "Pacific Capital (US insurance) and Intmed (Brazil) listed", "tags": ["Newly claimed"], "summary": "Qilin claimed US insurer Pacific Capital and Rhysida was reported against Brazilian consultancy Intmed on Dec 10; aggregator-sourced.", "source": {"name": "DeXpose", "url": "https://www.dexpose.io/category/ransomware-attacks/"}},
+        {"title": "November 2026 set a new monthly record", "tags": ["Trend"], "summary": "Comparitech reports November 2026 attacks hit an all-time high, with the N0n group alone posting 124 claims.", "source": {"name": "Comparitech", "url": "https://comparitech.com/news/ransomware-roundup-november-2026"}}
+      ],
+      "note": "Most December claims are from leak-site aggregators and unconfirmed by victims."
+    },
+    "outage": {
+      "items": [
+        {"title": "Meta outage hits Instagram, Facebook, WhatsApp (Dec 13)", "tags": ["High-profile"], "summary": "Media upload and sending failures drew 14K+ Instagram and 7.5K+ Facebook reports, attributed to a routine maintenance operation and largely restored the same day.", "source": {"name": "Fox Business", "url": "https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage"}},
+        {"title": "Schwab thinkorswim login and alert failures", "tags": ["Cloud"], "summary": "Users reported login problems, app freezes and stopped trading alerts at roughly 10x normal report volume; crowdsourced, not confirmed by Schwab.", "source": {"name": "Sunday Guardian", "url": "https://sundayguardianlive.com/world/thinkorswim-down-in-us-today-is-thinkorswim-down-right-now-61-users-report-login-problems-as-app-freezes-and-trading-alerts-stop-working-check-latest-outage-update-336980/"}}
+      ],
+      "note": "No major AWS, Azure or Google Cloud incident surfaced for December 2026 in today's searches."
+    },
+    "cyber": {
+      "items": [
+        {"title": "CISA adds six KEVs with 3-day patch deadline", "tags": ["KEV add", "Critical"], "summary": "Dec 9 batch covers Microsoft, F5, Cisco, Linux and Meta flaws; three critical RCEs were due Dec 12 with forensic triage required under BOD 26-04.", "source": {"name": "CISA", "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/435cb4d"}},
+        {"title": "Cisco Secure Email Gateway CVE-2026-131530 exploited", "tags": ["Zero-day", "KEV add"], "summary": "Code-injection flaw in Cisco Secure Email Gateway exploited for root access; update the anti-spam engine now.", "source": {"name": "Rescana", "url": "https://rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now"}},
+        {"title": "Vite CVE-2026-140097 (CVSS 9.1) added to KEV", "tags": ["KEV add", "Third-party"], "summary": "Unit 42 observed in-the-wild exploitation of the Vite dev-server flaw; added Dec 11 with a Dec 14 due date. Reports of Havoc C2 delivery are unverified.", "source": {"name": "Carthage Electronics CVE brief", "url": "https://carthageelectronics.com/december-11-2026-cve-threat-brief/"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "Southern California atmospheric river: emergency declared", "tags": ["Flood"], "summary": "Governor declared a state of emergency for Los Angeles and Ventura counties on Dec 2 after heavy rainfall from an atmospheric river.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "Ecuador El Niño flooding: 46 dead, 51K homes damaged", "tags": ["Flood"], "summary": "Ecuador's risk agency reports 46 deaths and 51,064 homes damaged from El Niño rain between Aug 29 and Dec 6.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026"}},
+        {"title": "Brazil floods and landslides in São Paulo, Minas Gerais", "tags": ["Flood"], "summary": "Heavy rain Nov 30 – Dec 1 triggered floods, flash floods and landslides across two states.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "EF3 tornado, Oklahoma and Arkansas", "tags": ["Reference"], "summary": "An EF3 tornado injured 36 people in Siloam Springs, Arkansas; no fatalities reported.", "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026"}},
+        {"title": "M 5.4, 73 km ENE of Dingxi, China (Dec 13)", "tags": ["M 5.4"], "summary": "USGS yellow PAGER alert; no tsunami.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"}},
+        {"title": "M 5.2, 8 km NNW of Minto, Alaska (Dec 11)", "tags": ["M 5.2"], "summary": "USGS green alert; no tsunami.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"}}
+      ],
+      "note": "Munich Re puts 2026 tropical cyclone losses at ~$25B through Nov 30, well below average; no December wildfire items found."
+    }
+  }
+}
