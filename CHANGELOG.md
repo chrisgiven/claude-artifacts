@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.5.1] - 2026-12-19
+
+### Added
+- **Family Cookbook**: Lemon Ricotta Pancakes recipe with photo, and a photo for the Crab Boil-Injected Deep Fried Turkey
+
+### Fixed
+- Cookbook serving scaling mishandled mixed numbers and ranges (doubling "1½ cups" gave "2½ cups")
+- Cookbook step circles were blank; they now show step numbers
+- Cookbook header recipe count now follows the recipe list
+
 ## [1.5.0] - 2026-12-14
 
 ### Added
