@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-18",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {
+          "title": "City of Alamogordo, NM hit by ransomware",
+          "tags": ["Municipal", "Data exposure"],
+          "summary": "The city says a Dec 11 ransomware attack forced all major systems offline; police, fire and dispatch access was restored first, and sensitive personal data may have been accessed.",
+          "source": {"name": "KVIA", "url": "https://kvia.com/news/2026/12/16/city-of-alamogordo-reports-ransomware-cyberattack/"}
+        },
+        {
+          "title": "Cape Breton Regional Municipality ransomware attack",
+          "tags": ["Municipal"],
+          "summary": "The Nova Scotia municipality reported a ransomware attack that took parts of its infrastructure offline; reported via an aggregator, primary notice not yet confirmed.",
+          "source": {"name": "KonBriefing", "url": "https://konbriefing.com/en-topics/cyber-attacks.html"}
+        },
+        {
+          "title": "Akira ransomware infrastructure disrupted",
+          "tags": ["High-profile", "Trend"],
+          "summary": "Europol, Eurojust and the US DOJ said on Dec 14 a coordinated operation seized or disrupted more than 300 Akira servers and domains.",
+          "source": {"name": "Seimless", "url": "https://www.seimless.com/akira-ransomware-takedown-operation-dystopia-ransomware-protection-services/"}
+        },
+        {
+          "title": "November 2026 sets new ransomware record; N0n tops claims",
+          "tags": ["Trend", "Reference"],
+          "summary": "Comparitech's November roundup reports an all-time monthly high, with the N0n group's 124 claims overtaking Qilin and The Gentlemen.",
+          "source": {"name": "Comparitech", "url": "https://comparitech.com/news/ransomware-roundup-november-2026"}
+        }
+      ],
+      "note": "Few named December victims indexed yet; leak-site trackers (ASEC week 3 Dec) are the next place to look."
+    },
+    "outage": {
+      "items": [
+        {
+          "title": "Azure Storage multi-region outage (Dec 13-14)",
+          "tags": ["Cloud", "Critical", "Third-party"],
+          "summary": "Storage node failures from ~17:20 UTC Dec 13 cascaded across dependent Azure services in several regions for roughly 9+ hours, hitting customers including IndiGo; Microsoft says it was not a cyberattack.",
+          "source": {"name": "FourWeekMBA", "url": "https://fourweekmba.com/ai-azure-outage-passes-9-hours-longer-than-googles-2025-crash/"}
+        }
+      ],
+      "note": "No AWS or Google Cloud outages dated December 2026 found; confirm Azure figures against Microsoft's post-incident review."
+    },
+    "cyber": {
+      "items": [
+        {
+          "title": "CISA adds six KEVs incl. Cisco Secure Email Gateway flaw",
+          "tags": ["KEV add", "Zero-day", "Critical"],
+          "summary": "CISA's Dec 9 KEV additions cover Microsoft, F5, Cisco, Linux and Meta software, with a Dec 12 federal deadline for the Cisco Secure Email Gateway code-injection bug exploited for root access.",
+          "source": {"name": "SecurityOnline", "url": "https://securityonline.info/cisa-kev-catalog-additions-net-f5-bigip-cisco/"}
+        },
+        {
+          "title": "BOD 26-04 forensic triage directive (reported)",
+          "tags": ["Emergency Directive"],
+          "summary": "Reports say federal agencies must patch three of the Dec 9 KEVs and run forensic triage for prior compromise; verify against CISA's directives page.",
+          "source": {"name": "Rescana", "url": "https://rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now"}
+        },
+        {
+          "title": "HashiCorp HCP Terraform breach affects customers (unconfirmed)",
+          "tags": ["Third-party", "Credential exposure"],
+          "summary": "A Dec 12 threat brief says HashiCorp confirmed customer impact from an HCP Terraform breach; no primary vendor disclosure was found, so treat as unverified.",
+          "source": {"name": "Carthage Electronics CVE brief", "url": "https://carthageelectronics.com/december-12-2026-cve-threat-brief/"}
+        },
+        {
+          "title": "December 2026 breach tracker",
+          "tags": ["Reference", "Data exposure"],
+          "summary": "Running daily list of December 2026 data breaches for quick victim lookups.",
+          "source": {"name": "SharkStriker", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/"}
+        }
+      ]
+    },
+    "physical": {
+      "items": [
+        {
+          "title": "Southern California atmospheric river: state of emergency",
+          "tags": ["Flood"],
+          "summary": "The governor declared an emergency in Los Angeles and Ventura counties on Dec 2 after an atmospheric river brought heavy rain and flooding.",
+          "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}
+        },
+        {
+          "title": "Ecuador El Niño floods: 46 dead, 105k affected",
+          "tags": ["Flood"],
+          "summary": "As of Dec 6, Ecuador's risk agency reported 46 deaths, over 105,000 people affected and 51,000+ homes damaged by floods since late August.",
+          "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026"}
+        },
+        {
+          "title": "Brazil floods and landslides in São Paulo and Minas Gerais",
+          "tags": ["Flood"],
+          "summary": "Heavy rain Nov 30-Dec 1 caused floods, flash floods and landslides across São Paulo and Minas Gerais states.",
+          "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}
+        },
+        {
+          "title": "EF3 tornado strikes Oklahoma and Arkansas",
+          "tags": ["Reference"],
+          "summary": "An EF3 tornado injured 36 people in Siloam Springs, Arkansas, with no fatalities reported.",
+          "source": {"name": "PAHO", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026"}
+        },
+        {
+          "title": "M 5.4 earthquake near Dingxi, China (Dec 13)",
+          "tags": ["M 5.4"],
+          "summary": "USGS yellow-alert M 5.4 quake 74 km ENE of Dingxi, Gansu; no tsunami.",
+          "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"}
+        }
+      ],
+      "note": "No December hurricanes, typhoons or major wildfires found; newest physical reports are from ~Dec 7."
+    }
+  }
+}
