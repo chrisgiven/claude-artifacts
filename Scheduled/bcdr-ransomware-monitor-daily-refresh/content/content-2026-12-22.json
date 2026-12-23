@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-22",
+  "sections": {
+    "ransomware": {
+      "items": [
+        {"title": "360 Behavioral Health claimed by SubRosa", "tags": ["Newly claimed", "Healthcare"], "summary": "The SubRosa group listed US behavioral-health provider 360 Behavioral Health on its leak site, first reported December 15, 2026 (claim discovered December 14); the provider has not confirmed details.", "source": {"name": "IPCrime – Ransomware Week in Numbers (W50)", "url": "https://www.ipcrime.com/2026/12/14/ransomware-week-in-numbers-2026-w50/"}},
+        {"title": "Regis Healthcare and 4Cyte Pathology named on leak sites", "tags": ["Newly claimed", "Healthcare"], "summary": "Australian aged-care operator Regis Healthcare and 4Cyte Pathology were among organisations named on ransomware leak sites in the week of December 7–13, 2026; claims are unverified.", "source": {"name": "IPCrime", "url": "https://www.ipcrime.com/2026/12/14/ransomware-week-in-numbers-2026-w50/"}},
+        {"title": "Ven0m claims Swiss hospitality firm Events and Festivals", "tags": ["Newly claimed"], "summary": "The Ven0m ransomware group claimed an attack on Switzerland-based hospitality organisation Events and Festivals on December 14, 2026.", "source": {"name": "PromptIT Intel", "url": "https://www.promptit.com/intel/events-and-festivals-ven0m-ransomware/"}},
+        {"title": "N0n claims UK technology firm DUSK", "tags": ["Newly claimed"], "summary": "N0n, the most active group in November per NCC Group, claimed an attack on UK-based technology organisation DUSK on December 4, 2026.", "source": {"name": "PromptIT Intel", "url": "https://www.promptit.com/intel/dusk-n0n-ransomware/"}},
+        {"title": "November 2026 sets a record: 1,319 attacks, N0n leads", "tags": ["Trend"], "summary": "NCC Group counted a record 1,319 ransomware attacks in November 2026, led by N0n, a group that only emerged in mid-September.", "source": {"name": "Tech Insider", "url": "https://tech-insider.org/ncc-group-record-1319-ransomware-attacks-november-n0n-leads/"}},
+        {"title": "December breach and ransomware disclosures tracker", "tags": ["Reference"], "summary": "Running daily-updated list of confirmed December 2026 breach and ransomware incidents, useful for tracking which leak-site claims get confirmed.", "source": {"name": "SharkStriker", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/"}}
+      ],
+      "note": "Most December items are leak-site claims, not confirmed incidents. An unverified SafePay claim against Apple circulating on Dec 21 was left out pending credible reporting."
+    },
+    "outage": {
+      "items": [
+        {"title": "Azure Storage outage cascades across platform (Dec 13–14)", "tags": ["Critical", "Cloud"], "summary": "An Azure Storage infrastructure fault starting ~17:30 UTC Dec 13 cascaded to dependent Azure services for 9+ hours; Microsoft deployed recovery by 04:30 UTC Dec 14 and said it was not a cyberattack.", "source": {"name": "FourWeekMBA", "url": "https://fourweekmba.com/ai-azure-outage-passes-9-hours-longer-than-googles-2025-crash/"}},
+        {"title": "IndiGo cancels 230+ flights during Azure outage", "tags": ["High-profile", "Third-party"], "summary": "Indian airline IndiGo cancelled more than 230 flights and delayed about 870 as a downstream customer of the Azure Storage disruption.", "source": {"name": "FourWeekMBA", "url": "https://fourweekmba.com/ai-azure-outage-passes-9-hours-longer-than-googles-2025-crash/"}},
+        {"title": "Cloud outages expected to be 'the new normal' in 2026", "tags": ["Trend", "Reference"], "summary": "Analysis of 2026 hyperscaler incidents and concentration risk, with UK HM Treasury now designating AWS, Azure, Google Cloud and Oracle among Critical Third Parties.", "source": {"name": "TechTarget", "url": "https://www.techtarget.com/searchcloudcomputing/feature/Cloud-outages-expected-to-be-the-new-normal-in-2026"}}
+      ],
+      "note": "No AWS or Google Cloud disruption found for December 2026; Microsoft's final post-incident review for the Azure event is still pending."
+    },
+    "cyber": {
+      "items": [
+        {"title": "CISA adds record 22 flaws to KEV (Dec 16)", "tags": ["KEV add", "Critical"], "summary": "CISA added 22 actively exploited vulnerabilities to its KEV catalog on December 16, 2026, spanning Veeam, Cisco, F5, SAP and FortiWeb products.", "source": {"name": "Security Affairs", "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"}},
+        {"title": "Veeam Service Provider Console flaw exploited (CVE-2026-58072)", "tags": ["KEV add", "Third-party"], "summary": "A path-traversal flaw in Veeam Service Provider Console is in the Dec 16 KEV batch, a direct concern for backup operators and MSPs managing recovery infrastructure.", "source": {"name": "Tech Insider", "url": "https://tech-insider.org/cisa-kev-22-exploited-flaws-dec-16-veeam-cisco-f5-sap-fortiweb/"}},
+        {"title": "CISA adds six KEVs across Microsoft, F5, Cisco, Linux (Dec 9)", "tags": ["KEV add", "Emergency Directive"], "summary": "CISA's December 9 batch added six exploited vulnerabilities; federal agencies were directed to patch three by December 12 and run forensic triage for prior compromise.", "source": {"name": "CISA (GovDelivery)", "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/435cb4d"}},
+        {"title": "F5 BIG-IP and Cisco entries in recent KEV additions", "tags": ["KEV add"], "summary": "Edge-device flaws in F5 BIG-IP and Cisco products feature in December KEV additions; patch exposed management interfaces first.", "source": {"name": "SecurityOnline", "url": "https://securityonline.info/cisa-kev-catalog-additions-net-f5-bigip-cisco/"}},
+        {"title": "Arista VeloCloud Orchestrator zero-day", "tags": ["Zero-day"], "summary": "An actively exploited zero-day in Arista VeloCloud Orchestrator (SD-WAN management) affects specific builds; fixed versions are available.", "source": {"name": "The Hacker News", "url": "https://thehackernews.com/search/label/zero-day?hl=en"}}
+      ]
+    },
+    "physical": {
+      "items": [
+        {"title": "M7.1 earthquake east of Hokkaido, Japan (Dec 18)", "tags": ["M 7.1", "Critical"], "summary": "A magnitude 7.1 quake struck east of Hokkaido on December 18 with a tsunami flag and USGS yellow PAGER alert.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"}},
+        {"title": "M5.8 earthquake near Erciş, Turkey (Dec 19)", "tags": ["M 5.8"], "summary": "A magnitude 5.8 quake struck 34 km ESE of Erciş in eastern Turkey on December 19 with a USGS yellow PAGER alert.", "source": {"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"}},
+        {"title": "California emergency for atmospheric-river flooding", "tags": ["Flood"], "summary": "California's governor declared an emergency in Los Angeles and Ventura counties on December 2 after an atmospheric river brought heavy rain from December 1.", "source": {"name": "PAHO Natural Hazards Monitoring", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026"}},
+        {"title": "EF3 tornado hits Siloam Springs, Arkansas (Dec 6)", "tags": ["High-profile"], "summary": "An EF3 tornado across Oklahoma and Arkansas injured 36 and damaged or destroyed 200+ residential and commercial buildings in Siloam Springs.", "source": {"name": "PAHO Natural Hazards Monitoring", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026"}},
+        {"title": "Ecuador El Niño flooding: 46 dead, 179,000 affected", "tags": ["Flood"], "summary": "Ecuador's risk agency reports 46 deaths, ~179,000 people affected and 51,000+ homes damaged from El Niño flooding between Aug 29 and Dec 6.", "source": {"name": "PAHO Natural Hazards Monitoring", "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026"}}
+      ],
+      "note": "No hurricane, typhoon or major wildfire activity found for December 2026; the Hokkaido quake is the week's most significant physical event."
+    }
+  }
+}
