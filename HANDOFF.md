@@ -16,6 +16,8 @@ Shipped: LAN addresses removed from the tracked tree (v1.3.0, 2026-08-07). Nothi
 
 - **The git history was rewritten on 2026-08-07** to purge those addresses from all 54 commits, so a working-tree grep and a full-history grep now agree. Backup bundle of the pre-rewrite history was taken before the force-push.
 
+- **The Desk section reads `/desk/data.json`, which is NAS-only** (`/volume1/Web/projects/desk/`, outside the clone). Session and project names are private and this repo is public, so the HTML holds only the machinery. Without that file the section stays hidden.
+
 ## Open questions
 
 - **The orphaned pre-rewrite commits are still on GitHub.** Force-pushing unreferenced them but does not delete them; they remain reachable by direct SHA (old tip `caf77e5`) until GitHub garbage-collects. Only a GitHub Support request expunges them. Left as-is — the scrubbed values are RFC1918 addresses plus a Tailscale name that still requires being on the tailnet.

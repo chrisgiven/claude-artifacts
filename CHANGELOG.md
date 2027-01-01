@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.6.0] - 2027-01-01
+
+### Added
+- **Desk section**: open and waiting work plus repos that need a look, colour-coded by area. It reads the NAS-only `/desk/data.json` and stays hidden without it, so no session or project name enters this public repo
+- Intel cards and the intel KPI show when each brief was really last updated
+- Service tiles open the service, and anything down moves to the top of the board
+
+### Changed
+- Long Lab descriptions stop at five lines with a "Show more" button
+
+### Fixed
+- Intel cards opened copies last updated in July; they now open the latest scheduled output
+- A browser that blocks cross-port requests (an ad blocker, for example) reported every service as down. The board now says "Unknown" and keeps those sweeps out of the history
+- The status clock showed the UTC date, a day ahead every evening
+- AI Sound Engineer was labelled Live but counted as in progress
+- On phones the nav links were squeezed down to a few letters; they now have their own row
+- "Email Chris" opened a blank draft. The button now appears only when `services.json` supplies an `email`
+
 ## [1.5.1] - 2026-12-19
 
 ### Added

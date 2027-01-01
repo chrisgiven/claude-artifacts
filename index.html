@@ -80,6 +80,7 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
 
 @layer base{
   html{scroll-behavior:smooth;scroll-padding-top:72px}
+  @media (max-width:760px){html{scroll-padding-top:104px}}
   body{
     background:var(--void);
     color:var(--ink);
@@ -286,6 +287,28 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
   .ticks i.d{background:var(--down)}
   .ticks-lbl{display:flex;justify-content:space-between;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--faint);text-transform:uppercase}
 
+  a.svc{text-decoration:none}
+  a.svc:hover{box-shadow:0 0 0 1px var(--gold-dim)}
+  .svc[data-state="blocked"] .ms{color:var(--faint)}
+
+  /* ---------- desk (work in flight) ---------- */
+  .desk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px;margin-top:28px;align-items:start}
+  .desk-grid h3{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:19px;margin-bottom:12px}
+  .desk-grid h3 span:last-child{color:var(--faint);font-weight:500}
+  .desk-list{display:grid;gap:8px}
+  .desk-item{display:block;border-radius:10px;padding:10px 14px;background:var(--area,var(--panel));color:var(--on,var(--ink));text-decoration:none;line-height:1.35}
+  .desk-item:not([data-area]){border:1px solid var(--line)}
+  .desk-item b{display:block;font-weight:600}
+  .desk-item small{font-size:13px}
+  a.desk-item:hover{filter:brightness(1.1)}
+  .desk-item[data-area="Clients"]{--area:#2563c9;--on:#fff}
+  .desk-item[data-area="Big Poppy"]{--area:#7d3cb5;--on:#fff}
+  .desk-item[data-area="AI setup"]{--area:#f39a3d;--on:#261503}
+  .desk-item[data-area="Homelab"]{--area:#7b4a2d;--on:#fff}
+  .desk-item[data-area="Home & family"]{--area:#26803a;--on:#fff}
+  .desk-item[data-area="Music"]{--area:#c22f2f;--on:#fff}
+  .desk-item[data-area="Tech & learning"]{--area:#cfd4db;--on:#1d2126}
+
   /* ---------- filter bar ---------- */
   .filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
   .chip{
@@ -346,7 +369,11 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
   .card[data-probe="down"] .card-meta .stat{color:var(--down)}
   .probe-ms{color:var(--live);letter-spacing:.06em}
   .card h3{font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:-.01em;line-height:1.15;margin-bottom:10px;text-wrap:balance}
-  .card p{font-size:14.5px;color:var(--muted);flex:1;text-wrap:pretty}
+  .card p{font-size:14.5px;color:var(--muted);text-wrap:pretty}
+  .card .card-foot{margin-top:auto}
+  .card p{margin-bottom:18px}
+  .card p.clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;margin-bottom:0}
+  .more{align-self:flex-start;background:none;border:0;cursor:pointer;color:var(--gold);font-size:13.5px;text-decoration:underline;text-underline-offset:3px;padding:8px 8px 8px 0;margin-bottom:10px}
   .card-foot{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft)}
   .tag{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
   .tag.hot{color:var(--gold);border-color:var(--gold-dim)}
@@ -408,6 +435,9 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
     .board-row .det{grid-column:1/-1;grid-row:2}
     .method .arr{margin:0 10px}
     .kbd-btn .lbl{display:none}
+    nav{flex-wrap:wrap;gap:10px 12px}
+    .brand{margin-right:auto}
+    nav ul{order:3;flex:1 0 100%;margin:0}
     .search{margin-left:0;flex:1 1 100%}
   }
   @media (max-width:420px){
@@ -443,6 +473,7 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
   <a class="brand" href="#top"><b>BPC</b>&nbsp;//&nbsp;BIG POPPY</a>
   <ul>
     <li id="nav-status" hidden><a href="#status">Status</a></li>
+    <li id="nav-desk" hidden><a href="#desk">Desk</a></li>
     <li><a href="#consulting">Consulting</a></li>
     <li><a href="#lab">Lab</a></li>
     <li><a href="#intel">Intel</a></li>
@@ -514,9 +545,9 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
         <div class="k-sub">active engagements</div>
       </div>
       <div class="kpi panel">
-        <div class="k-lbl">Daily intel</div>
+        <div class="k-lbl">Intel briefs</div>
         <div class="k-val" data-count id="k-intel">0</div>
-        <div class="k-sub">briefs, refreshed by 6:30 AM</div>
+        <div class="k-sub" id="k-intel-sub">threat and AI research</div>
       </div>
       <div class="kpi panel" id="k-svc-tile">
         <div class="k-lbl">Services</div>
@@ -589,6 +620,26 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
   </div>
 </section>
 
+<!-- Work in flight. Hidden unless /desk/data.json exists, which is NAS-only: session and
+     project names are private and this repo is public, so nothing about them lives here. -->
+<section id="desk" hidden>
+  <div class="wrap">
+    <div class="eyebrow">Desk</div>
+    <div class="section-head">
+      <div>
+        <h2 class="reveal">Work in flight.</h2>
+        <p class="section-note" id="desk-note"></p>
+      </div>
+      <a class="btn primary" href="/desk/">All sessions and projects →</a>
+    </div>
+    <div class="desk-grid">
+      <div><h3><span class="led live"></span>Open <span id="desk-n-open"></span></h3><div class="desk-list" id="desk-open"></div></div>
+      <div><h3><span class="led wip"></span>Waiting <span id="desk-n-wait"></span></h3><div class="desk-list" id="desk-wait"></div></div>
+      <div><h3><span class="led down"></span>Repos to look at <span id="desk-n-repo"></span></h3><div class="desk-list" id="desk-repo"></div></div>
+    </div>
+  </div>
+</section>
+
 <section id="consulting">
   <div class="wrap">
     <div class="eyebrow">01 / Consulting</div>
@@ -650,7 +701,7 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
       </a>
 
       <!-- NAS-hosted: address injected from /services.json, which is NAS-only and gitignored. -->
-      <a class="card s-wip reveal" data-svc-link="soundman">
+      <a class="card s-live reveal" data-svc-link="soundman">
         <div class="card-meta"><span class="code">LAB / SNDMN</span><span class="stat">Live</span></div>
         <h3>AI Sound Engineer</h3>
         <p>Flask + OSC control of a Behringer XR18 with Claude in the loop — setlist management, room analysis, and EMM-6 measurement-mic capture for the band.</p>
@@ -858,17 +909,17 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
     <p class="section-note reveal">Scheduled briefs that auto-refresh overnight — open any morning and the data is current.</p>
 
     <div class="grid">
-      <a class="card s-live reveal" href="/claude-artifacts/Artifacts/ai-daily-brief/">
-        <div class="card-meta"><span class="code">INT / BRIEF</span><span class="stat">Daily</span></div>
+      <a class="card s-live reveal" href="/claude-artifacts/Scheduled/ai-daily-brief-refresh/ai-daily-brief.html" data-fresh>
+        <div class="card-meta"><span class="code">INT / BRIEF</span><span class="stat">Brief</span></div>
         <h3>AI Daily Brief</h3>
-        <p>Provider-by-provider AI updates, client alerts for BCP/DR consulting, trend tracking, and a 30-day watch list — scoped to what moves consulting work. Refreshes at 6 AM.</p>
+        <p>Provider-by-provider AI updates, client alerts for BCP/DR consulting, trend tracking, and a 30-day watch list — scoped to what moves consulting work.</p>
         <div class="card-foot"><span class="tag hot">Research</span><span class="tag">AI</span><span class="tag">Consulting</span><span class="go">Open →</span></div>
       </a>
 
-      <a class="card s-live reveal" href="/claude-artifacts/Artifacts/bcdr-ransomware-monitor/">
-        <div class="card-meta"><span class="code">INT / BCDR</span><span class="stat">Daily</span></div>
+      <a class="card s-live reveal" href="/claude-artifacts/Scheduled/bcdr-ransomware-monitor-daily-refresh/bcdr-monitor.html" data-fresh>
+        <div class="card-meta"><span class="code">INT / BCDR</span><span class="stat">Brief</span></div>
         <h3>BCDR &amp; Ransomware Monitor</h3>
-        <p>Global threat intelligence — ransomware victims, cloud and IT outages, active CISA advisories, and physical/natural BC events. Sourced from CISA, USGS, and industry feeds. Refreshes at 6:30 AM.</p>
+        <p>Global threat intelligence — ransomware victims, cloud and IT outages, active CISA advisories, and physical/natural BC events. Sourced from CISA, USGS, and industry feeds.</p>
         <div class="card-foot"><span class="tag hot">Research</span><span class="tag">Threat Intel</span><span class="tag">BCDR</span><span class="go">Open →</span></div>
       </a>
     </div>
@@ -887,8 +938,8 @@ try{if(localStorage.getItem('hub.theme')==='dark')document.documentElement.datas
       </div>
       <div class="contact reveal">
         <div class="eyebrow">Get in touch</div>
-        <!-- TODO: drop real address into the mailto below -->
-        <a class="btn primary" href="mailto:">Email Chris</a>
+        <!-- Shown only when services.json supplies "email"; a bare mailto: opened an empty draft. -->
+        <a class="btn primary" id="email-btn" hidden>Email Chris</a>
         <p class="alt">Alexandria, VA · Remote-friendly<br>Response inside one business day</p>
       </div>
     </div>
@@ -947,7 +998,7 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 $('#yr').textContent=new Date().getFullYear();
 (()=>{
   const c=$('#clock');
-  const tick=()=>{const d=new Date();c.textContent=d.toISOString().slice(0,10)+' · '+d.toTimeString().slice(0,8)};
+  const tick=()=>{const d=new Date();c.textContent=d.toLocaleDateString('en-CA')+' · '+d.toTimeString().slice(0,8)};
   tick();setInterval(tick,1000);
 })();
 
@@ -1094,6 +1145,67 @@ if(matchMedia('(hover:hover)').matches){
   dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 })();
 
+// ---------- long card text: five lines, then "Show more" ----------
+(()=>{
+  const fit=el=>{
+    const p=$('p',el);if(!p||$('.more',el))return;
+    p.classList.add('clamp');
+    if(p.scrollHeight<=p.clientHeight+2){p.classList.remove('clamp');return}
+    const b=document.createElement('button');
+    b.type='button';b.className='more';b.textContent='Show more';b.setAttribute('aria-expanded','false');
+    b.addEventListener('click',e=>{
+      e.preventDefault();e.stopPropagation(); // the card itself is a link
+      const open=!p.classList.toggle('clamp');
+      b.textContent=open?'Show less':'Show more';b.setAttribute('aria-expanded',open);
+    });
+    p.after(b);
+  };
+  const all=()=>cards.forEach(c=>fit(c.el));
+  (document.fonts?.ready||Promise.resolve()).then(all);
+  document.addEventListener('hub:card',e=>fit(e.detail.el));
+})();
+
+// ---------- intel freshness ----------
+// Each brief's real date, read from the file the server holds, so a paused or broken
+// refresh shows up here instead of hiding behind the word "daily".
+(()=>{
+  const els=$$('[data-fresh]');
+  Promise.all(els.map(el=>fetch(el.getAttribute('href'),{method:'HEAD',cache:'no-store'}).then(r=>{
+    const t=Date.parse(r.headers.get('last-modified')||'');
+    if(!r.ok||!t)return null;
+    const days=(Date.now()-t)/864e5,fresh=days<2;
+    $('.stat',el).textContent='Updated '+new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+    el.classList.toggle('s-live',fresh);el.classList.toggle('s-wip',!fresh);
+    return fresh;
+  }).catch(()=>null))).then(a=>{
+    const known=a.filter(x=>x!==null);
+    if(known.length)$('#k-intel-sub').textContent=known.filter(Boolean).length+' of '+a.length+' updated in the last two days';
+  });
+})();
+
+// ---------- desk: open sessions and repos that need a look ----------
+fetch('/desk/data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  const now=Date.now(),idle=s=>Math.max(0,Math.floor((now-new Date(s+'T00:00:00'))/864e5));
+  const ago=n=>n===0?'today':n===1?'yesterday':n+' days ago';
+  const fill=(id,rows,make)=>{
+    $('#desk-n-'+id).textContent=rows.length;
+    $('#desk-'+id).replaceChildren(...rows.map(x=>{
+      const m=make(x),ok=/^claude:\/\/claude\.ai\/epitaxy\/local_[0-9a-f-]+$/.test(m.href||'');
+      const el=document.createElement(ok?'a':'div');el.className='desk-item';if(ok)el.href=m.href;
+      if(m.area)el.dataset.area=m.area;
+      const b=document.createElement('b'),s=document.createElement('small');
+      b.textContent=m.title;s.textContent=m.sub;el.append(b,s);return el;
+    }));
+  };
+  const ses=st=>d.sessions.filter(s=>s.status===st).sort((a,b)=>b.last_active.localeCompare(a.last_active));
+  const card=s=>({title:s.topic,sub:s.area+' · '+ago(idle(s.last_active))+(s.archived==='yes'?' · archived':''),area:s.area,href:s.link});
+  fill('open',ses('Open'),card);
+  fill('wait',ses('Waiting'),card);
+  fill('repo',d.projects.filter(p=>p.kind==='Mine'&&p.flags),p=>({title:p.name,sub:p.flags}));
+  $('#desk-note').textContent='Colour shows the area. Snapshot taken '+new Date(d.generated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+'.';
+  $('#desk').hidden=false;$('#nav-desk').hidden=false;
+}).catch(()=>{});
+
 // ---------- live service health ----------
 // Only runs on the LAN over plain HTTP. Off-network the hosts are unreachable and
 // every row would read DOWN, so the section stays hidden rather than lying.
@@ -1106,7 +1218,7 @@ if(matchMedia('(hover:hover)').matches){
             ||host==='localhost'||host==='127.0.0.1'||/\.local$/.test(host);
   if(!onLan||location.protocol!=='http:')return;
 
-  const TIMEOUT=5000,INTERVAL=30000,HIST_MAX=40,HIST_KEY='hub.probes.v1';
+  const TIMEOUT=5000,INTERVAL=30000,HIST_MAX=40,HIST_KEY='hub.probes.v2';
   const grid=$('#svc-grid'),summary=$('#svc-summary'),next=$('#next');
   let svcs=[],tiles=[],sweeping=false;
 
@@ -1141,13 +1253,13 @@ if(matchMedia('(hover:hover)').matches){
 
   function build(){
     grid.innerHTML=svcs.map((s,i)=>
-      '<article class="svc panel" data-i="'+i+'" data-state="probing">'
+      '<a class="svc panel" data-i="'+i+'" data-state="probing" href="'+esc(s.open||new URL(s.url).origin+'/')+'">'
       +'<div class="svc-top"><span class="led probing"></span><b>'+esc(s.name)+'</b><span class="port">'+esc(s.port||'')+'</span></div>'
       +'<p class="det">'+esc(s.detail||'')+'</p>'
       +'<div class="svc-mid"><span class="ms">—</span><svg class="spark" viewBox="0 0 110 30" preserveAspectRatio="none" aria-hidden="true"></svg></div>'
       +'<div><div class="ticks" aria-hidden="true">'+'<i></i>'.repeat(HIST_MAX)+'</div>'
       +'<div class="ticks-lbl"><span>older</span><span class="pct"></span><span>now</span></div></div>'
-      +'</article>').join('');
+      +'</a>').join('');
     tiles=$$('.svc',grid);
     svcs.forEach((s,i)=>paintTile(i,null));
   }
@@ -1155,9 +1267,10 @@ if(matchMedia('(hover:hover)').matches){
   function paintTile(i,res){
     const s=svcs[i],el=tiles[i],h=hist[s.url]||[];
     if(res){
-      el.dataset.state=res.up?'up':'down';
-      $('.led',el).className='led '+(res.up?'live':'down');
-      $('.ms',el).innerHTML=res.up?res.ms+'<small>ms</small>':'Down';
+      el.dataset.state=res.blocked?'blocked':res.up?'up':'down';
+      el.style.order=res.up||res.blocked?'':-1; // anything down floats to the top
+      $('.led',el).className='led '+(res.blocked?'':res.up?'live':'down');
+      $('.ms',el).innerHTML=res.blocked?'Unknown':res.up?res.ms+'<small>ms</small>':'Down';
     }
     $('.spark',el).innerHTML=spark(h);
     const ticks=$$('.ticks i',el),off=HIST_MAX-h.length;
@@ -1181,19 +1294,45 @@ if(matchMedia('(hover:hover)').matches){
     });
   }
 
+  function paintBlocked(){
+    const msg='No service could be reached from this browser';
+    $('#g-val').style.strokeDashoffset='213.6';
+    $('#g-kpi').classList.remove('bad');
+    $('#g-num').textContent='—';
+    summary.textContent=msg+'. An ad blocker may be stopping the checks.';
+    ['#d-med','#d-up','#d-slow'].forEach(x=>{$(x).textContent='—'});
+    $('#d-slow-sub').textContent='';
+    $('#k-svc').textContent='—';$('#k-svc').style.color='';
+    $('#k-svc-sub').textContent='checks blocked in this browser';
+    $('#k-svc-bar').innerHTML='';
+    $('#svc-row-det').textContent=msg;
+    const st=$('#svc-row-st');st.className='st probing';
+    st.innerHTML='<span class="led"></span>Unknown';
+    $$('.card[data-probe]').forEach(c=>{delete c.dataset.probe;$('.probe-ms',c)?.remove()});
+  }
+
   async function sweep(){
     if(sweeping)return;sweeping=true;
     next.classList.remove('run');
     const now=Date.now();
-    const results=await Promise.all(svcs.map((s,i)=>ping(s.url).then(r=>{
-      const h=hist[s.url]=(hist[s.url]||[]);
-      h.push({t:now,up:r.up,ms:r.ms});
-      if(h.length>HIST_MAX)h.splice(0,h.length-HIST_MAX);
+    const results=await Promise.all(svcs.map(s=>ping(s.url)));
+    // Ad blockers and some browsers refuse every request to another port. Then only this
+    // site's own row answers, and calling the rest "down" would be a guess: say unknown.
+    const other=results.filter((r,i)=>new URL(svcs[i].url).origin!==location.origin);
+    const blocked=other.length>2&&other.every(r=>!r.up);
+    svcs.forEach((s,i)=>{
+      const r=results[i];
+      if(blocked&&!r.up)r.blocked=true;
+      else{
+        const h=hist[s.url]=(hist[s.url]||[]);
+        h.push({t:now,up:r.up,ms:r.ms});
+        if(h.length>HIST_MAX)h.splice(0,h.length-HIST_MAX);
+      }
       paintTile(i,r);
-      return r;
-    })));
+    });
     saveHist();
     sweeping=false;
+    if(blocked){paintBlocked();void next.offsetWidth;next.classList.add('run');return}
 
     const up=results.filter(r=>r.up).length,total=results.length,ok=up===total;
     const t=new Date().toTimeString().slice(0,5);
@@ -1214,7 +1353,7 @@ if(matchMedia('(hover:hover)').matches){
     $('#k-svc').style.color=ok?'':'var(--down)';
     $('#k-svc-sub').textContent=ok?'all answering · '+t:(total-up)+' down · '+t;
     $('#k-svc-bar').innerHTML='<i style="width:'+(up/total*100)+'%;background:var(--live)"></i><i style="width:'+((total-up)/total*100)+'%;background:var(--down)"></i>';
-    $('#svc-row-det').textContent=ok?total+' services answering':svcs.filter((s,i)=>!results[i].up).map(s=>s.name).join(' · ')+' not answering';
+    $('#svc-row-det').textContent=ok?total+' services answering':(d=>d.slice(0,3).join(' · ')+(d.length>3?' + '+(d.length-3)+' more':''))(svcs.filter((s,i)=>!results[i].up).map(s=>s.name))+' not answering';
     const st=$('#svc-row-st');st.className='st '+(ok?'live':'down');
     st.innerHTML='<span class="led '+(ok?'live':'down')+'"></span>'+(ok?'Nominal':'Degraded');
     paintCards(results);
@@ -1243,6 +1382,7 @@ if(matchMedia('(hover:hover)').matches){
         document.dispatchEvent(new CustomEvent('hub:card',{detail:c}));
         paintPulse();
       });
+      if(/^[^\s@]+@[^\s@]+$/.test((cfg&&cfg.email)||'')){const b=$('#email-btn');b.href='mailto:'+cfg.email;b.hidden=false}
       const links=(cfg&&cfg.links)||{};
       $$('[data-svc-link]').forEach(el=>{const u=links[el.getAttribute('data-svc-link')];if(u)el.setAttribute('href',u)});
 
