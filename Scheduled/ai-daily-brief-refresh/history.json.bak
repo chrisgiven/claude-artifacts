@@ -1,111 +1,5 @@
 [
   {
-    "date": "2026-09-17",
-    "providers": {
-      "OpenAI": {
-        "headline": "ChatGPT Images 2.5 ships Sketch-to-image; browser extension expands to Edge, Brave, Opera, Vivaldi",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Anthropic": {
-        "headline": "Claude merges Cowork and chat into one app, adding Docs and Slides tools",
-        "tags": [
-          "strategic"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Google Gemini": {
-        "headline": "Gemini Workspace expands MCP integrations to Asana, Atlassian Rovo, HubSpot, QuickBooks, Monday, Salesforce",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "xAI": {
-        "headline": "Grok 4.7 misses its Sept 12 target again; Grok Bot enterprise product adds Salesforce/HubSpot/Gong connectors",
-        "tags": [
-          "watch"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Meta": {
-        "headline": "No new headline today",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Mistral": {
-        "headline": "No new headline today — quiet since Sept 1",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Perplexity": {
-        "headline": "Portable Computer local-agent harness expands to Windows RTX PCs",
-        "tags": [
-          "watch"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Microsoft 365 Copilot": {
-        "headline": "Copilot Cowork adds cost visibility, shareable skills, and a GPT/Claude model split",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "GitHub Copilot": {
-        "headline": "Copilot ships auto model-selection tiers for efficiency, balance, and intelligence",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Cursor": {
-        "headline": "No new headline today",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Gamma": {
-        "headline": "No headline release today — 90+ days quiet since June 12",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Notion AI": {
-        "headline": "Notion 3.7 ships Agent skills for teams",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      }
-    },
-    "topMoves": [
-      "Claude unifies Cowork and chat, ships Docs and Slides tools",
-      "Copilot Cowork adds cost visibility and a GPT/Claude model split",
-      "Perplexity's local-agent harness lands on Windows RTX PCs"
-    ],
-    "clientAlerts": [],
-    "watchItems": [
-      "Grok 4.7 launch — no new date set",
-      "NIST SP 1353 comment period closed Sept 16",
-      "Mistral Leanstral 1.5 retires Sept 30",
-      "Perplexity's local-compute push (Mac + Windows RTX)",
-      "CBTS acquires Recovery Point Systems"
-    ]
-  },
-  {
     "date": "2026-09-18",
     "providers": {
       "OpenAI": {
@@ -6433,6 +6327,106 @@
       "Meta confidential Muse Agent",
       "Japan draft AI law",
       "Anthropic capacity financing (~$63B Broadcom chips)"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "OpenAI": {
+        "headline": "Altman's team joins the call for limits on frontier AI as nonprofits sue the big labs, and ChatGPT's legacy voice modes retire Dec 11.",
+        "tags": [
+          "strategic",
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": true
+      },
+      "Anthropic": {
+        "headline": "Next-model pretraining pushed to January with a 14-day self-improvement hold, and Claude-assisted research flags theoretical post-quantum crypto weaknesses.",
+        "tags": [
+          "strategic",
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": true
+      },
+      "Google Gemini": {
+        "headline": "Gemini 4 releases briefly put Google ahead of Anthropic in OpenRouter spend on Nov 29.",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": true
+      },
+      "xAI": {
+        "headline": "Quiet. Grok 4.7 is still the flagship; named as a defendant in the nonprofits' suit (as SpaceXAI).",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Meta": {
+        "headline": "Quiet. Muse Ember (Nov 9) is still the latest Muse release; no new Llama.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Mistral": {
+        "headline": "Quiet. Large 4 and Managed Agents (public preview) are still the latest.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Perplexity": {
+        "headline": "Quiet. Teammates (Nov 5) and local Computer on Mac are still the latest.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Microsoft 365 Copilot": {
+        "headline": "Quiet. The post-Ignite November rollouts (Skills, Projects in Chat) are still the latest.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "GitHub Copilot": {
+        "headline": "No new ship found; Gemini 4 Carbon (Nov 10) is still the latest model added.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Cursor": {
+        "headline": "Quiet. Still running without OpenAI models since Nov 12.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Gamma": {
+        "headline": "Still quiet. Gamma 5 (Oct 6) is the latest release.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      },
+      "Notion AI": {
+        "headline": "No new ship found. The Oct 19 release (Agents, BYOK, credits) is still the latest.",
+        "tags": [],
+        "hasAlert": false,
+        "active": false
+      }
+    },
+    "topMoves": [
+      "Anthropic delays next-model pretraining to January and adds a 14-day hold on self-improvement",
+      "Unreleased Claude surfaces theoretical weaknesses in post-quantum cryptography",
+      "AWS re:Invent opens with agents on WorkSpaces desktops and a WAF rule group for LLM, MCP and A2A endpoints"
+    ],
+    "clientAlerts": [
+      "AWS previews AI agents on every WorkSpaces desktop"
+    ],
+    "watchItems": [
+      "AWS re:Invent keynotes through Dec 4",
+      "ChatGPT legacy voice modes retire Dec 11",
+      "Nonprofits' suit against five frontier labs",
+      "Post-quantum crypto findings",
+      "Anthropic model retirement Jan 22, 2027"
     ]
   }
 ]

@@ -1,85 +1,93 @@
 {
-  "date": "2026-12-01",
+  "date": "2027-01-02",
   "client_alerts": [
     {
-      "headline": "AWS previews AI agents on every WorkSpaces desktop",
-      "body": "Announced at re:Invent (Nov 30): admins choose Bedrock models per persona and can connect tools like GitHub and Asana. Model calls stay in the customer's own AWS account, which is good for residency, but every connector is a new data path. Clients on WorkSpaces should inventory which connectors would be enabled and who approves them **before** turning the preview on."
+      "headline": "Plaud AI recorder breach exposed customer recordings, transcripts and AI summaries",
+      "body": "Plaud spotted unusual activity in part of its AWS storage on Dec 15 and posted its notice Dec 31. It has not said how many customers were affected or how the intruder got in, and says it has no evidence of misuse. Ask clients whether anyone recorded BIA interviews, DR planning calls or incident reviews on one. People who were recorded may be affected without having an account. Customers are being emailed **in batches**, so no email yet does not mean unaffected."
+    },
+    {
+      "headline": "Claude Desktop ran a fraud-prevention test that collected device details on some personal plans",
+      "body": "Anthropic says it ran Dec 15-27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, and never on Team, Enterprise or API accounts. It gathered hashed device IDs plus hardware, security-status, VPN and region details, but not chats, documents or typing. Anthropic concedes the code was broader than the test needed. **Personal plans used on work devices may have been included.** The test is off; update to 20.3155.2 or higher on the default Stable channel."
+    },
+    {
+      "headline": "Grok models are due to switch on by default in Microsoft 365 Copilot on Jan 21",
+      "body": "Per a third-party roundup of Microsoft's December updates, the Grok subprocessor setting goes to **All users** for eligible tenants that have not made a selection. EU Data Boundary customers stay off by default, and these models sit outside Microsoft's EU Data Boundary and in-country processing commitments. Clients should record a decision before the 21st and confirm the date in their own Message Center."
     }
   ],
   "top_moves": [
     {
-      "title": "Anthropic delays next-model pretraining to January and adds a 14-day hold on self-improvement",
-      "date_label": "Nov 30, 2026",
-      "urgent": false,
-      "body": "Dario Amodei said pretraining of the next frontier model won't start until January, set a 14-day wait before any new model helps build the next one, and called for the US government to be able to pause advanced AI development. OpenAI's leaders made a parallel case for limits the same day.",
-      "tag": "strategic"
-    },
-    {
-      "title": "Unreleased Claude surfaces theoretical weaknesses in post-quantum cryptography",
-      "date_label": "Dec 1, 2026",
-      "urgent": false,
-      "body": "Anthropic says unreleased Claude models helped find theoretical weaknesses in post-quantum crypto standards, with no immediate threat to current systems (an attack would still need a quantum computer). It gives clients a fresh reason to put crypto-agility in their resilience roadmaps.",
-      "tag": "watch"
-    },
-    {
-      "title": "AWS re:Invent opens with agents on WorkSpaces desktops and a WAF rule group for LLM, MCP and A2A endpoints",
-      "date_label": "Nov 30, 2026",
+      "title": "Plaud discloses a breach of AI-recorded meetings and summaries",
+      "date_label": "Dec 31, 2026",
       "urgent": true,
-      "body": "AgentCore sessions grow to 8 vCPU / 32 GB with web grounding, and a new AWS WAF AI Security rule group uses Bedrock Guardrails to catch prompt injection and data leakage on agent endpoints. The main keynotes run through Dec 4, so expect more.",
-      "tag": "tactical"
+      "body": "An intruder accessed some customers' recordings, transcripts and AI summaries in Plaud's AWS storage. AI note-takers now belong in the vendor inventory and in third-party incident playbooks.",
+      "tag": "alert"
+    },
+    {
+      "title": "Anthropic ends and removes a Claude Desktop device-data test",
+      "date_label": "This week",
+      "urgent": false,
+      "body": "The fraud test is off for everyone and the collected data is being deleted, except where the law requires keeping it. Version 20.3155.2 or higher on the Stable channel removes the leftover code.",
+      "tag": "alert"
+    },
+    {
+      "title": "Two Microsoft 365 Copilot defaults are planned for Jan 21",
+      "date_label": "Due Jan 21, 2027",
+      "urgent": true,
+      "body": "Grok models are set to go to all users in eligible tenants with no selection made, and Cowork's local Edge browser use is planned to start rolling out worldwide, on by default. Both need an admin decision in the next 19 days.",
+      "tag": "strategic"
     }
   ],
   "providers": [
     {
       "name": "OpenAI",
       "display": "OpenAI",
-      "headline": "Altman's team joins the call for limits on frontier AI as nonprofits sue the big labs, and ChatGPT's legacy voice modes retire Dec 11.",
-      "detail": "OpenAI published its case for limiting how far the most powerful AI can pull ahead, the same day Anthropic announced its delay. A group of nonprofits sued OpenAI, Anthropic, Google, Meta and SpaceXAI asking a court to block more-capable models. Aggregators also report OpenAI will stop training on the live internet; that is unconfirmed. Advanced and standard ChatGPT Voice modes retire **Dec 11**.",
-      "tags": ["strategic", "watch"],
-      "classification": "strategic",
-      "active": true,
+      "headline": "No new release since Dec 23; Intel Mac support for the desktop app and Codex ends Jan 15",
+      "detail": "The newest release note is Dec 23 (sound generation in projects). Official support ends Jan 15 for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs. ChatGPT Classic for desktop is reported to retire Jan 30. Since Dec 22, Dot can transcribe meetings on macOS, with permission, for eligible Business and Enterprise users.",
+      "tags": ["tactical"],
+      "classification": "tactical",
+      "active": false,
       "hasAlert": false,
       "alertReason": ""
     },
     {
       "name": "Anthropic",
       "display": "Anthropic",
-      "headline": "Next-model pretraining pushed to January with a 14-day self-improvement hold, and Claude-assisted research flags theoretical post-quantum crypto weaknesses.",
-      "detail": "Amodei announced a delay of at least six weeks on the next frontier model, published five principles for AI legislation, and backed a government power to pause development. Separately, Anthropic said unreleased Claude models found theoretical weaknesses in post-quantum cryptography, with no immediate risk. Shares closed above $100 for the first time since the November IPO. Shipping models (Opus 5.5, Sonnet 5.5) are unaffected.",
-      "tags": ["strategic", "watch"],
-      "classification": "strategic",
+      "headline": "Claude Desktop fraud-prevention test ended after collecting device details on some personal plans",
+      "detail": "Anthropic says the Dec 15-27 test reached fewer than 10% of personal-plan accounts on Claude Desktop and never ran on Team or Enterprise. A new desktop build shipped Dec 31. Opus 5.6 and Sonnet 5.6 have been generally available since Dec 21; structured outputs on both no longer guarantee a schema match, so check any automation that depends on it.",
+      "tags": ["watch"],
+      "classification": "alert",
       "active": true,
-      "hasAlert": false,
-      "alertReason": ""
+      "hasAlert": true,
+      "alertReason": "Device details collected on some personal plans, possibly including work devices"
     },
     {
       "name": "Google Gemini",
       "display": "Google Gemini",
-      "headline": "Gemini 4 releases briefly put Google ahead of Anthropic in OpenRouter spend on Nov 29.",
-      "detail": "OpenRouter data shows Google led all developers by spend for one day, on the back of Gemini 4 Argon and related releases. No new consumer feature found today. The lead is a demand signal, not a ship.",
-      "tags": ["watch"],
-      "classification": "watch",
-      "active": true,
+      "headline": "Quiet since Dec 22; Gemini 4 cache-write pricing rises Jan 12",
+      "detail": "Cache writes on Gemini 4 models move to 1.25x the base input rate on Jan 12. The base_environment setting for managed agents is scheduled for removal Jan 15. The latest app note is Dec 15, when free computer use on Mac began rolling out in four countries, including the U.S.",
+      "tags": ["tactical"],
+      "classification": "tactical",
+      "active": false,
       "hasAlert": false,
       "alertReason": ""
     },
     {
       "name": "xAI",
       "display": "xAI / Grok",
-      "headline": "Quiet. Grok 4.7 is still the flagship; named as a defendant in the nonprofits' suit (as SpaceXAI).",
-      "detail": "No new release found. Grok 4.8 and later were sketched publicly but have no dates.",
-      "tags": [],
-      "classification": null,
+      "headline": "No dated December release; the news is Grok's planned default-on status in Microsoft 365 Copilot",
+      "detail": "The release notes show no entry with a specific date after Nov 19, when grok-build-0.1 reached end of life. The change that matters to clients is Grok as a Microsoft subprocessor, planned to default to all users in eligible tenants on Jan 21.",
+      "tags": ["watch"],
+      "classification": "watch",
       "active": false,
-      "hasAlert": false,
-      "alertReason": ""
+      "hasAlert": true,
+      "alertReason": "Planned default-on subprocessor in Microsoft 365 Copilot, Jan 21"
     },
     {
       "name": "Meta",
       "display": "Meta",
-      "headline": "Quiet. Muse Ember (Nov 9) is still the latest Muse release; no new Llama.",
-      "detail": "No release found. Meta is a named defendant in the nonprofits' suit against the five labs.",
-      "tags": [],
+      "headline": "No new release found",
+      "detail": "Searches turned up nothing new from Meta this week. Clients still standardizing on Llama should plan for a successor, since Meta's 2026 flagship, Muse Spark, launched as a proprietary model.",
+      "tags": ["watch"],
       "classification": null,
       "active": false,
       "hasAlert": false,
@@ -88,9 +96,9 @@
     {
       "name": "Mistral",
       "display": "Mistral",
-      "headline": "Quiet. Large 4 and Managed Agents (public preview) are still the latest.",
-      "detail": "No new ship found since the Managed Agents preview reported yesterday. Large 4 open weights are the item to watch.",
-      "tags": [],
+      "headline": "Quiet since the Dec 21 Voxtral 3.1 audio preview",
+      "detail": "Voxtral 3.1 entered public preview Dec 21, after two open-weight models on Dec 17. Open weights for its crash-dynamics physics model are planned for January. Open weights remain the option to consider when a client needs AI that keeps working without an outside provider.",
+      "tags": ["watch"],
       "classification": null,
       "active": false,
       "hasAlert": false,
@@ -99,9 +107,9 @@
     {
       "name": "Perplexity",
       "display": "Perplexity",
-      "headline": "Quiet. Teammates (Nov 5) and local Computer on Mac are still the latest.",
-      "detail": "No December release found.",
-      "tags": [],
+      "headline": "Quiet since Dec 22, when it added Office and Google file editing",
+      "detail": "The Dec 22 release added Perplexity for Engineering for Pro and Max, along with editable Microsoft Office and Google Workspace files. Editing connected files is a wider permission than search, so review the access before using it with client documents.",
+      "tags": ["tactical"],
       "classification": null,
       "active": false,
       "hasAlert": false,
@@ -110,21 +118,21 @@
     {
       "name": "Microsoft 365 Copilot",
       "display": "Microsoft 365 Copilot",
-      "headline": "Quiet. The post-Ignite November rollouts (Skills, Projects in Chat) are still the latest.",
-      "detail": "No new release notes found for December yet.",
-      "tags": [],
-      "classification": null,
+      "headline": "Grok models and local browser use are both planned to turn on by default from Jan 21",
+      "detail": "Nothing new shipped today, but both changes need an admin decision before the 21st. Browser use has separate organization, Edge profile and site controls, and an allow list left unconfigured permits any site not blocked elsewhere. New Purview DLP controls for Copilot are planned for public preview in January.",
+      "tags": ["strategic"],
+      "classification": "alert",
       "active": false,
-      "hasAlert": false,
-      "alertReason": ""
+      "hasAlert": true,
+      "alertReason": "Two planned default-on changes, Jan 21"
     },
     {
       "name": "GitHub Copilot",
       "display": "GitHub Copilot",
-      "headline": "No new ship found; Gemini 4 Carbon (Nov 10) is still the latest model added.",
-      "detail": "Nothing new in the changelog results. re:Invent agent tooling may prompt integrations later this week.",
-      "tags": [],
-      "classification": null,
+      "headline": "Latest change is Dec 26: secret scanning now detects Anthropic and Baseten keys",
+      "detail": "Claude Opus 5.6 and Sonnet 5.6 arrived in Copilot on Dec 21, with GPT-Ada in private preview. CrowdStrike and GoDaddy secret detectors were added Dec 23. npm is due to end direct publishing with tokens that bypass 2FA on Feb 28, which could break unattended release pipelines.",
+      "tags": ["tactical"],
+      "classification": "tactical",
       "active": false,
       "hasAlert": false,
       "alertReason": ""
@@ -132,10 +140,10 @@
     {
       "name": "Cursor",
       "display": "Cursor",
-      "headline": "Quiet. Still running without OpenAI models since Nov 12.",
-      "detail": "No release found.",
-      "tags": [],
-      "classification": null,
+      "headline": "No changelog entry since Dec 7",
+      "detail": "The last entry lets Cloud Agents be mentioned in Slack, Teams and GitHub pull requests, running under team-owned accounts. The changelog page also carries a banner saying Cursor is now Grok Build. We did not verify what that means for contracts, so clients on Cursor should ask their account rep.",
+      "tags": ["watch"],
+      "classification": "watch",
       "active": false,
       "hasAlert": false,
       "alertReason": ""
@@ -143,9 +151,9 @@
     {
       "name": "Gamma",
       "display": "Gamma",
-      "headline": "Still quiet. Gamma 5 (Oct 6) is the latest release.",
-      "detail": "No release found.",
-      "tags": [],
+      "headline": "No new release found",
+      "detail": "The last major update we found is Gamma 5 (October), with a redesigned editor and a more capable agent.",
+      "tags": ["tactical"],
       "classification": null,
       "active": false,
       "hasAlert": false,
@@ -154,112 +162,102 @@
     {
       "name": "Notion AI",
       "display": "Notion AI",
-      "headline": "No new ship found. The Oct 19 release (Agents, BYOK, credits) is still the latest.",
-      "detail": "No release found.",
-      "tags": [],
+      "headline": "No release since the Dec 16 Custom Blocks beta",
+      "detail": "Custom Blocks lets users build blocks, database views or full pages with Notion Agent or a coding agent. It could suit a lightweight runbook tracker, but it is still in beta.",
+      "tags": ["tactical"],
       "classification": null,
       "active": false,
       "hasAlert": false,
       "alertReason": ""
     }
   ],
-  "persistent_signals": [
-    {
-      "provider": "OpenAI",
-      "text": "OpenAI — safety limits and litigation — 2 weeks running (shared safety score + California suit last week; frontier-limits proposal + nonprofits' suit today)"
-    }
-  ],
+  "persistent_signals": [],
   "month_themes": {
-    "then": "Supply-chain risk in AI coding tools (trojaned extension), industry-wide AI-training opt-out, AI capacity as a continuity risk",
-    "now": "Frontier labs deliberately slowing down, AI-found cryptographic weaknesses, cloud agents moving onto managed desktops"
+    "then": "Limits on self-improving AI; post-quantum crypto weaknesses; AWS agents on managed desktops",
+    "now": "AI vendor data exposure; features that turn on by default; January retirements and deadlines"
   },
   "habits": [
     {
       "task": "BCP/DR plan narratives & runbooks",
-      "tool": "Claude (Opus 5.5)",
-      "shift": "No change. The pretraining delay doesn't touch shipping models. Keep the Jan 22, 2027 retirement in your model inventory.",
+      "tool": "Claude (Opus 5.6)",
+      "shift": "Use a Team or Enterprise plan for client plans, and update Claude Desktop first. Add an AI-vendor outage and breach step to each runbook you touch this month.",
       "type": "tactical"
     },
     {
       "task": "Standards summaries (ISO 22301, NIST SP 800-34, SOC 2)",
-      "tool": "Claude, with NotebookLM for source-pinned checks",
-      "shift": "Add a crypto-agility / PQC line to control summaries where clients map SC-13 or key-management controls.",
+      "tool": "Claude or Gemini, checked against the source",
+      "shift": "Add NIST's draft control overlays (IR 8605 and 8605A) to your reading list, and confirm every draft number on nist.gov. One vendor paper cites an SP 2400-101 draft whose expected NIST page returned a 404.",
       "type": "strategic"
     },
     {
       "task": "Vendor/architecture research",
-      "tool": "Perplexity or Gemini Deep Research",
-      "shift": "Use this week to track re:Invent launches (WorkSpaces agents, AgentCore, WAF AI rule group). Check AWS What's New before quoting anything, since early coverage is inconsistent.",
-      "type": "tactical"
-    },
-    {
-      "task": "Client proposals & SOWs",
-      "tool": "Claude",
-      "shift": "Offer an 'AI agent endpoint protection' line item for AWS clients: WAF AI Security rule group plus Bedrock Guardrails review.",
-      "type": "tactical"
-    },
-    {
-      "task": "Executive decks",
-      "tool": "Gamma 5 or Claude",
-      "shift": "A 'labs are pacing themselves' slide is timely: model roadmaps may slip, so client AI plans shouldn't depend on a specific Q1 release.",
+      "tool": "Perplexity, plus vendor changelogs",
+      "shift": "Ask every AI vendor what is on by default, which subprocessors it uses and how quickly it notifies customers. Plaud's notice came 16 days after detection.",
       "type": "strategic"
     },
     {
+      "task": "Client proposals & SOWs",
+      "tool": "Claude or ChatGPT",
+      "shift": "Offer a short AI-defaults review covering the Jan 21 Copilot changes, and add a clause on which AI recorders may be used in meetings.",
+      "type": "strategic"
+    },
+    {
+      "task": "Executive decks",
+      "tool": "Gamma",
+      "shift": "No tool change today. Use the Plaud breach as a one-slide example of third-party AI risk.",
+      "type": "tactical"
+    },
+    {
       "task": "Stakeholder audio walkthroughs",
-      "tool": "ChatGPT Voice or NotebookLM audio",
-      "shift": "Legacy ChatGPT voice modes retire Dec 11. Re-record or retest any walkthrough workflow that relies on them.",
+      "tool": "Gemini notebook-style audio",
+      "shift": "Keep source recordings off consumer AI recorders until Plaud explains how the intruder got in. Work from sanitized written notes.",
       "type": "watch"
     },
     {
       "task": "Client advisory on AI data risk",
-      "tool": "Claude",
-      "shift": "Brief WorkSpaces clients on desktop-agent connectors before they enable the preview, and note the nonprofits' suit as a possible supply risk to watch, not act on.",
-      "type": "watch"
+      "tool": "One-page memo",
+      "shift": "Send one note covering all three alerts: check for Plaud devices, update Claude Desktop, and decide on the Copilot defaults before Jan 21.",
+      "type": "tactical"
     }
   ],
   "community": [
     {
       "source": "r/ClaudeAI",
-      "signal": "Live top-of-week listings weren't reachable; the dominant thread across AI forums is Anthropic's pretraining delay and 14-day self-improvement hold.",
-      "so_what": "Expect clients to ask whether Claude is 'slowing down'. Current models aren't affected."
+      "signal": "The Claude Desktop device-data test drew several threads this week, with one top reply at 798 upvotes. Some posters called it malware. Anthropic describes it as a fraud-prevention test that is now off.",
+      "so_what": "Expect client questions. Answer with Anthropic's published scope and the version to update to, and note that outside testers have raised further questions about a separate fraud-detection tool, Sift, still in the app."
     },
     {
-      "source": "Crypto / security community",
-      "signal": "Coindesk and researchers stress the Claude-assisted PQC findings are theoretical and need a quantum computer. Bitcoin recovered above $61K after an initial scare.",
-      "so_what": "A useful example of headline risk outrunning real risk. Good tabletop material for comms teams."
-    },
-    {
-      "source": "OpenRouter / dev community",
-      "signal": "Google briefly passed Anthropic in OpenRouter spend on Nov 29 after the Gemini 4 releases.",
-      "so_what": "Developer demand is shifting fast. Keep a second-provider fallback in AI-dependent continuity plans."
+      "source": "r/ClaudeAI",
+      "signal": "A post praising Opus 5.6 on a personal project reached 1,917 upvotes. The top line quoted from it: building has never been easier, and selling what you build has never been harder.",
+      "so_what": "Clients can draft their own plans now. Sell the testing, facilitation and judgment rather than the document."
     }
   ],
   "watch": [
     {
-      "kind": "watch",
-      "title": "AWS re:Invent keynotes through Dec 4",
-      "body": "Main keynotes are still to come. Watch for Bedrock resilience features (cross-region inference, model failover) that change AI DR designs."
+      "kind": "deadline",
+      "title": "Jan 5-15: retirements and price changes",
+      "body": "Claude Code's experimental advisor turns off by default Jan 5, Claude Opus 4.1 retires on Amazon Bedrock Jan 8, Gemini 4 cache-write pricing rises Jan 12, and OpenAI ends Intel Mac support Jan 15. Check client automations for hard-coded model names."
     },
     {
       "kind": "deadline",
-      "title": "ChatGPT legacy voice modes retire Dec 11",
-      "body": "Advanced and standard voice modes in ChatGPT Voice go away. Retest any client or personal workflows that depend on them."
-    },
-    {
-      "kind": "regulatory",
-      "title": "Nonprofits' suit against five frontier labs",
-      "body": "Filed in San Francisco, it seeks to bar Anthropic, Google, Meta, OpenAI and SpaceXAI from building more-capable models. Unlikely to succeed fast; watch for any preliminary-injunction hearing date."
+      "title": "Jan 21: Microsoft 365 Copilot defaults",
+      "body": "Just past the two-week window, but the decision is needed inside it. Settle Grok access and local browser use, and keep a record of who approved each."
     },
     {
       "kind": "security",
-      "title": "Post-quantum crypto findings",
-      "body": "Watch for NIST or standards-body responses to Anthropic's findings. A real change would affect client key-management and crypto-agility roadmaps."
+      "title": "Plaud breach details",
+      "body": "Still unknown: how many customers were affected and how the intruder got in. Plaud says its app will show which recordings were accessed, with no date given."
     },
     {
-      "kind": "deadline",
-      "title": "Anthropic model retirement Jan 22, 2027",
-      "body": "From last week's notice. Make sure client integrations pinned to the retiring model IDs have a migration date."
+      "kind": "regulatory",
+      "title": "New York RAISE Act reported in force Jan 1",
+      "body": "Press coverage says large AI developers must report serious safety incidents to the state within 72 hours. We could not open the full article, so confirm the scope before advising. The duty falls on developers, not on typical clients."
+    },
+    {
+      "kind": "regulatory",
+      "title": "Feb 12: NIST comment deadline on AI control overlays",
+      "body": "IR 8605 and 8605A, published Dec 11, map SP 800-53 controls to AI systems, starting with predictive ones. NIST plans generative and agentic volumes for 2027."
     }
   ],
-  "sources": "Sources consulted: CNBC, Insurance Journal, Coindesk, The New Stack, SiliconANGLE, Trending Topics, The Neuron, OpenAI and Claude release notes, Gemini API changelog, AWS re:Invent recaps, plus provider news pages for xAI, Meta, Mistral, Perplexity, Microsoft, GitHub, Gamma and Notion."
+  "sources": "Sources consulted: OpenAI, Claude, Claude Code, Gemini, xAI, GitHub, Cursor and Notion release notes; Anthropic's support article on the desktop test; NIST CSRC; Digital Trends and other coverage of Plaud; Releasebot for Mistral and Perplexity; A Guide to Cloud for Microsoft 365 dates (third-party, not confirmed with Microsoft); The Daily Claude newsletter for Reddit counts. Reddit itself was not read directly, and few provider updates were published over the holiday."
 }

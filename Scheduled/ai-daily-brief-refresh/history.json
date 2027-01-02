@@ -1,117 +1,5 @@
 [
   {
-    "date": "2026-09-18",
-    "providers": {
-      "OpenAI": {
-        "headline": "ChatGPT adds native Word support and ships Images 2.5 with faster, sketch-to-image generation",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Anthropic": {
-        "headline": "Claude Code ships a broad reliability, MCP, and telemetry pass; Admin API user-management exits beta",
-        "tags": [
-          "tactical",
-          "strategic"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Google Gemini": {
-        "headline": "Gemini expands Workspace MCP integrations to Asana, Atlassian Rovo, HubSpot, Mailchimp, QuickBooks, Monday, and Salesforce",
-        "tags": [
-          "tactical",
-          "strategic"
-        ],
-        "hasAlert": true,
-        "alertReason": "New MCP connectors widen third-party data flow from client Workspace accounts — worth an explicit client conversation about which connectors are enabled.",
-        "active": true
-      },
-      "xAI": {
-        "headline": "Grok 4.7 still not shipped — Sept 12 target missed, no benchmark card published",
-        "tags": [
-          "watch"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Meta": {
-        "headline": "No new Llama/Muse Spark activity — seventh straight quiet day",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Mistral": {
-        "headline": "Mistral OCR 4.1 goes GA alongside a new Agentic Search layer and refreshed model lineup",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Perplexity": {
-        "headline": "Perplexity lands on more Windows PCs via an HP preload and ships a local 'Portable Computer'",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Microsoft 365 Copilot": {
-        "headline": "Teams' Facilitator now auto-answers unaddressed factual questions via web search",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "GitHub Copilot": {
-        "headline": "Copilot adds auto model-selection tiers (efficiency/balance/intelligence) across VS Code, CLI, and the Copilot app",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      },
-      "Cursor": {
-        "headline": "No new release activity — 13th straight quiet day",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Gamma": {
-        "headline": "Still no release — 89 days quiet since June 12",
-        "tags": [],
-        "hasAlert": false,
-        "active": false
-      },
-      "Notion AI": {
-        "headline": "Notion 3.7 adds a team-wide Agent Skills library and speeds up AI Search by 50%",
-        "tags": [
-          "tactical"
-        ],
-        "hasAlert": false,
-        "active": true
-      }
-    },
-    "topMoves": [
-      "Mistral breaks its 16-day quiet streak with OCR, Agentic Search, and a refreshed model lineup",
-      "Microsoft 365 Copilot's Facilitator now answers unaddressed meeting questions on its own",
-      "NIST closes the comment period on its AI-CSF quick-start guide (SP 1353)"
-    ],
-    "clientAlerts": [
-      "Gemini's new Workspace MCP connectors widen third-party data flow"
-    ],
-    "watchItems": [
-      "NIST SP 1353 comment period closed",
-      "Grok 4.7 still MIA",
-      "Mistral retires Leanstral 1.5 on Sept 30",
-      "Cursor's 13-day quiet streak"
-    ]
-  },
-  {
     "date": "2026-09-20",
     "providers": {
       "OpenAI": {
@@ -6427,6 +6315,127 @@
       "Nonprofits' suit against five frontier labs",
       "Post-quantum crypto findings",
       "Anthropic model retirement Jan 22, 2027"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "providers": {
+      "OpenAI": {
+        "headline": "No new release since Dec 23; Intel Mac support for the desktop app and Codex ends Jan 15",
+        "tags": [
+          "tactical"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Anthropic": {
+        "headline": "Claude Desktop fraud-prevention test ended after collecting device details on some personal plans",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": true,
+        "alertReason": "Device details collected on some personal plans, possibly including work devices",
+        "active": true
+      },
+      "Google Gemini": {
+        "headline": "Quiet since Dec 22; Gemini 4 cache-write pricing rises Jan 12",
+        "tags": [
+          "tactical"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "xAI": {
+        "headline": "No dated December release; the news is Grok's planned default-on status in Microsoft 365 Copilot",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": true,
+        "alertReason": "Planned default-on subprocessor in Microsoft 365 Copilot, Jan 21",
+        "active": false
+      },
+      "Meta": {
+        "headline": "No new release found",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Mistral": {
+        "headline": "Quiet since the Dec 21 Voxtral 3.1 audio preview",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Perplexity": {
+        "headline": "Quiet since Dec 22, when it added Office and Google file editing",
+        "tags": [
+          "tactical"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Microsoft 365 Copilot": {
+        "headline": "Grok models and local browser use are both planned to turn on by default from Jan 21",
+        "tags": [
+          "strategic"
+        ],
+        "hasAlert": true,
+        "alertReason": "Two planned default-on changes, Jan 21",
+        "active": false
+      },
+      "GitHub Copilot": {
+        "headline": "Latest change is Dec 26: secret scanning now detects Anthropic and Baseten keys",
+        "tags": [
+          "tactical"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Cursor": {
+        "headline": "No changelog entry since Dec 7",
+        "tags": [
+          "watch"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Gamma": {
+        "headline": "No new release found",
+        "tags": [
+          "tactical"
+        ],
+        "hasAlert": false,
+        "active": false
+      },
+      "Notion AI": {
+        "headline": "No release since the Dec 16 Custom Blocks beta",
+        "tags": [
+          "tactical"
+        ],
+        "hasAlert": false,
+        "active": false
+      }
+    },
+    "topMoves": [
+      "Plaud discloses a breach of AI-recorded meetings and summaries",
+      "Anthropic ends and removes a Claude Desktop device-data test",
+      "Two Microsoft 365 Copilot defaults are planned for Jan 21"
+    ],
+    "clientAlerts": [
+      "Plaud AI recorder breach exposed customer recordings, transcripts and AI summaries",
+      "Claude Desktop ran a fraud-prevention test that collected device details on some personal plans",
+      "Grok models are due to switch on by default in Microsoft 365 Copilot on Jan 21"
+    ],
+    "watchItems": [
+      "Jan 5-15: retirements and price changes",
+      "Jan 21: Microsoft 365 Copilot defaults",
+      "Plaud breach details",
+      "New York RAISE Act reported in force Jan 1",
+      "Feb 12: NIST comment deadline on AI control overlays"
     ]
   }
 ]
